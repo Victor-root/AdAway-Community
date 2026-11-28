@@ -37,6 +37,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.buildAnnotatedString
+import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.withStyle
@@ -198,27 +199,67 @@ private fun OutlinedWhiteButton(text: String, onClick: () -> Unit) {
     }
 }
 
-/** The release notes, in the Markdown GitHub shows: titles and bold in bold, lists with bullets. */
+/** A GitHub alert, the first line of a quote such as `> [!WARNING]`, which GitHub draws as a box. */
+private val ALERT = Regex("""^\[!(NOTE|TIP|IMPORTANT|WARNING|CAUTION)]$""")
+
+/** A line that only separates two parts. */
+private val RULE = Regex("""^(-{3,}|\*{3,}|_{3,})$""")
+
+/**
+ * The release notes, in the Markdown GitHub shows: titles and bold in bold, lists with bullets,
+ * code in monospace. A quote loses its marks, and the alert it may open becomes a sign before its
+ * text. A separating line is left out, and empty lines in a row count as one.
+ */
 private fun markdown(text: String): AnnotatedString = buildAnnotatedString {
     val bold = SpanStyle(fontWeight = FontWeight.Bold)
-    text.lines().forEachIndexed { index, rawLine ->
-        if (index > 0) append('\n')
+    val code = SpanStyle(fontFamily = FontFamily.Monospace)
+    var inCodeBlock = false
+    var alertSign: String? = null
+    var firstLine = true
+    var lastBlank = false
+    text.lines().forEach { rawLine ->
         val line = rawLine.trimEnd()
-        val item = line.trimStart()
+        if (line.trimStart().startsWith("```")) {
+            inCodeBlock = !inCodeBlock
+            return@forEach
+        }
+        val content = if (!inCodeBlock && line.startsWith(">")) line.removePrefix(">").trimStart() else line
+        ALERT.matchEntire(content)?.let { alert ->
+            alertSign = if (alert.groupValues[1] in setOf("WARNING", "CAUTION")) "⚠️ " else "ℹ️ "
+            return@forEach
+        }
+        val item = content.trimStart()
+        val blank = item.isEmpty() && !inCodeBlock
+        if (RULE.matches(item) && !inCodeBlock || blank && lastBlank) return@forEach
+        lastBlank = blank
+        if (!firstLine) append('\n')
+        firstLine = false
         when {
-            line.startsWith("#") -> withStyle(bold) { append(line.trimStart('#').trim().replace("**", "")) }
-            item.startsWith("- ") || item.startsWith("* ") -> {
-                append("• ")
-                appendWithBold(item.substring(2), bold)
+            inCodeBlock -> withStyle(code) { append(content) }
+            item.startsWith("#") -> withStyle(bold) { append(item.trimStart('#').trim().replace("**", "")) }
+            else -> {
+                alertSign?.takeIf { item.isNotEmpty() }?.let {
+                    append(it)
+                    alertSign = null
+                }
+                if (item.startsWith("- ") || item.startsWith("* ")) {
+                    append("• ")
+                    appendInline(item.substring(2), bold, code)
+                } else {
+                    appendInline(content, bold, code)
+                }
             }
-            else -> appendWithBold(line, bold)
         }
     }
 }
 
-/** Every other part between `**` is bold. */
-private fun AnnotatedString.Builder.appendWithBold(text: String, bold: SpanStyle) {
-    text.split("**").forEachIndexed { index, part ->
-        if (index % 2 == 1) withStyle(bold) { append(part) } else append(part)
+/** Every other part between `**` is [bold], and every other part between backticks is [code]. */
+private fun AnnotatedString.Builder.appendInline(text: String, bold: SpanStyle, code: SpanStyle) {
+    text.split("**").forEachIndexed { boldIndex, boldPart ->
+        boldPart.split('`').forEachIndexed { codeIndex, part ->
+            val style = listOfNotNull(bold.takeIf { boldIndex % 2 == 1 }, code.takeIf { codeIndex % 2 == 1 })
+                .reduceOrNull(SpanStyle::merge)
+            if (style == null) append(part) else withStyle(style) { append(part) }
+        }
     }
 }

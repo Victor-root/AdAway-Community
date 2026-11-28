@@ -48,6 +48,7 @@
 * Answer the search, rule and address dialogs with the confirming key of the keyboard
 * Block a site at once when applying, even in a browser that had it open, by reconnecting the VPN
 * Open the release notes at their top on Android TV
+* Show the release notes without the marks of their GitHub formatting: alerts, quotes, separators and code
 
 ## [6.6.1-c] - 2026-09-11
 
