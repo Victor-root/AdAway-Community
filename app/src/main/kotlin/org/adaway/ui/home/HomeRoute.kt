@@ -99,7 +99,7 @@ private fun UpdateErrorDialog(
     onDismiss: () -> Unit,
 ) {
     val canRetry = error != UpdateError.APPLY_FAILED
-    val details = if (error == UpdateError.DOWNLOAD_FAILED) {
+    val details = if (error == UpdateError.DOWNLOAD_FAILED || error == UpdateError.SOME_FAILED) {
         failedSources.mapNotNull { source ->
             source.syncError?.let { stringResource(R.string.update_error_failed_source, sourceLabel(source), syncErrorText(it, source.syncErrorStatus)) }
         }

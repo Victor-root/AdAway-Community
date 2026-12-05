@@ -12,7 +12,18 @@ import org.adaway.sources.UpdateProgress
 import org.adaway.system.DiagnosticLog
 import java.util.concurrent.atomic.AtomicBoolean
 
-enum class UpdateError { NO_NETWORK, DOWNLOAD_FAILED, APPLY_FAILED }
+enum class UpdateError {
+    NO_NETWORK,
+    DOWNLOAD_FAILED,
+
+    /** Some sources could not be downloaded, the others were applied. */
+    SOME_FAILED,
+    APPLY_FAILED,
+    ;
+
+    /** Whether the final list was computed, so that what follows an apply can go on. */
+    val applied get() = this == SOME_FAILED
+}
 
 /** How the last successful update ended, told until the next one starts. */
 enum class UpdateOutcome { UPDATE_AVAILABLE, NO_UPDATE_FOUND, APPLIED }
@@ -48,7 +59,7 @@ class BlockListUpdater(
      * unless it failed or another update was running.
      */
     fun requestApply(andThen: suspend () -> Unit = {}) = launchForScreen {
-        exclusive { syncAndApplyNow(onlyPending = true, inBackground = false).also { if (it == null) andThen() } }
+        exclusive { syncAndApplyNow(onlyPending = true, inBackground = false).also { if (it == null || it.applied) andThen() } }
     }
 
     /** On the first screen display of the process: reads new sources, or checks for updates. */
@@ -98,6 +109,7 @@ class BlockListUpdater(
         val syncError = when {
             report.allFailed && report.noNetwork -> UpdateError.NO_NETWORK
             report.allFailed -> UpdateError.DOWNLOAD_FAILED
+            report.failed > 0 -> UpdateError.SOME_FAILED
             else -> null
         }
         // The line under the sources card leaves room for the error.

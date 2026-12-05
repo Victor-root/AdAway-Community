@@ -28,6 +28,8 @@
     <string name="pref_update_title">Mises à jour</string>
     <string name="pref_update_enable_notifications">Les notifications sont désactivées</string>
     <string name="pref_update_enable_notifications_summary">Les notifications de l’appli ne seront pas affichées. Touchez pour les activer.</string>
+    <string name="pref_update_notifications_enabled">Les notifications sont activées</string>
+    <string name="pref_update_notifications_enabled_summary">Touchez pour les gérer.</string>
     <string name="pref_update_app_category">Mises à jour de l’application</string>
     <string name="pref_update_check_app_startup">Vérifier la présence d’une mise à jour au démarrage</string>
     <string name="pref_update_check_app_daily">Vérifier régulièrement la présence de mises à jour</string>

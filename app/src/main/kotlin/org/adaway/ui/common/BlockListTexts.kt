@@ -144,7 +144,7 @@ fun statusMessageText(message: StatusMessage, usesVpn: Boolean): String? = when 
 fun updateErrorTitle(error: UpdateError): String = stringResource(
     when (error) {
         UpdateError.NO_NETWORK -> R.string.update_error_no_network_title
-        UpdateError.DOWNLOAD_FAILED -> R.string.update_error_download_title
+        UpdateError.DOWNLOAD_FAILED, UpdateError.SOME_FAILED -> R.string.update_error_download_title
         UpdateError.APPLY_FAILED -> R.string.update_error_apply_title
     },
 )
@@ -154,6 +154,7 @@ fun updateErrorText(error: UpdateError): String = stringResource(
     when (error) {
         UpdateError.NO_NETWORK -> R.string.update_error_no_network_text
         UpdateError.DOWNLOAD_FAILED -> R.string.update_error_download_text
+        UpdateError.SOME_FAILED -> R.string.update_error_some_failed_text
         UpdateError.APPLY_FAILED -> R.string.update_error_apply_text
     },
 )

@@ -99,7 +99,7 @@ class WelcomeViewModel(private val container: AppContainer) : ViewModel() {
         mutableSync.value = WelcomeSync.Running
         viewModelScope.launch {
             val error = container.blockListUpdater.syncAndApply(onlyPending = false, inBackground = false)
-            mutableSync.value = if (error != null) {
+            mutableSync.value = if (error != null && !error.applied) {
                 WelcomeSync.Failed(error)
             } else {
                 container.blockingController.enable()?.let(WelcomeSync::InstallFailed) ?: WelcomeSync.Done

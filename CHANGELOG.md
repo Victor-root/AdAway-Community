@@ -49,6 +49,10 @@
 * Block a site at once when applying, even in a browser that had it open, by reconnecting the VPN
 * Open the release notes at their top on Android TV
 * Show the release notes without the marks of their GitHub formatting: alerts, quotes, separators and code
+* Tell which hosts sources could not be updated when the others were applied, instead of announcing a success
+* Stop a DNS log recording even when ad blocking is off, on phones and on Android TV, and keep telling above the log why nothing is recorded: ad blocking off, or no network
+* Keep the navigation buttons of Android readable on the screens that scroll under them
+* Keep the notifications line of the updates screen, which tells whether they are enabled
 
 ## [6.6.1-c] - 2026-09-11
 

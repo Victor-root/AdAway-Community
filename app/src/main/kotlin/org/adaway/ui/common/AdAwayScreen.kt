@@ -7,9 +7,11 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.RowScope
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.asPaddingValues
 import androidx.compose.foundation.layout.defaultMinSize
+import androidx.compose.foundation.layout.exclude
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -17,6 +19,8 @@ import androidx.compose.foundation.layout.navigationBars
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBarsPadding
+import androidx.compose.foundation.layout.tappableElement
+import androidx.compose.foundation.layout.windowInsetsBottomHeight
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Icon
@@ -55,8 +59,9 @@ fun AdAwayScreen(
     content: @Composable (PaddingValues) -> Unit,
 ) {
     val colors = LocalAdAwayColors.current
-    // Without a bottom bar, the content runs under the system navigation bar.
-    val bottomInset = if (bottomBar == null) WindowInsets.navigationBars.asPaddingValues() else PaddingValues()
+    // Without a bottom bar, the content runs under the gesture bar of Android, but not under the
+    // buttons of its navigation bar, which would hide behind the text.
+    val bottomInset = if (bottomBar == null) WindowInsets.navigationBars.exclude(WindowInsets.tappableElement).asPaddingValues() else PaddingValues()
     Column(modifier = Modifier.fillMaxSize().background(colors.surface)) {
         topBar?.invoke() ?: AdAwayAppBar(onNavigation = onBack, actions = actions) { AppBarTitle(title) }
         Box(modifier = Modifier.weight(1f)) {
@@ -69,7 +74,7 @@ fun AdAwayScreen(
                 snackbar()
             }
         }
-        bottomBar?.invoke()
+        bottomBar?.invoke() ?: Spacer(Modifier.windowInsetsBottomHeight(WindowInsets.tappableElement))
     }
 }
 
@@ -120,20 +125,21 @@ fun AppBarAction(icon: Painter, contentDescription: String, onClick: () -> Unit)
     }
 }
 
-/** The round red button of the 6.x screens. */
+/** The round red button of the 6.x screens, faded while it is not [enabled]. */
 @Composable
-fun AdAwayFab(icon: Painter, contentDescription: String, onClick: () -> Unit) {
+fun AdAwayFab(icon: Painter, contentDescription: String, enabled: Boolean = true, onClick: () -> Unit) {
     val colors = LocalAdAwayColors.current
+    val alpha = if (enabled) 1f else DISABLED_ALPHA
     Box(
         modifier = Modifier
             .size(56.dp)
-            .shadow(6.dp, CircleShape)
+            .shadow(if (enabled) 6.dp else 0.dp, CircleShape)
             .clip(CircleShape)
-            .background(colors.primary)
-            .clickable(onClick = onClick),
+            .background(colors.primary.copy(alpha = alpha))
+            .clickable(enabled = enabled, onClick = onClick),
         contentAlignment = Alignment.Center,
     ) {
-        Icon(icon, contentDescription = contentDescription, tint = colors.onPrimary, modifier = Modifier.size(24.dp))
+        Icon(icon, contentDescription = contentDescription, tint = colors.onPrimary.copy(alpha = alpha), modifier = Modifier.size(24.dp))
     }
 }
 

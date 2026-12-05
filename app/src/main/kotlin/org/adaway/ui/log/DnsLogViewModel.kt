@@ -20,6 +20,7 @@ import org.adaway.data.settings.BlockingMethod
 import org.adaway.dnslog.DnsLogError
 import org.adaway.engine.Engine
 import org.adaway.ui.common.ConfigurationApplier
+import org.adaway.vpn.VpnStatus
 
 /** A name asked for, with the rule of the user for it, if any, and what the final list decides. */
 data class DnsLogEntry(val host: String, val userType: RuleType?, val verdict: Int) {
@@ -67,6 +68,11 @@ class DnsLogViewModel(private val container: AppContainer) : ViewModel() {
     val vpnInactive: StateFlow<Boolean> = combine(container.settingsRepository.settings, container.vpnController.status) { settings, status ->
         settings.blockingMethod == BlockingMethod.VPN && !status.isServiceAlive()
     }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(STOP_TIMEOUT_MILLIS), false)
+
+    /** The VPN has no network, so it notes no names until the network is back. */
+    val noNetwork: StateFlow<Boolean> = container.vpnController.status
+        .map { it == VpnStatus.WAITING_FOR_NETWORK }
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(STOP_TIMEOUT_MILLIS), false)
 
     fun refresh() {
         mutableRefreshing.value = true

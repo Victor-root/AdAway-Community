@@ -98,6 +98,7 @@
     <string name="update_error_no_network_text">Unable to establish a connection to the Internet. Please check your device connectivity.</string>
     <string name="update_error_download_title">Failed to download hosts source</string>
     <string name="update_error_download_text">None of your enabled hosts sources are reachable. Please check you are properly connected to the Internet.</string>
+    <string name="update_error_some_failed_text">Some of your hosts sources could not be updated. The other ones were applied.</string>
     <string name="update_error_failed_source">• %1$s: %2$s</string>
     <string name="update_error_apply_title">Failed to create private file</string>
     <string name="update_error_apply_text">Unable to create a private file to build a new hosts source. Please check the free space available on your device.</string>

@@ -104,14 +104,15 @@ fun TvDnsLogScreen() {
                 TvHeaderButton(
                     stringResource(
                         when {
-                            vpnInactive -> R.string.log_start_recording_vpn_inactive
                             recording -> R.string.log_stop_recording
+                            vpnInactive -> R.string.log_start_recording_vpn_inactive
                             else -> R.string.log_start_recording_button
                         },
                     ),
                     painterResource(R.drawable.ic_record_24dp),
                     onClick = viewModel::toggleRecording,
-                    enabled = !vpnInactive,
+                    // A recording is always stoppable, but only a running VPN notes names to start one.
+                    enabled = recording || !vpnInactive,
                     modifier = Modifier.padding(end = 8.dp),
                 )
                 TvHeaderButton(

@@ -43,19 +43,17 @@ fun UpdatesScreen(onBack: () -> Unit, openUpdate: () -> Unit) {
     }
     AdAwayScreen(title = stringResource(R.string.pref_update_title), onBack = onBack) { padding ->
         Column(modifier = Modifier.verticalScroll(rememberScrollState()).padding(padding)) {
-            if (!notificationsEnabled) {
-                Preference(
-                    R.drawable.notifications_off_24,
-                    stringResource(R.string.pref_update_enable_notifications),
-                    stringResource(R.string.pref_update_enable_notifications_summary),
-                    onClick = {
-                        context.startActivity(
-                            Intent(Settings.ACTION_APP_NOTIFICATION_SETTINGS).putExtra(Settings.EXTRA_APP_PACKAGE, context.packageName),
-                        )
-                    },
-                )
-            }
-            PreferenceCategory(stringResource(R.string.pref_update_app_category), divider = !notificationsEnabled)
+            Preference(
+                if (notificationsEnabled) R.drawable.notifications_24 else R.drawable.notifications_off_24,
+                stringResource(if (notificationsEnabled) R.string.pref_update_notifications_enabled else R.string.pref_update_enable_notifications),
+                stringResource(if (notificationsEnabled) R.string.pref_update_notifications_enabled_summary else R.string.pref_update_enable_notifications_summary),
+                onClick = {
+                    context.startActivity(
+                        Intent(Settings.ACTION_APP_NOTIFICATION_SETTINGS).putExtra(Settings.EXTRA_APP_PACKAGE, context.packageName),
+                    )
+                },
+            )
+            PreferenceCategory(stringResource(R.string.pref_update_app_category))
             SwitchPreference(
                 R.drawable.ic_power_settings_new_24dp,
                 stringResource(R.string.pref_update_check_app_startup),
