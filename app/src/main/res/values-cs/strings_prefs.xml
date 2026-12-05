@@ -28,6 +28,8 @@
     <string name="pref_update_title">Aktualizace</string>
     <string name="pref_update_enable_notifications">Oznámení jsou vypnutá</string>
     <string name="pref_update_enable_notifications_summary">Oznámení aplikace se nezobrazují. Klepnutím je zapnete.</string>
+    <string name="pref_update_notifications_enabled">Oznámení jsou zapnutá</string>
+    <string name="pref_update_notifications_enabled_summary">Klepnutím je můžete spravovat.</string>
     <string name="pref_update_app_category">Aktualizace aplikace</string>
     <string name="pref_update_check_app_startup">Kontrolovat aktualizace při spuštění</string>
     <string name="pref_update_check_app_daily">Pravidelně kontrolovat aktualizace</string>

@@ -93,6 +93,7 @@
     <string name="update_error_no_network_text">Δεν ήταν δυνατή η σύνδεση στο διαδίκτυο. Ελέγξτε τη συνδεσιμότητα της συσκευής σας.</string>
     <string name="update_error_download_title">Αποτυχία λήψης της πηγής hosts</string>
     <string name="update_error_download_text">Καμία από τις ενεργοποιημένες πηγές hosts δεν είναι προσβάσιμη. Βεβαιωθείτε ότι είστε σωστά συνδεδεμένοι στο διαδίκτυο.</string>
+    <string name="update_error_some_failed_text">Ορισμένες από τις πηγές hosts σας δεν ήταν δυνατό να ενημερωθούν. Οι υπόλοιπες εφαρμόστηκαν.</string>
     <string name="update_error_failed_source">• %1$s: %2$s</string>
     <string name="update_error_apply_title">Αποτυχία δημιουργίας ιδιωτικού αρχείου</string>
     <string name="update_error_apply_text">Δεν ήταν δυνατή η δημιουργία ιδιωτικού αρχείου για την κατασκευή μιας νέας πηγής hosts. Ελέγξτε τον ελεύθερο χώρο στη συσκευή σας.</string>

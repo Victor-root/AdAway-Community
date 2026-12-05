@@ -28,6 +28,8 @@
     <string name="pref_update_title">Kemas kini</string>
     <string name="pref_update_enable_notifications">Pemberitahuan dilumpuhkan</string>
     <string name="pref_update_enable_notifications_summary">Pemberitahuan apl tidak akan dipaparkan. Ketik untuk mendayakannya.</string>
+    <string name="pref_update_notifications_enabled">Pemberitahuan didayakan</string>
+    <string name="pref_update_notifications_enabled_summary">Ketik untuk mengurusnya.</string>
     <string name="pref_update_app_category">Kemas kini apl</string>
     <string name="pref_update_check_app_startup">Semak kemas kini semasa permulaan</string>
     <string name="pref_update_check_app_daily">Semak kemas kini secara berkala</string>

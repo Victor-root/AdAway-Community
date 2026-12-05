@@ -28,6 +28,8 @@
     <string name="pref_update_title">Güncellemeler</string>
     <string name="pref_update_enable_notifications">Bildirimler kapalı</string>
     <string name="pref_update_enable_notifications_summary">Uygulama bildirimleri gösterilmeyecek. Etkinleştirmek için dokunun.</string>
+    <string name="pref_update_notifications_enabled">Bildirimler açık</string>
+    <string name="pref_update_notifications_enabled_summary">Yönetmek için dokunun.</string>
     <string name="pref_update_app_category">Uygulama güncellemeleri</string>
     <string name="pref_update_check_app_startup">Açılışta güncellemeyi denetle</string>
     <string name="pref_update_check_app_daily">Güncellemeyi düzenli aralıklarla denetle</string>

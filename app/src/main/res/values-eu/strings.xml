@@ -96,6 +96,7 @@
     <string name="update_error_no_network_text">Ezin izan da Internetekin konexiorik ezarri. Egiaztatu gailuaren konexioa.</string>
     <string name="update_error_download_title">Ezin izan da hosts iturria deskargatu</string>
     <string name="update_error_download_text">Gaitutako hosts iturrietako bat ere ez dago eskuragarri. Egiaztatu Internetera behar bezala konektatuta zaudela.</string>
+    <string name="update_error_some_failed_text">Zure hosts iturri batzuk ezin izan dira eguneratu. Gainerakoak aplikatu dira.</string>
     <string name="update_error_failed_source">• %1$s: %2$s</string>
     <string name="update_error_apply_title">Ezin izan da fitxategi pribatua sortu</string>
     <string name="update_error_apply_text">Ezin izan da fitxategi pribatu bat sortu hosts iturri berri bat eraikitzeko. Egiaztatu zure gailuan toki librerik dagoen.</string>

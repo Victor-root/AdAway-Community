@@ -28,6 +28,8 @@
     <string name="pref_update_title">עדכונים</string>
     <string name="pref_update_enable_notifications">ההתראות מושבתות</string>
     <string name="pref_update_enable_notifications_summary">התראות האפליקציה לא יוצגו. הקש כדי להפעיל אותן.</string>
+    <string name="pref_update_notifications_enabled">ההתראות מופעלות</string>
+    <string name="pref_update_notifications_enabled_summary">הקש כדי לנהל אותן.</string>
     <string name="pref_update_app_category">עדכוני האפליקציה</string>
     <string name="pref_update_check_app_startup">בדיקת עדכון בעת ההפעלה</string>
     <string name="pref_update_check_app_daily">בדיקת עדכון מדי פעם</string>

@@ -15,5 +15,6 @@
     <string name="log_start_recording_button">Έναρξη εγγραφής</string>
     <string name="log_start_recording_vpn_inactive">Έναρξη εγγραφής (το VPN δεν είναι ενεργό)</string>
     <string name="log_vpn_inactive">Ο αποκλεισμός διαφημίσεων είναι απενεργοποιημένος: ενεργοποιήστε τον για καταγραφή, γιατί το VPN του είναι που εντοπίζει τα αιτήματα.</string>
+    <string name="log_no_network">Δεν υπάρχει δίκτυο: η καταγραφή συνεχίζεται από μόνη της όταν επανέλθει το δίκτυο.</string>
     <string name="log_stop_recording">Διακοπή εγγραφής</string>
 </resources>

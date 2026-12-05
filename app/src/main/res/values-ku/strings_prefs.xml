@@ -28,6 +28,8 @@
     <string name="pref_update_title">Nûvekirin</string>
     <string name="pref_update_enable_notifications">Agahdarî neçalak in</string>
     <string name="pref_update_enable_notifications_summary">Agahdariyên sepanê nayên nîşandan. Ji bo çalakkirinê bitikîne.</string>
+    <string name="pref_update_notifications_enabled">Agahdarî çalak in</string>
+    <string name="pref_update_notifications_enabled_summary">Ji bo rêvebirinê bitikîne.</string>
     <string name="pref_update_app_category">Nûvekirinên sepanê</string>
     <string name="pref_update_check_app_startup">Di destpêkê de nûvekirinê kontrol bike</string>
     <string name="pref_update_check_app_daily">Nûvekirinê bi rêkûpêk kontrol bike</string>

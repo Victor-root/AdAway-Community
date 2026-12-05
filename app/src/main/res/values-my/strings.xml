@@ -96,6 +96,7 @@
     <string name="update_error_no_network_text">အင်တာနက်သို့ ချိတ်ဆက်၍ မရပါ။ သင့်စက်၏ ချိတ်ဆက်မှုကို စစ်ဆေးပါ။</string>
     <string name="update_error_download_title">hosts ရင်းမြစ်ကို ဒေါင်းလုဒ်လုပ်၍ မရပါ</string>
     <string name="update_error_download_text">သင်ဖွင့်ထားသော hosts ရင်းမြစ်များထဲမှ မည်သည့်အရာကိုမျှ ချိတ်ဆက်၍ မရပါ။ အင်တာနက်နှင့် မှန်ကန်စွာ ချိတ်ဆက်ထားခြင်း ရှိမရှိ စစ်ဆေးပါ။</string>
+    <string name="update_error_some_failed_text">သင်၏ hosts ရင်းမြစ်အချို့ကို အပ်ဒိတ်လုပ်၍ မရပါ။ ကျန်ရင်းမြစ်များကို အသုံးပြုထားပါသည်။</string>
     <string name="update_error_failed_source">• %1$s: %2$s</string>
     <string name="update_error_apply_title">ပုဂ္ဂလိကဖိုင် ဖန်တီး၍ မရပါ</string>
     <string name="update_error_apply_text">hosts ရင်းမြစ်အသစ် တည်ဆောက်ရန် ပုဂ္ဂလိကဖိုင် ဖန်တီး၍ မရပါ။ သင့်စက်ရှိ လွတ်သောနေရာကို စစ်ဆေးပါ။</string>

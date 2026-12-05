@@ -28,6 +28,8 @@
     <string name="pref_update_title">Оновлення</string>
     <string name="pref_update_enable_notifications">Сповіщення вимкнено</string>
     <string name="pref_update_enable_notifications_summary">Сповіщення додатка не показуватимуться. Торкніться, щоб увімкнути їх.</string>
+    <string name="pref_update_notifications_enabled">Сповіщення увімкнено</string>
+    <string name="pref_update_notifications_enabled_summary">Торкніться, щоб керувати ними.</string>
     <string name="pref_update_app_category">Оновлення додатка</string>
     <string name="pref_update_check_app_startup">Перевіряти оновлення під час запуску</string>
     <string name="pref_update_check_app_daily">Періодично перевіряти оновлення</string>

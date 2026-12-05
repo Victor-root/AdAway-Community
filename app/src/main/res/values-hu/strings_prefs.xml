@@ -28,6 +28,8 @@
     <string name="pref_update_title">Frissítések</string>
     <string name="pref_update_enable_notifications">Az értesítések ki vannak kapcsolva</string>
     <string name="pref_update_enable_notifications_summary">Az alkalmazás értesítései nem jelennek meg. Koppintson a bekapcsolásukhoz.</string>
+    <string name="pref_update_notifications_enabled">Az értesítések be vannak kapcsolva</string>
+    <string name="pref_update_notifications_enabled_summary">Koppintson a kezelésükhöz.</string>
     <string name="pref_update_app_category">Alkalmazásfrissítések</string>
     <string name="pref_update_check_app_startup">Frissítések keresése indításkor</string>
     <string name="pref_update_check_app_daily">Frissítések rendszeres keresése</string>

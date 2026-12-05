@@ -96,6 +96,7 @@
     <string name="update_error_no_network_text">Hindi makakonekta sa Internet. Pakisuri ang koneksyon ng iyong device.</string>
     <string name="update_error_download_title">Hindi na-download ang pinagmulan ng hosts</string>
     <string name="update_error_download_text">Walang maabot sa mga naka-enable mong pinagmulan ng hosts. Pakitiyak na maayos kang nakakonekta sa Internet.</string>
+    <string name="update_error_some_failed_text">Hindi na-update ang ilan sa mga pinagmulan mo ng hosts. Nailapat ang iba pa.</string>
     <string name="update_error_failed_source">• %1$s: %2$s</string>
     <string name="update_error_apply_title">Hindi nakagawa ng pribadong file</string>
     <string name="update_error_apply_text">Hindi makagawa ng pribadong file para buuin ang bagong hosts file. Pakisuri ang libreng espasyo sa iyong device.</string>

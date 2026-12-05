@@ -96,6 +96,7 @@
     <string name="update_error_no_network_text">인터넷에 연결할 수 없습니다. 기기의 연결 상태를 확인해 주세요.</string>
     <string name="update_error_download_title">hosts 소스를 다운로드하지 못했습니다</string>
     <string name="update_error_download_text">사용 설정한 hosts 소스에 모두 연결할 수 없습니다. 인터넷에 올바르게 연결되어 있는지 확인해 주세요.</string>
+    <string name="update_error_some_failed_text">일부 hosts 소스를 업데이트하지 못했습니다. 나머지는 적용되었습니다.</string>
     <string name="update_error_failed_source">• %1$s: %2$s</string>
     <string name="update_error_apply_title">비공개 파일을 만들지 못했습니다</string>
     <string name="update_error_apply_text">새 hosts 파일을 만들기 위한 비공개 파일을 생성할 수 없습니다. 기기의 여유 저장 공간을 확인해 주세요.</string>

@@ -28,6 +28,8 @@
     <string name="pref_update_title">Ажурирања</string>
     <string name="pref_update_enable_notifications">Обавештења су искључена</string>
     <string name="pref_update_enable_notifications_summary">Обавештења апликације се неће приказивати. Додирните да их укључите.</string>
+    <string name="pref_update_notifications_enabled">Обавештења су укључена</string>
+    <string name="pref_update_notifications_enabled_summary">Додирните да њима управљате.</string>
     <string name="pref_update_app_category">Ажурирања апликације</string>
     <string name="pref_update_check_app_startup">Провери ажурирање при покретању</string>
     <string name="pref_update_check_app_daily">Периодично проверавај ажурирања</string>

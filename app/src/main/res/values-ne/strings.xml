@@ -96,6 +96,7 @@
     <string name="update_error_no_network_text">इन्टरनेटमा जडान गर्न सकिएन। कृपया आफ्नो उपकरणको जडान जाँच गर्नुहोस्।</string>
     <string name="update_error_download_title">hosts स्रोत डाउनलोड गर्न सकिएन</string>
     <string name="update_error_download_text">तपाईंले सक्षम पारेका कुनै पनि hosts स्रोतमा पुग्न सकिएन। कृपया इन्टरनेटमा ठीकसँग जडान भएको जाँच गर्नुहोस्।</string>
+    <string name="update_error_some_failed_text">तपाईंका केही hosts स्रोत अपडेट गर्न सकिएन। बाँकी स्रोत लागू गरिए।</string>
     <string name="update_error_failed_source">• %1$s: %2$s</string>
     <string name="update_error_apply_title">निजी फाइल बनाउन सकिएन</string>
     <string name="update_error_apply_text">नयाँ hosts स्रोत बनाउनका लागि निजी फाइल सिर्जना गर्न सकिएन। कृपया उपकरणमा खाली ठाउँ जाँच गर्नुहोस्।</string>

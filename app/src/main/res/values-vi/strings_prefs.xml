@@ -28,6 +28,8 @@
     <string name="pref_update_title">Cập nhật</string>
     <string name="pref_update_enable_notifications">Thông báo đang bị tắt</string>
     <string name="pref_update_enable_notifications_summary">Ứng dụng sẽ không hiển thị thông báo. Nhấn để bật.</string>
+    <string name="pref_update_notifications_enabled">Thông báo đang bật</string>
+    <string name="pref_update_notifications_enabled_summary">Nhấn để quản lý.</string>
     <string name="pref_update_app_category">Cập nhật ứng dụng</string>
     <string name="pref_update_check_app_startup">Kiểm tra bản cập nhật khi khởi động</string>
     <string name="pref_update_check_app_daily">Kiểm tra bản cập nhật định kỳ</string>

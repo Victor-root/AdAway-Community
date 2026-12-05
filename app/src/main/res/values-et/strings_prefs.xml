@@ -28,6 +28,8 @@
     <string name="pref_update_title">Värskendused</string>
     <string name="pref_update_enable_notifications">Märguanded on välja lülitatud</string>
     <string name="pref_update_enable_notifications_summary">Rakenduse märguandeid ei kuvata. Puuduta, et need sisse lülitada.</string>
+    <string name="pref_update_notifications_enabled">Märguanded on sisse lülitatud</string>
+    <string name="pref_update_notifications_enabled_summary">Puuduta, et neid hallata.</string>
     <string name="pref_update_app_category">Rakenduse värskendused</string>
     <string name="pref_update_check_app_startup">Otsi värskendust käivitamisel</string>
     <string name="pref_update_check_app_daily">Otsi värskendust regulaarselt</string>

@@ -96,6 +96,7 @@
     <string name="update_error_no_network_text">មិនអាចភ្ជាប់ទៅអ៊ីនធឺណិតបានទេ។ សូមពិនិត្យការតភ្ជាប់នៃឧបករណ៍របស់អ្នក។</string>
     <string name="update_error_download_title">ទាញយកប្រភព hosts មិនបានទេ</string>
     <string name="update_error_download_text">មិនអាចទាក់ទងប្រភព hosts ណាមួយដែលអ្នកបានបើកទេ។ សូមពិនិត្យថាអ្នកបានភ្ជាប់អ៊ីនធឺណិតត្រឹមត្រូវ។</string>
+    <string name="update_error_some_failed_text">ប្រភព hosts មួយចំនួនរបស់អ្នកមិនអាចធ្វើបច្ចុប្បន្នភាពបានទេ។ ប្រភពផ្សេងទៀតត្រូវបានអនុវត្ត។</string>
     <string name="update_error_failed_source">• %1$s: %2$s</string>
     <string name="update_error_apply_title">បង្កើតឯកសារឯកជនមិនបានទេ</string>
     <string name="update_error_apply_text">មិនអាចបង្កើតឯកសារឯកជនដើម្បីសាងសង់ប្រភព hosts ថ្មីបានទេ។ សូមពិនិត្យទំហំទំនេរនៅលើឧបករណ៍របស់អ្នក។</string>

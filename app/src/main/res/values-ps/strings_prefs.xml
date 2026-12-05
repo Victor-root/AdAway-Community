@@ -28,6 +28,8 @@
     <string name="pref_update_title">تازه کېدنې</string>
     <string name="pref_update_enable_notifications">خبرتیاوې بندې دي</string>
     <string name="pref_update_enable_notifications_summary">د اپلېکېشن خبرتیاوې نه ښودل کېږي. د فعالولو لپاره یې ټک کړئ.</string>
+    <string name="pref_update_notifications_enabled">خبرتیاوې چالانې دي</string>
+    <string name="pref_update_notifications_enabled_summary">د اداره کولو لپاره یې ټک کړئ.</string>
     <string name="pref_update_app_category">د اپلېکېشن تازه کېدنې</string>
     <string name="pref_update_check_app_startup">د پیل پر مهال د تازه نسخې لپاره کتنه</string>
     <string name="pref_update_check_app_daily">په منظم ډول د تازه نسخې لپاره کتنه</string>

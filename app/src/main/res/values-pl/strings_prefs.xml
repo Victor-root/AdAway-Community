@@ -28,6 +28,8 @@
     <string name="pref_update_title">Aktualizacje</string>
     <string name="pref_update_enable_notifications">Powiadomienia są wyłączone</string>
     <string name="pref_update_enable_notifications_summary">Powiadomienia aplikacji nie będą wyświetlane. Dotknij, aby je włączyć.</string>
+    <string name="pref_update_notifications_enabled">Powiadomienia są włączone</string>
+    <string name="pref_update_notifications_enabled_summary">Dotknij, aby nimi zarządzać.</string>
     <string name="pref_update_app_category">Aktualizacje aplikacji</string>
     <string name="pref_update_check_app_startup">Sprawdzaj aktualizacje przy uruchomieniu</string>
     <string name="pref_update_check_app_daily">Sprawdzaj aktualizacje okresowo</string>

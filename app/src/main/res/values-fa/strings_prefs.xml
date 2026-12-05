@@ -28,6 +28,8 @@
     <string name="pref_update_title">به‌روزرسانی‌ها</string>
     <string name="pref_update_enable_notifications">اعلان‌ها غیرفعال هستند</string>
     <string name="pref_update_enable_notifications_summary">اعلان‌های برنامه نمایش داده نخواهند شد. برای فعال کردن آن‌ها ضربه بزنید.</string>
+    <string name="pref_update_notifications_enabled">اعلان‌ها فعال هستند</string>
+    <string name="pref_update_notifications_enabled_summary">برای مدیریت آن‌ها ضربه بزنید.</string>
     <string name="pref_update_app_category">به‌روزرسانی‌های برنامه</string>
     <string name="pref_update_check_app_startup">بررسی به‌روزرسانی هنگام اجرای برنامه</string>
     <string name="pref_update_check_app_daily">بررسی دوره‌ای به‌روزرسانی</string>

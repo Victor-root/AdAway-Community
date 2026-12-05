@@ -96,6 +96,7 @@
     <string name="update_error_no_network_text">ਇੰਟਰਨੈੱਟ ਨਾਲ ਕਨੈਕਸ਼ਨ ਨਹੀਂ ਬਣ ਸਕਿਆ। ਕਿਰਪਾ ਕਰਕੇ ਆਪਣੇ ਡੀਵਾਈਸ ਦੀ ਕਨੈਕਟੀਵਿਟੀ ਜਾਂਚੋ।</string>
     <string name="update_error_download_title">hosts ਸਰੋਤ ਡਾਊਨਲੋਡ ਨਹੀਂ ਹੋ ਸਕਿਆ</string>
     <string name="update_error_download_text">ਤੁਹਾਡੇ ਚਾਲੂ ਕੀਤੇ hosts ਸਰੋਤਾਂ ਵਿੱਚੋਂ ਕੋਈ ਵੀ ਪਹੁੰਚਯੋਗ ਨਹੀਂ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਜਾਂਚੋ ਕਿ ਤੁਸੀਂ ਇੰਟਰਨੈੱਟ ਨਾਲ ਠੀਕ ਤਰ੍ਹਾਂ ਕਨੈਕਟ ਹੋ।</string>
+    <string name="update_error_some_failed_text">ਤੁਹਾਡੇ ਕੁਝ hosts ਸਰੋਤ ਅੱਪਡੇਟ ਨਹੀਂ ਹੋ ਸਕੇ। ਬਾਕੀ ਲਾਗੂ ਕਰ ਦਿੱਤੇ ਗਏ ਹਨ।</string>
     <string name="update_error_failed_source">• %1$s: %2$s</string>
     <string name="update_error_apply_title">ਨਿੱਜੀ ਫ਼ਾਈਲ ਨਹੀਂ ਬਣ ਸਕੀ</string>
     <string name="update_error_apply_text">ਨਵਾਂ hosts ਸਰੋਤ ਬਣਾਉਣ ਲਈ ਨਿੱਜੀ ਫ਼ਾਈਲ ਨਹੀਂ ਬਣਾਈ ਜਾ ਸਕੀ। ਕਿਰਪਾ ਕਰਕੇ ਆਪਣੇ ਡੀਵਾਈਸ ਉੱਤੇ ਖਾਲੀ ਥਾਂ ਜਾਂਚੋ।</string>

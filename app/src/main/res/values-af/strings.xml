@@ -96,6 +96,7 @@
     <string name="update_error_no_network_text">Kon nie ’n verbinding met die internet maak nie. Kontroleer asseblief jou toestel se konnektiwiteit.</string>
     <string name="update_error_download_title">Kon nie hosts-bron aflaai nie</string>
     <string name="update_error_download_text">Nie een van jou geaktiveerde hosts-bronne kan bereik word nie. Kontroleer asseblief of jy behoorlik met die internet verbind is.</string>
+    <string name="update_error_some_failed_text">Sommige van jou hosts-bronne kon nie opgedateer word nie. Die ander is toegepas.</string>
     <string name="update_error_failed_source">• %1$s: %2$s</string>
     <string name="update_error_apply_title">Kon nie private lêer skep nie</string>
     <string name="update_error_apply_text">Kon nie ’n private lêer skep om ’n nuwe hosts-bron te bou nie. Kontroleer asseblief die beskikbare spasie op jou toestel.</string>

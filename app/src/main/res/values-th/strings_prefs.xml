@@ -28,6 +28,8 @@
     <string name="pref_update_title">การอัปเดต</string>
     <string name="pref_update_enable_notifications">การแจ้งเตือนปิดอยู่</string>
     <string name="pref_update_enable_notifications_summary">แอปจะไม่แสดงการแจ้งเตือน แตะเพื่อเปิดใช้งาน</string>
+    <string name="pref_update_notifications_enabled">การแจ้งเตือนเปิดอยู่</string>
+    <string name="pref_update_notifications_enabled_summary">แตะเพื่อจัดการ</string>
     <string name="pref_update_app_category">การอัปเดตแอป</string>
     <string name="pref_update_check_app_startup">ตรวจหาอัปเดตเมื่อเปิดแอป</string>
     <string name="pref_update_check_app_daily">ตรวจหาอัปเดตเป็นระยะ</string>

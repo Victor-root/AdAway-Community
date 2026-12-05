@@ -28,6 +28,8 @@
     <string name="pref_update_title">Opdaterings</string>
     <string name="pref_update_enable_notifications">Kennisgewings is gedeaktiveer</string>
     <string name="pref_update_enable_notifications_summary">Programkennisgewings sal nie wys nie. Tik om dit te aktiveer.</string>
+    <string name="pref_update_notifications_enabled">Kennisgewings is geaktiveer</string>
+    <string name="pref_update_notifications_enabled_summary">Tik om dit te bestuur.</string>
     <string name="pref_update_app_category">Programopdaterings</string>
     <string name="pref_update_check_app_startup">Kyk by opstart vir opdaterings</string>
     <string name="pref_update_check_app_daily">Kyk gereeld vir opdaterings</string>

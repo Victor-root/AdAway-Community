@@ -96,6 +96,7 @@
     <string name="update_error_no_network_text">Sambungan ke Internet tidak dapat diwujudkan. Sila semak sambungan peranti anda.</string>
     <string name="update_error_download_title">Sumber hosts gagal dimuat turun</string>
     <string name="update_error_download_text">Tiada satu pun sumber hosts anda yang didayakan dapat dihubungi. Sila pastikan anda disambungkan ke Internet dengan betul.</string>
+    <string name="update_error_some_failed_text">Sesetengah sumber hosts anda tidak dapat dikemas kini. Yang lain telah diterapkan.</string>
     <string name="update_error_failed_source">• %1$s: %2$s</string>
     <string name="update_error_apply_title">Fail peribadi gagal dibuat</string>
     <string name="update_error_apply_text">Fail peribadi untuk membina sumber hosts baharu tidak dapat dibuat. Sila semak ruang kosong yang tersedia pada peranti anda.</string>

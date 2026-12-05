@@ -28,6 +28,8 @@
     <string name="pref_update_title">Opdateringer</string>
     <string name="pref_update_enable_notifications">Notifikationer er slået fra</string>
     <string name="pref_update_enable_notifications_summary">Appens notifikationer vises ikke. Tryk for at slå dem til.</string>
+    <string name="pref_update_notifications_enabled">Notifikationer er slået til</string>
+    <string name="pref_update_notifications_enabled_summary">Tryk for at administrere dem.</string>
     <string name="pref_update_app_category">Appopdateringer</string>
     <string name="pref_update_check_app_startup">Søg efter opdatering ved start</string>
     <string name="pref_update_check_app_daily">Søg jævnligt efter opdatering</string>

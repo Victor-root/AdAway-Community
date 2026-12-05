@@ -28,6 +28,8 @@
     <string name="pref_update_title">Aktualizácie</string>
     <string name="pref_update_enable_notifications">Upozornenia sú vypnuté</string>
     <string name="pref_update_enable_notifications_summary">Upozornenia aplikácie sa nebudú zobrazovať. Klepnutím ich zapnete.</string>
+    <string name="pref_update_notifications_enabled">Upozornenia sú zapnuté</string>
+    <string name="pref_update_notifications_enabled_summary">Klepnutím ich môžete spravovať.</string>
     <string name="pref_update_app_category">Aktualizácie aplikácie</string>
     <string name="pref_update_check_app_startup">Kontrolovať aktualizácie pri spustení</string>
     <string name="pref_update_check_app_daily">Pravidelne kontrolovať aktualizácie</string>

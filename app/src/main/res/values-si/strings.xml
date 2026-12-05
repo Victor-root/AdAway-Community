@@ -96,6 +96,7 @@
     <string name="update_error_no_network_text">අන්තර්ජාලයට සම්බන්ධ විය නොහැකි විය. කරුණාකර ඔබේ උපාංගයේ සම්බන්ධතාව පරීක්ෂා කරන්න.</string>
     <string name="update_error_download_title">hosts මූලාශ්‍රය බාගත කිරීමට නොහැකි විය</string>
     <string name="update_error_download_text">ඔබ සක්‍රීය කළ hosts මූලාශ්‍ර කිසිවකට ළඟා විය නොහැක. කරුණාකර ඔබ අන්තර්ජාලයට නිසි ලෙස සම්බන්ධ වී ඇති බව පරීක්ෂා කරන්න.</string>
+    <string name="update_error_some_failed_text">ඔබේ hosts මූලාශ්‍ර කිහිපයක් යාවත්කාලීන කළ නොහැකි විය. අනෙක් ඒවා යොදන ලදී.</string>
     <string name="update_error_failed_source">• %1$s: %2$s</string>
     <string name="update_error_apply_title">පෞද්ගලික ගොනුව සෑදීමට නොහැකි විය</string>
     <string name="update_error_apply_text">නව hosts මූලාශ්‍රයක් ගොඩනැගීමට පෞද්ගලික ගොනුවක් සෑදිය නොහැකි විය. කරුණාකර ඔබේ උපාංගයේ ඇති නිදහස් ඉඩ පරීක්ෂා කරන්න.</string>

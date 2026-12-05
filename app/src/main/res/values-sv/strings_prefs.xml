@@ -28,6 +28,8 @@
     <string name="pref_update_title">Uppdateringar</string>
     <string name="pref_update_enable_notifications">Aviseringar är inaktiverade</string>
     <string name="pref_update_enable_notifications_summary">Appens aviseringar visas inte. Tryck för att aktivera dem.</string>
+    <string name="pref_update_notifications_enabled">Aviseringar är aktiverade</string>
+    <string name="pref_update_notifications_enabled_summary">Tryck för att hantera dem.</string>
     <string name="pref_update_app_category">Appuppdateringar</string>
     <string name="pref_update_check_app_startup">Sök efter uppdatering vid start</string>
     <string name="pref_update_check_app_daily">Sök regelbundet efter uppdatering</string>

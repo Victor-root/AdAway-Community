@@ -28,6 +28,8 @@
     <string name="pref_update_title">Anovamientos</string>
     <string name="pref_update_enable_notifications">Les notificaciones tán desactivaes</string>
     <string name="pref_update_enable_notifications_summary">Nun se van amosar les notificaciones de l’aplicación. Toca pa activales.</string>
+    <string name="pref_update_notifications_enabled">Les notificaciones tán activaes</string>
+    <string name="pref_update_notifications_enabled_summary">Toca pa xestionales.</string>
     <string name="pref_update_app_category">Anovamientos de l’aplicación</string>
     <string name="pref_update_check_app_startup">Comprobar si hai anovamientos al aniciar</string>
     <string name="pref_update_check_app_daily">Comprobar periódicamente si hai anovamientos</string>

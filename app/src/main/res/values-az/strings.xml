@@ -96,6 +96,7 @@
     <string name="update_error_no_network_text">İnternetlə əlaqə qurmaq mümkün olmadı. Lütfən, cihazınızın bağlantısını yoxlayın.</string>
     <string name="update_error_download_title">Hosts mənbəsini endirmək alınmadı</string>
     <string name="update_error_download_text">Aktiv etdiyiniz hosts mənbələrinin heç birinə çatmaq mümkün deyil. Lütfən, internetə düzgün qoşulduğunuzu yoxlayın.</string>
+    <string name="update_error_some_failed_text">Hosts mənbələrinizdən bəziləri yenilənə bilmədi. Digərləri tətbiq edildi.</string>
     <string name="update_error_failed_source">• %1$s: %2$s</string>
     <string name="update_error_apply_title">Şəxsi fayl yaratmaq alınmadı</string>
     <string name="update_error_apply_text">Yeni hosts mənbəsi qurmaq üçün şəxsi fayl yaratmaq mümkün olmadı. Lütfən, cihazınızdakı boş yeri yoxlayın.</string>

@@ -28,6 +28,8 @@
     <string name="pref_update_title">التحديثات</string>
     <string name="pref_update_enable_notifications">الإشعارات معطّلة</string>
     <string name="pref_update_enable_notifications_summary">لن تظهر إشعارات التطبيق. انقر لتفعيلها.</string>
+    <string name="pref_update_notifications_enabled">الإشعارات مفعّلة</string>
+    <string name="pref_update_notifications_enabled_summary">انقر لإدارتها.</string>
     <string name="pref_update_app_category">تحديثات التطبيق</string>
     <string name="pref_update_check_app_startup">التحقق من وجود تحديث عند بدء التشغيل</string>
     <string name="pref_update_check_app_daily">التحقق من وجود تحديث بشكل دوري</string>

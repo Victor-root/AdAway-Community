@@ -96,6 +96,7 @@
     <string name="update_error_no_network_text">Tidak dapat terhubung ke internet. Periksa konektivitas perangkat Anda.</string>
     <string name="update_error_download_title">Gagal mengunduh sumber hosts</string>
     <string name="update_error_download_text">Tidak ada sumber hosts aktif Anda yang dapat dijangkau. Pastikan perangkat Anda terhubung ke internet dengan baik.</string>
+    <string name="update_error_some_failed_text">Beberapa sumber hosts Anda tidak dapat diperbarui. Sumber lainnya telah diterapkan.</string>
     <string name="update_error_failed_source">• %1$s: %2$s</string>
     <string name="update_error_apply_title">Gagal membuat file pribadi</string>
     <string name="update_error_apply_text">Tidak dapat membuat file pribadi untuk menyusun sumber hosts baru. Periksa ruang kosong yang tersedia di perangkat Anda.</string>

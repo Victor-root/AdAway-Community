@@ -96,6 +96,7 @@
     <string name="update_error_no_network_text">Nu se poate stabili o conexiune la internet. Verificați conectivitatea dispozitivului.</string>
     <string name="update_error_download_title">Descărcarea sursei hosts a eșuat</string>
     <string name="update_error_download_text">Nicio sursă hosts activată nu este accesibilă. Verificați dacă dispozitivul este conectat corect la internet.</string>
+    <string name="update_error_some_failed_text">Unele dintre sursele hosts nu au putut fi actualizate. Celelalte au fost aplicate.</string>
     <string name="update_error_failed_source">• %1$s: %2$s</string>
     <string name="update_error_apply_title">Crearea fișierului privat a eșuat</string>
     <string name="update_error_apply_text">Nu se poate crea un fișier privat pentru construirea unei noi surse hosts. Verificați spațiul liber disponibil pe dispozitiv.</string>

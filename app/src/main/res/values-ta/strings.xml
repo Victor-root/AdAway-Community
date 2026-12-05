@@ -96,6 +96,7 @@
     <string name="update_error_no_network_text">இணையத்துடன் இணைக்க முடியவில்லை. உங்கள் சாதனத்தின் இணைப்பைச் சரிபார்க்கவும்.</string>
     <string name="update_error_download_title">hosts மூலத்தைப் பதிவிறக்க முடியவில்லை</string>
     <string name="update_error_download_text">நீங்கள் இயக்கியுள்ள hosts மூலங்களில் எதையும் அடைய முடியவில்லை. நீங்கள் இணையத்துடன் சரியாக இணைக்கப்பட்டுள்ளீர்களா எனச் சரிபார்க்கவும்.</string>
+    <string name="update_error_some_failed_text">உங்கள் hosts மூலங்களில் சிலவற்றைப் புதுப்பிக்க முடியவில்லை. மற்றவை பயன்படுத்தப்பட்டன.</string>
     <string name="update_error_failed_source">• %1$s: %2$s</string>
     <string name="update_error_apply_title">தனிப்பட்ட கோப்பை உருவாக்க முடியவில்லை</string>
     <string name="update_error_apply_text">புதிய hosts மூலத்தை உருவாக்குவதற்கான தனிப்பட்ட கோப்பை உருவாக்க முடியவில்லை. உங்கள் சாதனத்தில் உள்ள காலி இடத்தைச் சரிபார்க்கவும்.</string>

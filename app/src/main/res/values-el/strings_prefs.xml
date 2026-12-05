@@ -28,6 +28,8 @@
     <string name="pref_update_title">Ενημερώσεις</string>
     <string name="pref_update_enable_notifications">Οι ειδοποιήσεις είναι απενεργοποιημένες</string>
     <string name="pref_update_enable_notifications_summary">Οι ειδοποιήσεις της εφαρμογής δεν θα εμφανίζονται. Πατήστε για να τις ενεργοποιήσετε.</string>
+    <string name="pref_update_notifications_enabled">Οι ειδοποιήσεις είναι ενεργοποιημένες</string>
+    <string name="pref_update_notifications_enabled_summary">Πατήστε για να τις διαχειριστείτε.</string>
     <string name="pref_update_app_category">Ενημερώσεις εφαρμογής</string>
     <string name="pref_update_check_app_startup">Έλεγχος για ενημέρωση κατά την εκκίνηση</string>
     <string name="pref_update_check_app_daily">Περιοδικός έλεγχος για ενημέρωση</string>

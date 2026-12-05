@@ -28,6 +28,8 @@
     <string name="pref_update_title">Updates</string>
     <string name="pref_update_enable_notifications">Meldingen zijn uitgeschakeld</string>
     <string name="pref_update_enable_notifications_summary">Meldingen van de app worden niet getoond. Tik om ze in te schakelen.</string>
+    <string name="pref_update_notifications_enabled">Meldingen zijn ingeschakeld</string>
+    <string name="pref_update_notifications_enabled_summary">Tik om ze te beheren.</string>
     <string name="pref_update_app_category">App-updates</string>
     <string name="pref_update_check_app_startup">Bij het opstarten op updates controleren</string>
     <string name="pref_update_check_app_daily">Regelmatig op updates controleren</string>

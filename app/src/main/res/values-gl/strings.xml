@@ -96,6 +96,7 @@
     <string name="update_error_no_network_text">Non se puido establecer unha conexión a Internet. Comproba a conectividade do dispositivo.</string>
     <string name="update_error_download_title">Non se puido descargar a fonte de hosts</string>
     <string name="update_error_download_text">Non se pode acceder a ningunha das fontes de hosts activadas. Comproba que tes conexión a Internet.</string>
+    <string name="update_error_some_failed_text">Non se puideron actualizar algunhas das túas fontes de hosts. As outras aplicáronse.</string>
     <string name="update_error_failed_source">• %1$s: %2$s</string>
     <string name="update_error_apply_title">Non se puido crear o ficheiro privado</string>
     <string name="update_error_apply_text">Non se puido crear un ficheiro privado para construír unha nova fonte de hosts. Comproba o espazo libre dispoñible no dispositivo.</string>

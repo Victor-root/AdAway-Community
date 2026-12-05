@@ -96,6 +96,7 @@
     <string name="update_error_no_network_text">インターネットに接続できません。端末の接続状況を確認してください。</string>
     <string name="update_error_download_title">hostsソースをダウンロードできませんでした</string>
     <string name="update_error_download_text">有効にしているhostsソースのいずれにも接続できません。インターネットに正しく接続されているか確認してください。</string>
+    <string name="update_error_some_failed_text">一部のhostsソースを更新できませんでした。その他のソースは適用されました。</string>
     <string name="update_error_failed_source">• %1$s：%2$s</string>
     <string name="update_error_apply_title">プライベートファイルを作成できませんでした</string>
     <string name="update_error_apply_text">新しいhostsソースを構築するためのプライベートファイルを作成できません。端末の空き容量を確認してください。</string>

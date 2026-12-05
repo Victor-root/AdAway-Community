@@ -96,6 +96,7 @@
     <string name="update_error_no_network_text">ইন্টারনেটের সঙ্গে সংযোগ স্থাপন করা যাচ্ছে না। অনুগ্রহ করে আপনার ডিভাইসের সংযোগ পরীক্ষা করুন।</string>
     <string name="update_error_download_title">hosts উৎস ডাউনলোড করা যায়নি</string>
     <string name="update_error_download_text">আপনার চালু করা hosts উৎসগুলোর কোনোটিতেই পৌঁছানো যাচ্ছে না। অনুগ্রহ করে নিশ্চিত করুন যে আপনি ঠিকভাবে ইন্টারনেটের সঙ্গে সংযুক্ত আছেন।</string>
+    <string name="update_error_some_failed_text">আপনার কিছু hosts উৎস আপডেট করা যায়নি। বাকিগুলো প্রয়োগ করা হয়েছে।</string>
     <string name="update_error_failed_source">• %1$s: %2$s</string>
     <string name="update_error_apply_title">ব্যক্তিগত ফাইল তৈরি করা যায়নি</string>
     <string name="update_error_apply_text">নতুন hosts উৎস তৈরির জন্য একটি ব্যক্তিগত ফাইল তৈরি করা যাচ্ছে না। অনুগ্রহ করে আপনার ডিভাইসের খালি জায়গা পরীক্ষা করুন।</string>

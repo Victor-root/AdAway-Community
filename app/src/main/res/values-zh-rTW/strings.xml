@@ -96,6 +96,7 @@
     <string name="update_error_no_network_text">無法連上網際網路，請檢查裝置的連線狀態。</string>
     <string name="update_error_download_title">無法下載 hosts 來源</string>
     <string name="update_error_download_text">你啟用的 hosts 來源全都無法連線，請確認裝置已正確連上網際網路。</string>
+    <string name="update_error_some_failed_text">你的部分 hosts 來源無法更新，其餘來源已套用。</string>
     <string name="update_error_failed_source">• %1$s：%2$s</string>
     <string name="update_error_apply_title">無法建立私人檔案</string>
     <string name="update_error_apply_text">無法建立用來產生新 hosts 來源的私人檔案，請檢查裝置的可用儲存空間。</string>

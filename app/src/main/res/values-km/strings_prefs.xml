@@ -28,6 +28,8 @@
     <string name="pref_update_title">ការធ្វើបច្ចុប្បន្នភាព</string>
     <string name="pref_update_enable_notifications">ការជូនដំណឹងត្រូវបានបិទ</string>
     <string name="pref_update_enable_notifications_summary">ការជូនដំណឹងរបស់កម្មវិធីនឹងមិនបង្ហាញទេ។ ចុចដើម្បីបើកវា។</string>
+    <string name="pref_update_notifications_enabled">ការជូនដំណឹងត្រូវបានបើក</string>
+    <string name="pref_update_notifications_enabled_summary">ចុចដើម្បីគ្រប់គ្រងវា។</string>
     <string name="pref_update_app_category">ការធ្វើបច្ចុប្បន្នភាពកម្មវិធី</string>
     <string name="pref_update_check_app_startup">ពិនិត្យរកបច្ចុប្បន្នភាពនៅពេលចាប់ផ្តើម</string>
     <string name="pref_update_check_app_daily">ពិនិត្យរកបច្ចុប្បន្នភាពជាប្រចាំ</string>

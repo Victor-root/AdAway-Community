@@ -96,6 +96,7 @@
     <string name="update_error_no_network_text">Nije moguće uspostaviti vezu s internetom. Provjerite povezivost uređaja.</string>
     <string name="update_error_download_title">Preuzimanje izvora datoteke hosts nije uspjelo</string>
     <string name="update_error_download_text">Nijedan od vaših omogućenih izvora datoteke hosts nije dostupan. Provjerite jeste li ispravno povezani s internetom.</string>
+    <string name="update_error_some_failed_text">Neke od vaših izvora datoteke hosts nisu se mogle ažurirati. Ostali su primijenjeni.</string>
     <string name="update_error_failed_source">• %1$s: %2$s</string>
     <string name="update_error_apply_title">Izrada privatne datoteke nije uspjela</string>
     <string name="update_error_apply_text">Nije moguće izraditi privatnu datoteku potrebnu za novu datoteku hosts. Provjerite slobodan prostor na uređaju.</string>

@@ -28,6 +28,8 @@
     <string name="pref_update_title">Päivitykset</string>
     <string name="pref_update_enable_notifications">Ilmoitukset on poistettu käytöstä</string>
     <string name="pref_update_enable_notifications_summary">Sovelluksen ilmoituksia ei näytetä. Ota ne käyttöön napauttamalla.</string>
+    <string name="pref_update_notifications_enabled">Ilmoitukset on otettu käyttöön</string>
+    <string name="pref_update_notifications_enabled_summary">Hallitse niitä napauttamalla.</string>
     <string name="pref_update_app_category">Sovelluspäivitykset</string>
     <string name="pref_update_check_app_startup">Tarkista päivitykset käynnistyksen yhteydessä</string>
     <string name="pref_update_check_app_daily">Tarkista päivitykset säännöllisesti</string>

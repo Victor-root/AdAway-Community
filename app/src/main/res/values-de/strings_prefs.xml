@@ -28,6 +28,8 @@
     <string name="pref_update_title">Updates</string>
     <string name="pref_update_enable_notifications">Benachrichtigungen sind deaktiviert</string>
     <string name="pref_update_enable_notifications_summary">Benachrichtigungen der App werden nicht angezeigt. Tippe hier, um sie zu aktivieren.</string>
+    <string name="pref_update_notifications_enabled">Benachrichtigungen sind aktiviert</string>
+    <string name="pref_update_notifications_enabled_summary">Tippe hier, um sie zu verwalten.</string>
     <string name="pref_update_app_category">App-Updates</string>
     <string name="pref_update_check_app_startup">Beim Start nach Updates suchen</string>
     <string name="pref_update_check_app_daily">Regelmäßig nach Updates suchen</string>

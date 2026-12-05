@@ -28,6 +28,8 @@
     <string name="pref_update_title">Yeniləmələr</string>
     <string name="pref_update_enable_notifications">Bildirişlər deaktivdir</string>
     <string name="pref_update_enable_notifications_summary">Tətbiq bildirişləri göstərilməyəcək. Aktiv etmək üçün toxunun.</string>
+    <string name="pref_update_notifications_enabled">Bildirişlər aktivdir</string>
+    <string name="pref_update_notifications_enabled_summary">İdarə etmək üçün toxunun.</string>
     <string name="pref_update_app_category">Tətbiq yeniləmələri</string>
     <string name="pref_update_check_app_startup">Başlanğıcda yeniləməni yoxlayın</string>
     <string name="pref_update_check_app_daily">Yeniləməni vaxtaşırı yoxlayın</string>

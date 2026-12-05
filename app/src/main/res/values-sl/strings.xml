@@ -96,6 +96,7 @@
     <string name="update_error_no_network_text">Povezave z internetom ni bilo mogoče vzpostaviti. Preverite povezljivost naprave.</string>
     <string name="update_error_download_title">Prenos vira hosts ni uspel</string>
     <string name="update_error_download_text">Noben od omogočenih virov hosts ni dosegljiv. Preverite, ali ste pravilno povezani z internetom.</string>
+    <string name="update_error_some_failed_text">Nekaterih virov hosts ni bilo mogoče posodobiti. Preostali so bili uporabljeni.</string>
     <string name="update_error_failed_source">• %1$s: %2$s</string>
     <string name="update_error_apply_title">Ustvarjanje zasebne datoteke ni uspelo</string>
     <string name="update_error_apply_text">Zasebne datoteke za gradnjo novega vira hosts ni bilo mogoče ustvariti. Preverite prosti prostor v napravi.</string>

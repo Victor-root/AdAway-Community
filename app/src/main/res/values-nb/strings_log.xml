@@ -15,5 +15,6 @@
     <string name="log_start_recording_button">Start opptak</string>
     <string name="log_start_recording_vpn_inactive">Start opptak (VPN er ikke aktiv)</string>
     <string name="log_vpn_inactive">Annonseblokkeringen er av: slå den på for å ta opp, siden det er VPN-en som registrerer forespørslene.</string>
+    <string name="log_no_network">Ingen nettverk: opptaket fortsetter av seg selv når nettverket er tilbake.</string>
     <string name="log_stop_recording">Stopp opptak</string>
 </resources>

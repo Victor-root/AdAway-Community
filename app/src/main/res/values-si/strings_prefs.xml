@@ -28,6 +28,8 @@
     <string name="pref_update_title">යාවත්කාලීන</string>
     <string name="pref_update_enable_notifications">දැනුම්දීම් අක්‍රීයයි</string>
     <string name="pref_update_enable_notifications_summary">යෙදුමේ දැනුම්දීම් නොපෙන්වයි. ඒවා සක්‍රීය කිරීමට තට්ටු කරන්න.</string>
+    <string name="pref_update_notifications_enabled">දැනුම්දීම් සක්‍රීයයි</string>
+    <string name="pref_update_notifications_enabled_summary">ඒවා කළමනාකරණය කිරීමට තට්ටු කරන්න.</string>
     <string name="pref_update_app_category">යෙදුම් යාවත්කාලීන</string>
     <string name="pref_update_check_app_startup">ආරම්භයේදී යාවත්කාලීන පරීක්ෂා කරන්න</string>
     <string name="pref_update_check_app_daily">කලින් කලට යාවත්කාලීන පරීක්ෂා කරන්න</string>

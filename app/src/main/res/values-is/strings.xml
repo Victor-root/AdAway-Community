@@ -96,6 +96,7 @@
     <string name="update_error_no_network_text">Ekki tókst að koma á nettengingu. Athugaðu nettengingu tækisins.</string>
     <string name="update_error_download_title">Ekki tókst að sækja hosts-uppsprettu</string>
     <string name="update_error_download_text">Ekki næst í neina af virku hosts-uppsprettunum þínum. Athugaðu hvort tækið sé rétt tengt við netið.</string>
+    <string name="update_error_some_failed_text">Ekki tókst að uppfæra sumar af hosts-uppsprettunum þínum. Hinar voru teknar í notkun.</string>
     <string name="update_error_failed_source">• %1$s: %2$s</string>
     <string name="update_error_apply_title">Ekki tókst að búa til einkaskrá</string>
     <string name="update_error_apply_text">Ekki tókst að búa til einkaskrá til að smíða nýja hosts-uppsprettu. Athugaðu laust pláss á tækinu.</string>

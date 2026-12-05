@@ -28,6 +28,8 @@
     <string name="pref_update_title">Actualizări</string>
     <string name="pref_update_enable_notifications">Notificările sunt dezactivate</string>
     <string name="pref_update_enable_notifications_summary">Notificările aplicației nu vor fi afișate. Atingeți pentru a le activa.</string>
+    <string name="pref_update_notifications_enabled">Notificările sunt activate</string>
+    <string name="pref_update_notifications_enabled_summary">Atingeți pentru a le gestiona.</string>
     <string name="pref_update_app_category">Actualizările aplicației</string>
     <string name="pref_update_check_app_startup">Căutare actualizări la pornire</string>
     <string name="pref_update_check_app_daily">Căutare periodică a actualizărilor</string>

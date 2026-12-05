@@ -28,6 +28,8 @@
     <string name="pref_update_title">Ĝisdatigoj</string>
     <string name="pref_update_enable_notifications">Sciigoj estas malŝaltitaj</string>
     <string name="pref_update_enable_notifications_summary">La sciigoj de la aplikaĵo ne aperos. Tuŝetu por ŝalti ilin.</string>
+    <string name="pref_update_notifications_enabled">Sciigoj estas ŝaltitaj</string>
+    <string name="pref_update_notifications_enabled_summary">Tuŝetu por administri ilin.</string>
     <string name="pref_update_app_category">Ĝisdatigoj de la aplikaĵo</string>
     <string name="pref_update_check_app_startup">Kontroli ĝisdatigon ĉe starto</string>
     <string name="pref_update_check_app_daily">Kontroli ĝisdatigon periode</string>

@@ -28,6 +28,8 @@
     <string name="pref_update_title">Актуализации</string>
     <string name="pref_update_enable_notifications">Известията са изключени</string>
     <string name="pref_update_enable_notifications_summary">Известията на приложението няма да се показват. Докоснете, за да ги включите.</string>
+    <string name="pref_update_notifications_enabled">Известията са включени</string>
+    <string name="pref_update_notifications_enabled_summary">Докоснете, за да ги управлявате.</string>
     <string name="pref_update_app_category">Актуализации на приложението</string>
     <string name="pref_update_check_app_startup">Проверка за актуализация при стартиране</string>
     <string name="pref_update_check_app_daily">Редовна проверка за актуализации</string>

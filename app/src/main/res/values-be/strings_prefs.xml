@@ -28,6 +28,8 @@
     <string name="pref_update_title">Абнаўленні</string>
     <string name="pref_update_enable_notifications">Апавяшчэнні адключаны</string>
     <string name="pref_update_enable_notifications_summary">Апавяшчэнні праграмы не будуць паказвацца. Націсніце, каб уключыць іх.</string>
+    <string name="pref_update_notifications_enabled">Апавяшчэнні ўключаны</string>
+    <string name="pref_update_notifications_enabled_summary">Націсніце, каб кіраваць імі.</string>
     <string name="pref_update_app_category">Абнаўленні праграмы</string>
     <string name="pref_update_check_app_startup">Правяраць абнаўленні пры запуску</string>
     <string name="pref_update_check_app_daily">Правяраць абнаўленні рэгулярна</string>

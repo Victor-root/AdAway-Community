@@ -28,6 +28,8 @@
     <string name="pref_update_title">اپ ڈیٹس</string>
     <string name="pref_update_enable_notifications">اطلاعات بند ہیں</string>
     <string name="pref_update_enable_notifications_summary">ایپ کی اطلاعات نہیں دکھائی جائیں گی۔ انہیں فعال کرنے کے لیے تھپتھپائیں۔</string>
+    <string name="pref_update_notifications_enabled">اطلاعات آن ہیں</string>
+    <string name="pref_update_notifications_enabled_summary">انہیں منظم کرنے کے لیے تھپتھپائیں۔</string>
     <string name="pref_update_app_category">ایپ کی اپ ڈیٹس</string>
     <string name="pref_update_check_app_startup">شروع ہونے پر اپ ڈیٹ چیک کریں</string>
     <string name="pref_update_check_app_daily">وقفے وقفے سے اپ ڈیٹ چیک کریں</string>

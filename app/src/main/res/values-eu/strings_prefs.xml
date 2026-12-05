@@ -28,6 +28,8 @@
     <string name="pref_update_title">Eguneraketak</string>
     <string name="pref_update_enable_notifications">Jakinarazpenak desgaituta daude</string>
     <string name="pref_update_enable_notifications_summary">Aplikazioaren jakinarazpenak ez dira bistaratuko. Sakatu gaitzeko.</string>
+    <string name="pref_update_notifications_enabled">Jakinarazpenak gaituta daude</string>
+    <string name="pref_update_notifications_enabled_summary">Sakatu kudeatzeko.</string>
     <string name="pref_update_app_category">Aplikazioaren eguneraketak</string>
     <string name="pref_update_check_app_startup">Bilatu eguneraketak abiaraztean</string>
     <string name="pref_update_check_app_daily">Bilatu eguneraketak aldizka</string>

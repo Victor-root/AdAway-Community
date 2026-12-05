@@ -15,5 +15,6 @@
     <string name="log_start_recording_button">開始記錄</string>
     <string name="log_start_recording_vpn_inactive">開始記錄（VPN 未啟用）</string>
     <string name="log_vpn_inactive">廣告封鎖已關閉：請先開啟才能記錄，因為請求是由它的 VPN 記下的。</string>
+    <string name="log_no_network">沒有網路：網路恢復後會自動繼續記錄。</string>
     <string name="log_stop_recording">停止記錄</string>
 </resources>

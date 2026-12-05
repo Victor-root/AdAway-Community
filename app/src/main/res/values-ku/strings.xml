@@ -96,6 +96,7 @@
     <string name="update_error_no_network_text">Girêdana bi înternetê re nehat çêkirin. Ji kerema xwe girêdana amûra xwe kontrol bike.</string>
     <string name="update_error_download_title">Daxistina çavkaniya hosts têk çû</string>
     <string name="update_error_download_text">Tu yek ji çavkaniyên te yên hosts yên çalak nayê gihîştin. Ji kerema xwe kontrol bike ku tu bi awayekî rast bi înternetê ve girêdayî yî.</string>
+    <string name="update_error_some_failed_text">Hin ji çavkaniyên te yên hosts nehatin nûkirin. Yên din hatin sepandin.</string>
     <string name="update_error_failed_source">• %1$s: %2$s</string>
     <string name="update_error_apply_title">Çêkirina pelê taybet têk çû</string>
     <string name="update_error_apply_text">Ji bo çêkirina çavkaniyeke hosts a nû pelekî taybet nehat çêkirin. Ji kerema xwe cihê vala yê amûra xwe kontrol bike.</string>

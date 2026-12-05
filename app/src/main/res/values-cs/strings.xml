@@ -96,6 +96,7 @@
     <string name="update_error_no_network_text">Nepodařilo se připojit k internetu. Zkontrolujte připojení zařízení.</string>
     <string name="update_error_download_title">Zdroj souboru hosts se nepodařilo stáhnout</string>
     <string name="update_error_download_text">Žádný ze zapnutých zdrojů souborů hosts není dostupný. Zkontrolujte, zda je zařízení připojené k internetu.</string>
+    <string name="update_error_some_failed_text">Některé z vašich zdrojů souborů hosts se nepodařilo aktualizovat. Ostatní byly použity.</string>
     <string name="update_error_failed_source">• %1$s: %2$s</string>
     <string name="update_error_apply_title">Nepodařilo se vytvořit soukromý soubor</string>
     <string name="update_error_apply_text">Nelze vytvořit soukromý soubor pro sestavení nového souboru hosts. Zkontrolujte volné místo v zařízení.</string>

@@ -28,6 +28,8 @@
     <string name="pref_update_title">Atnaujinimai</string>
     <string name="pref_update_enable_notifications">Pranešimai išjungti</string>
     <string name="pref_update_enable_notifications_summary">Programos pranešimai nebus rodomi. Palieskite, kad juos įjungtumėte.</string>
+    <string name="pref_update_notifications_enabled">Pranešimai įjungti</string>
+    <string name="pref_update_notifications_enabled_summary">Palieskite, kad juos tvarkytumėte.</string>
     <string name="pref_update_app_category">Programos atnaujinimai</string>
     <string name="pref_update_check_app_startup">Tikrinti, ar yra atnaujinimų, paleidžiant</string>
     <string name="pref_update_check_app_daily">Reguliariai tikrinti, ar yra atnaujinimų</string>

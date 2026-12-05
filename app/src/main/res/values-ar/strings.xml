@@ -96,6 +96,7 @@
     <string name="update_error_no_network_text">يتعذّر إنشاء اتصال بالإنترنت. يُرجى التحقق من اتصال جهازك.</string>
     <string name="update_error_download_title">تعذّر تنزيل مصدر hosts</string>
     <string name="update_error_download_text">لا يمكن الوصول إلى أي من مصادر hosts المفعّلة لديك. يُرجى التأكد من اتصالك بالإنترنت.</string>
+    <string name="update_error_some_failed_text">تعذّر تحديث بعض مصادر hosts لديك. وقد طُبّقت المصادر الأخرى.</string>
     <string name="update_error_failed_source">• %1$s: %2$s</string>
     <string name="update_error_apply_title">تعذّر إنشاء الملف الخاص</string>
     <string name="update_error_apply_text">يتعذّر إنشاء ملف خاص لبناء مصدر hosts جديد. يُرجى التحقق من المساحة الحرة على جهازك.</string>

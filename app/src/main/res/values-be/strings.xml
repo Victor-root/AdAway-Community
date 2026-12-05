@@ -96,6 +96,7 @@
     <string name="update_error_no_network_text">Не ўдалося падключыцца да інтэрнэту. Праверце злучэнне прылады.</string>
     <string name="update_error_download_title">Не ўдалося спампаваць крыніцу hosts</string>
     <string name="update_error_download_text">Ніводная з уключаных крыніц hosts недаступная. Праверце, ці ёсць у вас злучэнне з інтэрнэтам.</string>
+    <string name="update_error_some_failed_text">Некаторыя з вашых крыніц hosts не ўдалося абнавіць. Астатнія прыменены.</string>
     <string name="update_error_failed_source">• %1$s: %2$s</string>
     <string name="update_error_apply_title">Не ўдалося стварыць прыватны файл</string>
     <string name="update_error_apply_text">Не ўдалося стварыць прыватны файл для новай крыніцы hosts. Праверце, колькі вольнага месца на прыладзе.</string>

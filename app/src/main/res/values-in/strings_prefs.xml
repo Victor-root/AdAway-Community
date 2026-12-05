@@ -28,6 +28,8 @@
     <string name="pref_update_title">Pembaruan</string>
     <string name="pref_update_enable_notifications">Notifikasi dinonaktifkan</string>
     <string name="pref_update_enable_notifications_summary">Notifikasi aplikasi tidak akan ditampilkan. Ketuk untuk mengaktifkannya.</string>
+    <string name="pref_update_notifications_enabled">Notifikasi diaktifkan</string>
+    <string name="pref_update_notifications_enabled_summary">Ketuk untuk mengelolanya.</string>
     <string name="pref_update_app_category">Pembaruan aplikasi</string>
     <string name="pref_update_check_app_startup">Periksa pembaruan saat dibuka</string>
     <string name="pref_update_check_app_daily">Periksa pembaruan secara berkala</string>

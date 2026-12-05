@@ -28,6 +28,8 @@
     <string name="pref_update_title">Atualizações</string>
     <string name="pref_update_enable_notifications">As notificações estão desativadas</string>
     <string name="pref_update_enable_notifications_summary">As notificações da aplicação não serão apresentadas. Toque para as ativar.</string>
+    <string name="pref_update_notifications_enabled">As notificações estão ativadas</string>
+    <string name="pref_update_notifications_enabled_summary">Toque para as gerir.</string>
     <string name="pref_update_app_category">Atualizações da aplicação</string>
     <string name="pref_update_check_app_startup">Procurar atualizações ao iniciar</string>
     <string name="pref_update_check_app_daily">Procurar atualizações periodicamente</string>

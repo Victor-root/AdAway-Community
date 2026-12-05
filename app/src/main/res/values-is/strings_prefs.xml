@@ -28,6 +28,8 @@
     <string name="pref_update_title">Uppfærslur</string>
     <string name="pref_update_enable_notifications">Slökkt er á tilkynningum</string>
     <string name="pref_update_enable_notifications_summary">Tilkynningar forritsins birtast ekki. Ýttu til að kveikja á þeim.</string>
+    <string name="pref_update_notifications_enabled">Kveikt er á tilkynningum</string>
+    <string name="pref_update_notifications_enabled_summary">Ýttu til að stjórna þeim.</string>
     <string name="pref_update_app_category">Uppfærslur forritsins</string>
     <string name="pref_update_check_app_startup">Leita að uppfærslu við ræsingu</string>
     <string name="pref_update_check_app_daily">Leita reglulega að uppfærslu</string>

@@ -28,6 +28,8 @@
     <string name="pref_update_title">更新</string>
     <string name="pref_update_enable_notifications">通知が無効です</string>
     <string name="pref_update_enable_notifications_summary">アプリの通知が表示されません。タップして有効にします。</string>
+    <string name="pref_update_notifications_enabled">通知が有効です</string>
+    <string name="pref_update_notifications_enabled_summary">タップして管理します。</string>
     <string name="pref_update_app_category">アプリの更新</string>
     <string name="pref_update_check_app_startup">起動時に更新を確認</string>
     <string name="pref_update_check_app_daily">定期的に更新を確認</string>

@@ -28,6 +28,8 @@
     <string name="pref_update_title">അപ്ഡേറ്റുകൾ</string>
     <string name="pref_update_enable_notifications">അറിയിപ്പുകൾ പ്രവർത്തനരഹിതമാണ്</string>
     <string name="pref_update_enable_notifications_summary">ആപ്പിന്റെ അറിയിപ്പുകൾ കാണിക്കില്ല. അവ പ്രവർത്തനക്ഷമമാക്കാൻ ടാപ്പ് ചെയ്യുക.</string>
+    <string name="pref_update_notifications_enabled">അറിയിപ്പുകൾ പ്രവർത്തനക്ഷമമാണ്</string>
+    <string name="pref_update_notifications_enabled_summary">അവ നിയന്ത്രിക്കാൻ ടാപ്പ് ചെയ്യുക.</string>
     <string name="pref_update_app_category">ആപ്പ് അപ്ഡേറ്റുകൾ</string>
     <string name="pref_update_check_app_startup">ആരംഭിക്കുമ്പോൾ അപ്ഡേറ്റ് പരിശോധിക്കുക</string>
     <string name="pref_update_check_app_daily">ഇടയ്ക്കിടെ അപ്ഡേറ്റ് പരിശോധിക്കുക</string>

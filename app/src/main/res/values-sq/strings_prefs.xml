@@ -28,6 +28,8 @@
     <string name="pref_update_title">Përditësimet</string>
     <string name="pref_update_enable_notifications">Njoftimet janë çaktivizuar</string>
     <string name="pref_update_enable_notifications_summary">Njoftimet e aplikacionit nuk do të shfaqen. Trokitni për t’i aktivizuar.</string>
+    <string name="pref_update_notifications_enabled">Njoftimet janë aktivizuar</string>
+    <string name="pref_update_notifications_enabled_summary">Trokitni për t’i menaxhuar.</string>
     <string name="pref_update_app_category">Përditësimet e aplikacionit</string>
     <string name="pref_update_check_app_startup">Kontrollo për përditësim gjatë nisjes</string>
     <string name="pref_update_check_app_daily">Kontrollo periodikisht për përditësime</string>

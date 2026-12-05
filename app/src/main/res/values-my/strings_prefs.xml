@@ -28,6 +28,8 @@
     <string name="pref_update_title">အပ်ဒိတ်များ</string>
     <string name="pref_update_enable_notifications">အကြောင်းကြားချက်များကို ပိတ်ထားသည်</string>
     <string name="pref_update_enable_notifications_summary">အက်ပ်၏ အကြောင်းကြားချက်များ မပြပါ။ ဖွင့်ရန် ထိပါ။</string>
+    <string name="pref_update_notifications_enabled">အကြောင်းကြားချက်များကို ဖွင့်ထားသည်</string>
+    <string name="pref_update_notifications_enabled_summary">စီမံရန် ထိပါ။</string>
     <string name="pref_update_app_category">အက်ပ်အပ်ဒိတ်များ</string>
     <string name="pref_update_check_app_startup">စတင်သည့်အခါ အပ်ဒိတ်ကို စစ်ဆေးရန်</string>
     <string name="pref_update_check_app_daily">အပ်ဒိတ်ကို အချိန်ကာလအလိုက် စစ်ဆေးရန်</string>

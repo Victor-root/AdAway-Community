@@ -28,6 +28,8 @@
     <string name="pref_update_title">Обновления</string>
     <string name="pref_update_enable_notifications">Уведомления отключены</string>
     <string name="pref_update_enable_notifications_summary">Уведомления приложения не будут показываться. Нажмите, чтобы включить их.</string>
+    <string name="pref_update_notifications_enabled">Уведомления включены</string>
+    <string name="pref_update_notifications_enabled_summary">Нажмите, чтобы управлять ими.</string>
     <string name="pref_update_app_category">Обновления приложения</string>
     <string name="pref_update_check_app_startup">Проверять обновления при запуске</string>
     <string name="pref_update_check_app_daily">Периодически проверять обновления</string>

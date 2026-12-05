@@ -96,6 +96,7 @@
     <string name="update_error_no_network_text">לא ניתן ליצור חיבור לאינטרנט. בדוק את הקישוריות של המכשיר.</string>
     <string name="update_error_download_title">הורדת מקור ה-hosts נכשלה</string>
     <string name="update_error_download_text">אף אחד ממקורות ה-hosts שהפעלת אינו זמין. ודא שיש חיבור תקין לאינטרנט.</string>
+    <string name="update_error_some_failed_text">לא ניתן היה לעדכן חלק ממקורות ה-hosts שלך. שאר המקורות הוחלו.</string>
     <string name="update_error_failed_source">• %1$s: %2$s</string>
     <string name="update_error_apply_title">יצירת הקובץ הפרטי נכשלה</string>
     <string name="update_error_apply_text">לא ניתן ליצור קובץ פרטי לבניית מקור hosts חדש. בדוק כמה מקום פנוי יש במכשיר.</string>

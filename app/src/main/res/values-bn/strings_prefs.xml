@@ -28,6 +28,8 @@
     <string name="pref_update_title">আপডেট</string>
     <string name="pref_update_enable_notifications">বিজ্ঞপ্তি বন্ধ আছে</string>
     <string name="pref_update_enable_notifications_summary">অ্যাপের বিজ্ঞপ্তি দেখানো হবে না। চালু করতে ট্যাপ করুন।</string>
+    <string name="pref_update_notifications_enabled">বিজ্ঞপ্তি চালু আছে</string>
+    <string name="pref_update_notifications_enabled_summary">পরিচালনা করতে ট্যাপ করুন।</string>
     <string name="pref_update_app_category">অ্যাপ আপডেট</string>
     <string name="pref_update_check_app_startup">স্টার্টআপে আপডেট খুঁজুন</string>
     <string name="pref_update_check_app_daily">নিয়মিত আপডেট খুঁজুন</string>

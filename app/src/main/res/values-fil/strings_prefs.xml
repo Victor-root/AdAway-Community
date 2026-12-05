@@ -28,6 +28,8 @@
     <string name="pref_update_title">Mga update</string>
     <string name="pref_update_enable_notifications">Naka-off ang mga notification</string>
     <string name="pref_update_enable_notifications_summary">Hindi ipapakita ang mga notification ng app. I-tap para i-on ang mga ito.</string>
+    <string name="pref_update_notifications_enabled">Naka-on ang mga notification</string>
+    <string name="pref_update_notifications_enabled_summary">I-tap para pamahalaan ang mga ito.</string>
     <string name="pref_update_app_category">Mga update ng app</string>
     <string name="pref_update_check_app_startup">Tingnan kung may update sa pagsisimula</string>
     <string name="pref_update_check_app_daily">Pana-panahong tingnan kung may update</string>

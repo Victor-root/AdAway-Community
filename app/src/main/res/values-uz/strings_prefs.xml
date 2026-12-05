@@ -28,6 +28,8 @@
     <string name="pref_update_title">Yangilanishlar</string>
     <string name="pref_update_enable_notifications">Bildirishnomalar oʻchirilgan</string>
     <string name="pref_update_enable_notifications_summary">Ilova bildirishnomalari koʻrsatilmaydi. Yoqish uchun teging.</string>
+    <string name="pref_update_notifications_enabled">Bildirishnomalar yoqilgan</string>
+    <string name="pref_update_notifications_enabled_summary">Boshqarish uchun teging.</string>
     <string name="pref_update_app_category">Ilova yangilanishlari</string>
     <string name="pref_update_check_app_startup">Ishga tushganda yangilanishni tekshirish</string>
     <string name="pref_update_check_app_daily">Yangilanishni vaqti-vaqti bilan tekshirish</string>

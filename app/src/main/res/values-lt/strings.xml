@@ -96,6 +96,7 @@
     <string name="update_error_no_network_text">Nepavyko užmegzti interneto ryšio. Patikrinkite įrenginio ryšį.</string>
     <string name="update_error_download_title">Nepavyko atsisiųsti hosts šaltinio</string>
     <string name="update_error_download_text">Nepasiekiamas nė vienas jūsų įjungtas hosts šaltinis. Patikrinkite, ar tinkamai prisijungta prie interneto.</string>
+    <string name="update_error_some_failed_text">Kai kurių jūsų hosts šaltinių nepavyko atnaujinti. Kiti buvo pritaikyti.</string>
     <string name="update_error_failed_source">• %1$s: %2$s</string>
     <string name="update_error_apply_title">Nepavyko sukurti privataus failo</string>
     <string name="update_error_apply_text">Nepavyko sukurti privataus failo naujam hosts šaltiniui sudaryti. Patikrinkite, ar įrenginyje pakanka laisvos vietos.</string>

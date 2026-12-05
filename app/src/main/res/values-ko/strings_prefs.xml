@@ -28,6 +28,8 @@
     <string name="pref_update_title">업데이트</string>
     <string name="pref_update_enable_notifications">알림이 꺼져 있습니다</string>
     <string name="pref_update_enable_notifications_summary">앱 알림이 표시되지 않습니다. 탭하여 알림을 켜세요.</string>
+    <string name="pref_update_notifications_enabled">알림이 켜져 있습니다</string>
+    <string name="pref_update_notifications_enabled_summary">탭하여 알림을 관리하세요.</string>
     <string name="pref_update_app_category">앱 업데이트</string>
     <string name="pref_update_check_app_startup">시작할 때 업데이트 확인</string>
     <string name="pref_update_check_app_daily">주기적으로 업데이트 확인</string>

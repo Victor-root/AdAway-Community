@@ -96,6 +96,7 @@
     <string name="update_error_no_network_text">Не може да се установи връзка с интернет. Проверете връзката на устройството си.</string>
     <string name="update_error_download_title">Неуспешно изтегляне на източник на hosts</string>
     <string name="update_error_download_text">Нито един от включените ви източници на hosts не е достъпен. Проверете дали устройството ви е свързано с интернет.</string>
+    <string name="update_error_some_failed_text">Някои от източниците ви на hosts не можаха да бъдат актуализирани. Останалите бяха приложени.</string>
     <string name="update_error_failed_source">• %1$s: %2$s</string>
     <string name="update_error_apply_title">Неуспешно създаване на личен файл</string>
     <string name="update_error_apply_text">Не може да се създаде личен файл, в който да се изгради новият източник на hosts. Проверете свободното място на устройството си.</string>

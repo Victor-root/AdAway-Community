@@ -28,6 +28,8 @@
     <string name="pref_update_title">ਅੱਪਡੇਟ</string>
     <string name="pref_update_enable_notifications">ਸੂਚਨਾਵਾਂ ਬੰਦ ਹਨ</string>
     <string name="pref_update_enable_notifications_summary">ਐਪ ਦੀਆਂ ਸੂਚਨਾਵਾਂ ਨਹੀਂ ਦਿਖਾਈਆਂ ਜਾਣਗੀਆਂ। ਇਨ੍ਹਾਂ ਨੂੰ ਚਾਲੂ ਕਰਨ ਲਈ ਟੈਪ ਕਰੋ।</string>
+    <string name="pref_update_notifications_enabled">ਸੂਚਨਾਵਾਂ ਚਾਲੂ ਹਨ</string>
+    <string name="pref_update_notifications_enabled_summary">ਇਨ੍ਹਾਂ ਦਾ ਪ੍ਰਬੰਧ ਕਰਨ ਲਈ ਟੈਪ ਕਰੋ।</string>
     <string name="pref_update_app_category">ਐਪ ਅੱਪਡੇਟ</string>
     <string name="pref_update_check_app_startup">ਸ਼ੁਰੂ ਹੋਣ ਸਮੇਂ ਅੱਪਡੇਟ ਦੀ ਜਾਂਚ ਕਰੋ</string>
     <string name="pref_update_check_app_daily">ਨਿਯਮਿਤ ਤੌਰ ਉੱਤੇ ਅੱਪਡੇਟ ਦੀ ਜਾਂਚ ਕਰੋ</string>

@@ -28,6 +28,8 @@
     <string name="pref_update_title">Oppdateringer</string>
     <string name="pref_update_enable_notifications">Varsler er slått av</string>
     <string name="pref_update_enable_notifications_summary">Appvarsler vises ikke. Trykk for å slå dem på.</string>
+    <string name="pref_update_notifications_enabled">Varsler er slått på</string>
+    <string name="pref_update_notifications_enabled_summary">Trykk for å administrere dem.</string>
     <string name="pref_update_app_category">Appoppdateringer</string>
     <string name="pref_update_check_app_startup">Se etter oppdatering ved oppstart</string>
     <string name="pref_update_check_app_daily">Se etter oppdatering jevnlig</string>

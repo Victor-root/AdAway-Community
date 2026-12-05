@@ -96,6 +96,7 @@
     <string name="update_error_no_network_text">برقراری اتصال به اینترنت ممکن نبود. لطفاً اتصال دستگاه خود را بررسی کنید.</string>
     <string name="update_error_download_title">دانلود منبع hosts ناموفق بود</string>
     <string name="update_error_download_text">هیچ‌یک از منابع hosts فعال شما در دسترس نیست. لطفاً بررسی کنید که به اینترنت وصل هستید.</string>
+    <string name="update_error_some_failed_text">برخی از منابع hosts شما به‌روزرسانی نشدند. بقیه اعمال شدند.</string>
     <string name="update_error_failed_source">• %1$s: %2$s</string>
     <string name="update_error_apply_title">ایجاد فایل خصوصی ناموفق بود</string>
     <string name="update_error_apply_text">ایجاد فایل خصوصی برای ساخت منبع hosts جدید ممکن نبود. لطفاً فضای خالی دستگاه خود را بررسی کنید.</string>
