@@ -92,9 +92,10 @@ import org.adaway.ui.theme.controlHighlight
 import org.adaway.ui.theme.highlight
 import org.adaway.ui.theme.pastel
 import org.adaway.vpn.AlwaysOnMode
+import org.adaway.vpn.VpnStatus
 
 /** The controls of the TV home the remote moves between. */
-private enum class HomeControl { VERSION, TOGGLE, UPDATE, PERSISTENCE, THEME, BLOCKED, ALLOWED, REDIRECTED, SOURCES, SYNC, LOG, HELP, PREFERENCES }
+private enum class HomeControl { VERSION, TOGGLE, NETWORK_DNS, UPDATE, PERSISTENCE, THEME, BLOCKED, ALLOWED, REDIRECTED, SOURCES, SYNC, LOG, HELP, PREFERENCES }
 
 private enum class HomePart { HEADER, PROGRESS, STATUS, SHORTCUTS }
 
@@ -127,24 +128,35 @@ fun TvHomeScreen(state: HomeState, viewModel: HomeViewModel, navigation: HomeNav
     // The control focused last, focused again when the screen comes back, as Android does.
     var focused by rememberSaveable { mutableStateOf(HomeControl.TOGGLE) }
     val rowEntry = if (usesVpn) HomeControl.PERSISTENCE else HomeControl.THEME
+    val networkDnsOffered = state.blocking.vpnStatus == VpnStatus.DNS_UNREACHABLE
+    val belowNetworkDns = if (appUpdate != null) HomeControl.UPDATE else rowEntry
+    val aboveRow = when {
+        appUpdate != null -> HomeControl.UPDATE
+        networkDnsOffered -> HomeControl.NETWORK_DNS
+        else -> HomeControl.TOGGLE
+    }
     val links: FocusProperties.(HomeControl) -> Unit = { control ->
         val to = focus::getValue
         when (control) {
             HomeControl.VERSION -> down = to(HomeControl.REDIRECTED)
             HomeControl.TOGGLE -> {
                 right = to(HomeControl.BLOCKED)
-                down = to(if (appUpdate != null) HomeControl.UPDATE else rowEntry)
+                down = to(if (networkDnsOffered) HomeControl.NETWORK_DNS else belowNetworkDns)
+            }
+            HomeControl.NETWORK_DNS -> {
+                up = to(HomeControl.TOGGLE)
+                down = to(belowNetworkDns)
             }
             HomeControl.UPDATE -> {
-                up = to(HomeControl.TOGGLE)
+                up = to(if (networkDnsOffered) HomeControl.NETWORK_DNS else HomeControl.TOGGLE)
                 down = to(rowEntry)
             }
             HomeControl.PERSISTENCE -> {
-                up = to(HomeControl.TOGGLE)
+                up = to(aboveRow)
                 right = to(HomeControl.THEME)
             }
             HomeControl.THEME -> {
-                up = to(HomeControl.TOGGLE)
+                up = to(aboveRow)
                 if (usesVpn) left = to(HomeControl.PERSISTENCE)
             }
             HomeControl.BLOCKED -> {
@@ -233,6 +245,20 @@ fun TvHomeScreen(state: HomeState, viewModel: HomeViewModel, navigation: HomeNav
                         onClick = { if (!busy) blocking.toggle() },
                         modifier = control(HomeControl.TOGGLE).padding(top = 10.dp),
                     )
+                    if (networkDnsOffered) {
+                        PillButton(
+                            text = stringResource(R.string.home_use_network_dns),
+                            icon = R.drawable.ic_network_check_24dp,
+                            color = colors.pastelGrey.foreground,
+                            fontSize = 13.sp,
+                            onClick = {
+                                blocking.useNetworkDns()
+                                // The button goes away: the remote stays next to where it was.
+                                focus.getValue(HomeControl.TOGGLE).requestFocus()
+                            },
+                            modifier = control(HomeControl.NETWORK_DNS).padding(top = 6.dp),
+                        )
+                    }
                     appUpdate?.let { release ->
                         PillButton(
                             text = stringResource(R.string.pref_update_install_summary, release.version),

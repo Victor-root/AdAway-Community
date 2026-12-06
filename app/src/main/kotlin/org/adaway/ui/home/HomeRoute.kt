@@ -82,6 +82,7 @@ fun HomeRoute(navigation: HomeNavigation, screen: @Composable (HomeState, HomeVi
                 }
             },
             openPersistence = { persistenceMode = viewModel.alwaysOnMode() },
+            useNetworkDns = viewModel::useNetworkDns,
         ),
     )
     error?.let { UpdateErrorDialog(it, failedSources, onRetry = viewModel::sync, onHelp = navigation.openHelp, onDismiss = viewModel::dismissError) }

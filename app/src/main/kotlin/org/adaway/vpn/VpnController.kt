@@ -84,6 +84,11 @@ class VpnController(
         return true
     }
 
+    /** The user accepts the DNS servers of the network while the DNS over HTTPS server is unreachable. */
+    fun useNetworkDns() {
+        session?.useNetworkDns()
+    }
+
     /** As [ensureRunning], for callers in the background which can only tell the user by notification. */
     suspend fun ensureRunningInBackground() = notifyFailure(ensureRunning())
 

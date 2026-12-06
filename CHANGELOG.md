@@ -21,6 +21,7 @@
 
 ### ➕ Added
 
+* 🛡️ Offer the DNS of the network when a network blocks the chosen DNS over HTTPS server, which leaves the device without Internet: the user accepts it with one button, knowing the network then sees the sites visited. The DNS over HTTPS server comes back by itself as soon as it answers, and the question is asked again on another network
 * 🔐 Add DNS over HTTPS to the VPN, with Cloudflare, Google, Quad9 or a custom server, over HTTP/2 or HTTP/1.1 for the servers that only speak it. The three well-known servers are reached at their fixed addresses, and the app tells when a network blocks the chosen one
 * 🧭 Add custom DNS servers to the VPN
 * 📄 Read hosts lists with several names per line, plain domain lists and Adblock lists, whose `||domain^` rules also block the subdomains in VPN mode

@@ -104,6 +104,11 @@ class HomeViewModel(private val container: AppContainer) : ViewModel() {
         viewModelScope.launch { container.blockingController.enable() }
     }
 
+    /** The user accepts the DNS servers of the network while the DNS over HTTPS server is blocked. */
+    fun useNetworkDns() {
+        container.vpnController.useNetworkDns()
+    }
+
     fun disableBlocking() {
         viewModelScope.launch { container.blockingController.disable() }
     }

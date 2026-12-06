@@ -63,6 +63,12 @@ class VpnSession(
     private var interfaceCheckJob: Job? = null
     private var dohCheckJob: Job? = null
 
+    /**
+     * Whether the user accepted the DNS servers of the network while the DNS over HTTPS server is
+     * unreachable. It lasts until the network or the settings change, or the server answers again.
+     */
+    private var networkDnsAccepted = false
+
     /** Set once the final status is published: from then on, a new session may start. */
     @Volatile
     var isEnded = false
@@ -92,6 +98,18 @@ class VpnSession(
     /** Rebuilds the tunnel from scratch, reading the DNS servers again, at once. */
     fun rebuildNow() {
         scope.launch {
+            networkDnsAccepted = false
+            throttle.reset()
+            scheduleRebuild()
+        }
+    }
+
+    /** The user accepts that the network sees the names asked for, as its DNS servers are used while the chosen server is unreachable. */
+    fun useNetworkDns() {
+        scope.launch {
+            if (status != VpnStatus.DNS_UNREACHABLE) return@launch
+            diagnosticLog.info(VPN_LOG_TAG, "Network DNS accepted")
+            networkDnsAccepted = true
             throttle.reset()
             scheduleRebuild()
         }
@@ -154,6 +172,7 @@ class VpnSession(
             old == null -> scheduleRebuild()
             buildSettings(old) != buildSettings(new) && status != VpnStatus.WAITING_FOR_NETWORK -> {
                 diagnosticLog.info(VPN_LOG_TAG, "Settings changed")
+                networkDnsAccepted = false
                 throttle.reset()
                 scheduleRebuild()
             }
@@ -169,6 +188,7 @@ class VpnSession(
         when {
             target == null -> if (status != VpnStatus.WAITING_FOR_NETWORK) {
                 diagnosticLog.info(VPN_LOG_TAG, "No network")
+                networkDnsAccepted = false
                 rebuildJob?.cancel()
                 closeTunnel()
                 setStatus(VpnStatus.WAITING_FOR_NETWORK)
@@ -182,6 +202,7 @@ class VpnSession(
             running == null || rebuildJob?.isActive == true -> {}
             target != running.network -> {
                 diagnosticLog.info(VPN_LOG_TAG, "Network changed")
+                networkDnsAccepted = false
                 scheduleRebuild()
             }
             else -> {
@@ -248,7 +269,7 @@ class VpnSession(
         }
         tunnel = built
         built.run { exit -> scope.launch { onTunnelExit(built, exit) } }
-        setStatus(VpnStatus.RUNNING)
+        setStatus(if (built.standsInForDoh()) VpnStatus.DNS_FALLBACK else VpnStatus.RUNNING)
         checkInterfacePeriodically()
         checkDohServer(built)
     }
@@ -276,22 +297,37 @@ class VpnSession(
     }
 
     /**
-     * Tells when the DNS over HTTPS server of [running] takes no connection, as on the networks
-     * that block the well-known ones, and checks it again until it does.
+     * Tells when the DNS over HTTPS server of the settings takes no connection, as on the networks
+     * that block the well-known ones, and checks it again until it does. While the DNS servers of
+     * the network stand in for it, as the user accepted, the tunnel goes back to it once it answers.
      */
     private fun checkDohServer(running: ActiveTunnel) {
-        val selection = running.selection as? DnsUpstream.Https ?: return
+        val url = settings?.takeIf { it.vpnDnsMode == VpnDnsMode.HTTPS }?.vpnDohUrl ?: return
+        val standingIn = running.standsInForDoh()
         dohCheckJob = scope.launch {
             while (true) {
-                val reachable = withContext(Dispatchers.IO) { builder.dohReachable(running.network, selection.url) }
+                val reachable = withContext(Dispatchers.IO) { builder.dohReachable(running.network, url) }
                 if (running !== tunnel) return@launch
-                if (!reachable) diagnosticLog.warn(VPN_LOG_TAG, "DNS over HTTPS server unreachable")
-                setStatus(if (reachable) VpnStatus.RUNNING else VpnStatus.DNS_UNREACHABLE)
-                if (reachable) return@launch
+                if (standingIn) {
+                    if (reachable) {
+                        diagnosticLog.info(VPN_LOG_TAG, "DNS over HTTPS server reachable again")
+                        networkDnsAccepted = false
+                        throttle.reset()
+                        scheduleRebuild()
+                        return@launch
+                    }
+                } else {
+                    if (!reachable) diagnosticLog.warn(VPN_LOG_TAG, "DNS over HTTPS server unreachable")
+                    setStatus(if (reachable) VpnStatus.RUNNING else VpnStatus.DNS_UNREACHABLE)
+                    if (reachable) return@launch
+                }
                 delay(DOH_CHECK_MILLIS)
             }
         }
     }
+
+    /** Whether the DNS servers of the network answer for the DNS over HTTPS server the user chose. */
+    private fun ActiveTunnel.standsInForDoh() = settings?.vpnDnsMode == VpnDnsMode.HTTPS && selection !is DnsUpstream.Https
 
     private fun closeTunnel() {
         interfaceCheckJob?.cancel()
@@ -325,7 +361,7 @@ class VpnSession(
         val settings = settings
         val custom = settings?.vpnCustomDnsServers.orEmpty().mapNotNull(::numericAddress)
         return when {
-            settings?.vpnDnsMode == VpnDnsMode.HTTPS -> DnsUpstream.Https(settings.vpnDohUrl)
+            settings?.vpnDnsMode == VpnDnsMode.HTTPS && !networkDnsAccepted -> DnsUpstream.Https(settings.vpnDohUrl)
             settings?.vpnDnsMode == VpnDnsMode.CUSTOM && custom.isNotEmpty() -> DnsUpstream.Servers(custom, usesFallback = false)
             else -> DnsServerSelection.select(
                 networkServers = networks.dnsServers(network),

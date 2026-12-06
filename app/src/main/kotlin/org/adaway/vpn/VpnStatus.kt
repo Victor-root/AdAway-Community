@@ -7,6 +7,9 @@ enum class VpnStatus {
 
     /** Running, but the DNS over HTTPS server does not take a connection on this network. */
     DNS_UNREACHABLE,
+
+    /** Running on the DNS servers of the network, as the user accepted while the DNS over HTTPS server is unreachable. */
+    DNS_FALLBACK,
     WAITING_FOR_NETWORK,
     RECONNECTING,
 
@@ -16,5 +19,5 @@ enum class VpnStatus {
 
     /** Whether the service runs, in the foreground, in this status. */
     fun isServiceAlive() =
-        this == STARTING || this == RUNNING || this == DNS_UNREACHABLE || this == WAITING_FOR_NETWORK || this == RECONNECTING
+        this == STARTING || this == RUNNING || this == DNS_UNREACHABLE || this == DNS_FALLBACK || this == WAITING_FOR_NETWORK || this == RECONNECTING
 }

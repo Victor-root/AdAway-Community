@@ -80,6 +80,7 @@ private class HomeScreenActions(
     val sync: () -> Unit,
     val toggleBlocking: () -> Unit,
     val openPersistence: () -> Unit,
+    val useNetworkDns: () -> Unit,
     val dismissLegacyImportFailure: () -> Unit,
 )
 
@@ -119,6 +120,7 @@ fun HomeScreen(state: HomeState, viewModel: HomeViewModel, navigation: HomeNavig
             sync = viewModel::sync,
             toggleBlocking = blocking.toggle,
             openPersistence = blocking.openPersistence,
+            useNetworkDns = blocking.useNetworkDns,
             dismissLegacyImportFailure = viewModel::dismissLegacyImportFailure,
         ),
     )
@@ -167,7 +169,7 @@ private fun HomeLayout(state: HomeState, progress: UpdateProgress?, statusMessag
                 SourcesCard(state.sources, busy, statusMessage?.let { statusMessageText(it, usesVpn) }, actions, modifier = Modifier.padding(bottom = 20.dp))
                 if (usesVpn) {
                     blockingDetail(state.blocking.vpnStatus)?.let { detail ->
-                        BlockingStatusCard(state.blocking, detail, actions.toggleBlocking, modifier = Modifier.padding(bottom = 20.dp))
+                        BlockingStatusCard(state.blocking, detail, actions.toggleBlocking, actions.useNetworkDns, modifier = Modifier.padding(bottom = 20.dp))
                     }
                 }
                 Tiles(actions)
@@ -389,22 +391,40 @@ private fun RowScope.Tile(
     }
 }
 
-/** Shown only while the VPN is between on and off. Without the consent, a tap asks for it. */
+/**
+ * Shown only while the VPN is between on and off. Without the consent, a tap asks for it. While
+ * the DNS over HTTPS server is blocked, a button lets the user accept the DNS of the network.
+ */
 @Composable
-private fun BlockingStatusCard(blocking: BlockingState, @StringRes detail: Int, toggleBlocking: () -> Unit, modifier: Modifier) {
+private fun BlockingStatusCard(blocking: BlockingState, @StringRes detail: Int, toggleBlocking: () -> Unit, useNetworkDns: () -> Unit, modifier: Modifier) {
     val colors = LocalAdAwayColors.current
     val needsConsent = blocking.vpnStatus == VpnStatus.CONSENT_REQUIRED
     HomeCard(onClick = if (needsConsent) toggleBlocking else null, modifier = modifier.fillMaxWidth()) {
-        Row(modifier = Modifier.padding(16.dp), verticalAlignment = Alignment.CenterVertically) {
-            PastelIcon(R.drawable.ic_network_check_24dp, colors.pastelAmber, contentDescription = null)
-            Column(modifier = Modifier.padding(start = 16.dp)) {
+        Column(modifier = Modifier.padding(16.dp)) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                PastelIcon(R.drawable.ic_network_check_24dp, colors.pastelAmber, contentDescription = null)
+                Column(modifier = Modifier.padding(start = 16.dp)) {
+                    Text(
+                        stringResource(if (blocking.active) R.string.home_blocking_enabled else R.string.home_blocking_disabled),
+                        style = AdAwayType.subtitle1,
+                        fontWeight = FontWeight.Bold,
+                        color = colors.textPrimary,
+                    )
+                    Text(stringResource(detail), style = AdAwayType.body2, color = colors.homeCardSubtitle)
+                }
+            }
+            if (blocking.vpnStatus == VpnStatus.DNS_UNREACHABLE) {
                 Text(
-                    stringResource(if (blocking.active) R.string.home_blocking_enabled else R.string.home_blocking_disabled),
-                    style = AdAwayType.subtitle1,
-                    fontWeight = FontWeight.Bold,
-                    color = colors.textPrimary,
+                    stringResource(R.string.home_use_network_dns).uppercase(),
+                    style = AdAwayType.button,
+                    color = colors.primary,
+                    modifier = Modifier
+                        .align(Alignment.End)
+                        .padding(top = 8.dp)
+                        .clip(RoundedCornerShape(4.dp))
+                        .clickable(onClick = useNetworkDns)
+                        .padding(8.dp),
                 )
-                Text(stringResource(detail), style = AdAwayType.body2, color = colors.homeCardSubtitle)
             }
         }
     }

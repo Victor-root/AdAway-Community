@@ -15,15 +15,16 @@ import org.adaway.vpn.AlwaysOnMode
 import org.adaway.vpn.VpnStatus
 
 /** The blocking actions of the home screens. [toggle] asks for the VPN consent when needed. */
-class BlockingActions(val toggle: () -> Unit, val openPersistence: () -> Unit)
+class BlockingActions(val toggle: () -> Unit, val openPersistence: () -> Unit, val useNetworkDns: () -> Unit)
 
-/** What goes on between on and off: starting, waiting for a network, reconnecting, consent missing. */
+/** What goes on between on and off: starting, waiting for a network, reconnecting, consent missing, DNS server blocked. */
 @StringRes
 fun blockingDetail(status: VpnStatus): Int? = when (status) {
     VpnStatus.STARTING -> R.string.home_blocking_starting
     VpnStatus.WAITING_FOR_NETWORK -> R.string.home_blocking_waiting_for_network
     VpnStatus.RECONNECTING -> R.string.home_blocking_reconnecting
     VpnStatus.DNS_UNREACHABLE -> R.string.home_blocking_dns_unreachable
+    VpnStatus.DNS_FALLBACK -> R.string.home_blocking_dns_fallback
     VpnStatus.CONSENT_REQUIRED -> R.string.home_blocking_consent_required
     VpnStatus.RUNNING, VpnStatus.STOPPED -> null
 }
