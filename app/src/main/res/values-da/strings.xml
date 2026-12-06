@@ -127,6 +127,7 @@
     <string name="vpn_status_waiting_for_network">venter på netværk</string>
     <string name="vpn_status_reconnecting">genopretter forbindelsen</string>
     <string name="vpn_status_dns_unreachable">aktiv, DNS-serveren kan ikke nås</string>
+    <string name="vpn_status_dns_fallback">aktiv, netværkets DNS bruges</string>
     <string name="vpn_status_stopped">stoppet</string>
 
     <string name="home_blocking_enabled">Annonceblokering: aktiveret</string>
@@ -134,7 +135,9 @@
     <string name="home_blocking_starting">Starter…</string>
     <string name="home_blocking_waiting_for_network">Venter på en netværksforbindelse</string>
     <string name="home_blocking_reconnecting">Genopretter forbindelsen…</string>
-    <string name="home_blocking_dns_unreachable">DNS over HTTPS-serveren kan ikke nås på dette netværk: vælg en anden under Indstillinger › DNS-servere.</string>
+    <string name="home_blocking_dns_unreachable">Dette netværk blokerer DNS over HTTPS-serveren, så intet indlæses. Vælg en anden server under Indstillinger › DNS-servere, eller brug netværkets DNS indtil videre: det vil så kunne se de websteder, du besøger.</string>
+    <string name="home_blocking_dns_fallback">Dette netværk blokerer DNS over HTTPS-serveren: netværkets DNS bruges indtil videre og kan se de websteder, du besøger. DNS over HTTPS-serveren vender tilbage af sig selv, så snart den svarer.</string>
+    <string name="home_use_network_dns">Brug netværkets DNS indtil videre</string>
     <string name="home_blocking_consent_required">VPN-tilladelse påkrævet: slå annonceblokeringen til for at give den.</string>
     <string name="home_toggle_blocking">Sæt annonceblokering på pause eller genoptag den</string>
     <string name="home_enable_blocking">Aktivér annonceblokering</string>

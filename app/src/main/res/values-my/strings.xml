@@ -126,6 +126,7 @@
     <string name="vpn_status_waiting_for_network">ကွန်ရက်ကို စောင့်နေသည်</string>
     <string name="vpn_status_reconnecting">ပြန်ချိတ်ဆက်နေသည်</string>
     <string name="vpn_status_dns_unreachable">လည်ပတ်နေသည်၊ DNS ဆာဗာကို ဆက်သွယ်၍ မရပါ</string>
+    <string name="vpn_status_dns_fallback">လည်ပတ်နေသည်၊ ကွန်ရက်၏ DNS ကို အသုံးပြုနေသည်</string>
     <string name="vpn_status_stopped">ရပ်ထားသည်</string>
 
     <string name="home_blocking_enabled">ကြော်ငြာပိတ်ဆို့ခြင်း: ဖွင့်ထားသည်</string>
@@ -133,7 +134,9 @@
     <string name="home_blocking_starting">စတင်နေသည်…</string>
     <string name="home_blocking_waiting_for_network">ကွန်ရက်ချိတ်ဆက်မှုကို စောင့်နေသည်</string>
     <string name="home_blocking_reconnecting">ပြန်ချိတ်ဆက်နေသည်…</string>
-    <string name="home_blocking_dns_unreachable">ဤကွန်ရက်တွင် DNS over HTTPS ဆာဗာကို ဆက်သွယ်၍ မရပါ။ စိတ်ကြိုက်ဆက်တင်များ › DNS ဆာဗာများ တွင် အခြားတစ်ခုကို ရွေးပါ။</string>
+    <string name="home_blocking_dns_unreachable">ဤကွန်ရက်သည် DNS over HTTPS ဆာဗာကို ပိတ်ထားသဖြင့် ဘာမျှ မဖွင့်နိုင်ပါ။ စိတ်ကြိုက်ဆက်တင်များ › DNS ဆာဗာများ တွင် အခြားတစ်ခုကို ရွေးပါ၊ သို့မဟုတ် ယခုအတွက် ကွန်ရက်၏ DNS ကို အသုံးပြုပါ။ ထိုအခါ ၎င်းက သင်ဝင်ကြည့်သော ဝဘ်ဆိုက်များကို မြင်ရပါမည်။</string>
+    <string name="home_blocking_dns_fallback">ဤကွန်ရက်သည် DNS over HTTPS ဆာဗာကို ပိတ်ထားသည်။ ယခုအတွက် ကွန်ရက်၏ DNS ကို အသုံးပြုနေပြီး သင်ဝင်ကြည့်သော ဝဘ်ဆိုက်များကို ၎င်းက မြင်နိုင်သည်။ DNS over HTTPS ဆာဗာ ပြန်တုံ့ပြန်သည်နှင့် ၎င်းသည် အလိုအလျောက် ပြန်ရောက်လာပါမည်။</string>
+    <string name="home_use_network_dns">ယခုအတွက် ကွန်ရက်၏ DNS ကို အသုံးပြုပါ</string>
     <string name="home_blocking_consent_required">VPN ခွင့်ပြုချက် လိုအပ်ပါသည်။ ခွင့်ပြုရန် ကြော်ငြာပိတ်ဆို့ခြင်းကို ဖွင့်ပါ။</string>
     <string name="home_toggle_blocking">ကြော်ငြာပိတ်ဆို့ခြင်းကို ခေတ္တရပ်/ပြန်စရန်</string>
     <string name="home_enable_blocking">ကြော်ငြာပိတ်ဆို့ခြင်းကို ဖွင့်ရန်</string>

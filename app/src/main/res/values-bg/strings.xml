@@ -127,6 +127,7 @@
     <string name="vpn_status_waiting_for_network">изчаква мрежа</string>
     <string name="vpn_status_reconnecting">свързва се отново</string>
     <string name="vpn_status_dns_unreachable">активен, DNS сървърът е недостъпен</string>
+    <string name="vpn_status_dns_fallback">активен, използва се DNS на мрежата</string>
     <string name="vpn_status_stopped">спрян</string>
 
     <string name="home_blocking_enabled">Блокиране на реклами: включено</string>
@@ -134,7 +135,9 @@
     <string name="home_blocking_starting">Стартиране…</string>
     <string name="home_blocking_waiting_for_network">Изчакване на мрежова връзка</string>
     <string name="home_blocking_reconnecting">Повторно свързване…</string>
-    <string name="home_blocking_dns_unreachable">Сървърът за DNS over HTTPS е недостъпен в тази мрежа: изберете друг от Настройки › DNS сървъри.</string>
+    <string name="home_blocking_dns_unreachable">Тази мрежа блокира сървъра за DNS over HTTPS, затова нищо не се зарежда. Изберете друг сървър от Настройки › DNS сървъри или засега използвайте DNS на мрежата: тогава той ще вижда сайтовете, които посещавате.</string>
+    <string name="home_blocking_dns_fallback">Тази мрежа блокира сървъра за DNS over HTTPS: засега се използва DNS на мрежата, който вижда сайтовете, които посещавате. Сървърът за DNS over HTTPS се връща сам, щом отговори.</string>
+    <string name="home_use_network_dns">Използване на DNS на мрежата засега</string>
     <string name="home_blocking_consent_required">Нужно е разрешение за VPN: включете блокирането на реклами, за да го дадете.</string>
     <string name="home_toggle_blocking">Пауза или продължаване на блокирането на реклами</string>
     <string name="home_enable_blocking">Включване на блокирането на реклами</string>

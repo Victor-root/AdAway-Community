@@ -126,6 +126,7 @@
     <string name="vpn_status_waiting_for_network">等待网络</string>
     <string name="vpn_status_reconnecting">正在重新连接</string>
     <string name="vpn_status_dns_unreachable">运行中，无法连接 DNS 服务器</string>
+    <string name="vpn_status_dns_fallback">运行中，正在使用网络 DNS</string>
     <string name="vpn_status_stopped">已停止</string>
 
     <string name="home_blocking_enabled">广告拦截：已开启</string>
@@ -133,7 +134,9 @@
     <string name="home_blocking_starting">正在启动…</string>
     <string name="home_blocking_waiting_for_network">正在等待网络连接</string>
     <string name="home_blocking_reconnecting">正在重新连接…</string>
-    <string name="home_blocking_dns_unreachable">此网络无法连接 DNS over HTTPS 服务器：请在“设置 › DNS 服务器”中选择其他服务器。</string>
+    <string name="home_blocking_dns_unreachable">此网络屏蔽了 DNS over HTTPS 服务器，因此无法加载任何内容。请在“设置 › DNS 服务器”中选择其他服务器，或暂时使用网络 DNS：它将能看到您访问的网站。</string>
+    <string name="home_blocking_dns_fallback">此网络屏蔽了 DNS over HTTPS 服务器：暂时使用网络 DNS，它能看到您访问的网站。DNS over HTTPS 服务器一旦响应就会自动恢复。</string>
+    <string name="home_use_network_dns">暂时使用网络 DNS</string>
     <string name="home_blocking_consent_required">需要 VPN 权限：开启广告拦截即可授予。</string>
     <string name="home_toggle_blocking">暂停/恢复广告拦截</string>
     <string name="home_enable_blocking">开启广告拦截</string>

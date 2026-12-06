@@ -127,6 +127,7 @@
     <string name="vpn_status_waiting_for_network">hálózatra vár</string>
     <string name="vpn_status_reconnecting">újracsatlakozás</string>
     <string name="vpn_status_dns_unreachable">aktív, a DNS-kiszolgáló nem érhető el</string>
+    <string name="vpn_status_dns_fallback">aktív, a hálózat DNS-ét használja</string>
     <string name="vpn_status_stopped">leállítva</string>
 
     <string name="home_blocking_enabled">Hirdetésblokkolás: bekapcsolva</string>
@@ -134,7 +135,9 @@
     <string name="home_blocking_starting">Indítás…</string>
     <string name="home_blocking_waiting_for_network">Várakozás a hálózati kapcsolatra</string>
     <string name="home_blocking_reconnecting">Újracsatlakozás…</string>
-    <string name="home_blocking_dns_unreachable">A DNS over HTTPS-kiszolgáló nem érhető el ezen a hálózaton: válasszon másikat a Beállítások › DNS-kiszolgálók menüpontban.</string>
+    <string name="home_blocking_dns_unreachable">Ez a hálózat blokkolja a DNS over HTTPS-kiszolgálót, ezért semmi sem töltődik be. Válasszon másik kiszolgálót a Beállítások › DNS-kiszolgálók menüpontban, vagy használja egyelőre a hálózat DNS-ét: ekkor az látni fogja a meglátogatott webhelyeket.</string>
+    <string name="home_blocking_dns_fallback">Ez a hálózat blokkolja a DNS over HTTPS-kiszolgálót: egyelőre a hálózat DNS-ét használja az alkalmazás, és az látja a meglátogatott webhelyeket. A DNS over HTTPS-kiszolgáló magától visszaáll, amint válaszol.</string>
+    <string name="home_use_network_dns">Használja egyelőre a hálózat DNS-ét</string>
     <string name="home_blocking_consent_required">VPN-engedély szükséges: kapcsolja be a hirdetésblokkolást az engedély megadásához.</string>
     <string name="home_toggle_blocking">Hirdetésblokkolás szüneteltetése/folytatása</string>
     <string name="home_enable_blocking">Hirdetésblokkolás bekapcsolása</string>

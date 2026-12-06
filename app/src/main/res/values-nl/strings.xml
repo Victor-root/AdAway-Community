@@ -127,6 +127,7 @@
     <string name="vpn_status_waiting_for_network">wacht op netwerk</string>
     <string name="vpn_status_reconnecting">verbinding wordt hersteld</string>
     <string name="vpn_status_dns_unreachable">actief, DNS-server onbereikbaar</string>
+    <string name="vpn_status_dns_fallback">actief, DNS van het netwerk wordt gebruikt</string>
     <string name="vpn_status_stopped">gestopt</string>
 
     <string name="home_blocking_enabled">Adblokkering: ingeschakeld</string>
@@ -134,7 +135,9 @@
     <string name="home_blocking_starting">Starten…</string>
     <string name="home_blocking_waiting_for_network">Wachten op een netwerkverbinding</string>
     <string name="home_blocking_reconnecting">Opnieuw verbinden…</string>
-    <string name="home_blocking_dns_unreachable">De DNS over HTTPS-server is op dit netwerk niet bereikbaar: kies een andere in Voorkeuren › DNS-servers.</string>
+    <string name="home_blocking_dns_unreachable">Dit netwerk blokkeert de DNS over HTTPS-server, dus er laadt niets. Kies een andere server in Voorkeuren › DNS-servers, of gebruik voorlopig de DNS van het netwerk: die ziet dan de sites die je bezoekt.</string>
+    <string name="home_blocking_dns_fallback">Dit netwerk blokkeert de DNS over HTTPS-server: voorlopig wordt de DNS van het netwerk gebruikt en die ziet de sites die je bezoekt. De DNS over HTTPS-server komt vanzelf terug zodra hij antwoordt.</string>
+    <string name="home_use_network_dns">Gebruik voorlopig de DNS van het netwerk</string>
     <string name="home_blocking_consent_required">VPN-toestemming nodig: schakel adblokkering in om deze te verlenen.</string>
     <string name="home_toggle_blocking">Adblokkering pauzeren/hervatten</string>
     <string name="home_enable_blocking">Adblokkering inschakelen</string>

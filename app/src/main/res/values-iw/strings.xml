@@ -128,6 +128,7 @@
     <string name="vpn_status_waiting_for_network">ממתין לרשת</string>
     <string name="vpn_status_reconnecting">מתחבר מחדש</string>
     <string name="vpn_status_dns_unreachable">פעיל, אין גישה לשרת ה-DNS</string>
+    <string name="vpn_status_dns_fallback">פעיל, משתמש ב-DNS של הרשת</string>
     <string name="vpn_status_stopped">עצור</string>
 
     <string name="home_blocking_enabled">חסימת פרסומות: מופעלת</string>
@@ -135,7 +136,9 @@
     <string name="home_blocking_starting">מתחיל…</string>
     <string name="home_blocking_waiting_for_network">ממתין לחיבור רשת</string>
     <string name="home_blocking_reconnecting">מתחבר מחדש…</string>
-    <string name="home_blocking_dns_unreachable">אין גישה לשרת DNS over HTTPS ברשת זו: בחר שרת אחר תחת העדפות › שרתי DNS.</string>
+    <string name="home_blocking_dns_unreachable">רשת זו חוסמת את שרת DNS over HTTPS, ולכן שום דבר לא נטען. בחר שרת אחר תחת העדפות › שרתי DNS, או השתמש לעת עתה ב-DNS של הרשת: הוא יראה אז את האתרים שאתה מבקר בהם.</string>
+    <string name="home_blocking_dns_fallback">רשת זו חוסמת את שרת DNS over HTTPS: לעת עתה נעשה שימוש ב-DNS של הרשת והוא רואה את האתרים שאתה מבקר בהם. שרת DNS over HTTPS יחזור מעצמו ברגע שיענה.</string>
+    <string name="home_use_network_dns">השתמש ב-DNS של הרשת לעת עתה</string>
     <string name="home_blocking_consent_required">נדרשת הרשאת VPN: הפעל את חסימת הפרסומות כדי להעניק אותה.</string>
     <string name="home_toggle_blocking">השהיה/חידוש של חסימת הפרסומות</string>
     <string name="home_enable_blocking">הפעלת חסימת פרסומות</string>

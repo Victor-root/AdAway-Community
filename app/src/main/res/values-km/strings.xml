@@ -126,6 +126,7 @@
     <string name="vpn_status_waiting_for_network">រង់ចាំបណ្តាញ</string>
     <string name="vpn_status_reconnecting">កំពុងតភ្ជាប់ឡើងវិញ</string>
     <string name="vpn_status_dns_unreachable">សកម្ម ប៉ុន្តែមិនអាចទាក់ទងម៉ាស៊ីនមេ DNS បានទេ</string>
+    <string name="vpn_status_dns_fallback">សកម្ម កំពុងប្រើ DNS របស់បណ្តាញ</string>
     <string name="vpn_status_stopped">បានឈប់</string>
 
     <string name="home_blocking_enabled">ការទប់ស្កាត់ពាណិជ្ជកម្ម: បើក</string>
@@ -133,7 +134,9 @@
     <string name="home_blocking_starting">កំពុងចាប់ផ្តើម…</string>
     <string name="home_blocking_waiting_for_network">កំពុងរង់ចាំការតភ្ជាប់បណ្តាញ</string>
     <string name="home_blocking_reconnecting">កំពុងតភ្ជាប់ឡើងវិញ…</string>
-    <string name="home_blocking_dns_unreachable">មិនអាចទាក់ទងម៉ាស៊ីនមេ DNS over HTTPS នៅលើបណ្តាញនេះបានទេ: សូមជ្រើសរើសម៉ាស៊ីនមេផ្សេងទៀតនៅក្នុង ការកំណត់ › ម៉ាស៊ីនមេ DNS។</string>
+    <string name="home_blocking_dns_unreachable">បណ្តាញនេះរារាំងម៉ាស៊ីនមេ DNS over HTTPS ដូច្នេះគ្មានអ្វីផ្ទុកបានទេ: សូមជ្រើសរើសម៉ាស៊ីនមេផ្សេងទៀតនៅក្នុង ការកំណត់ › ម៉ាស៊ីនមេ DNS ឬប្រើ DNS របស់បណ្តាញសម្រាប់ពេលនេះ ពេលនោះវានឹងឃើញគេហទំព័រដែលអ្នកចូលមើល។</string>
+    <string name="home_blocking_dns_fallback">បណ្តាញនេះរារាំងម៉ាស៊ីនមេ DNS over HTTPS: កំពុងប្រើ DNS របស់បណ្តាញសម្រាប់ពេលនេះ ហើយវាឃើញគេហទំព័រដែលអ្នកចូលមើល។ ម៉ាស៊ីនមេ DNS over HTTPS នឹងត្រឡប់មកវិញដោយខ្លួនឯង ភ្លាមៗនៅពេលវាឆ្លើយតប។</string>
+    <string name="home_use_network_dns">ប្រើ DNS របស់បណ្តាញសម្រាប់ពេលនេះ</string>
     <string name="home_blocking_consent_required">ត្រូវការការអនុញ្ញាត VPN: សូមបើកការទប់ស្កាត់ពាណិជ្ជកម្មដើម្បីផ្តល់ការអនុញ្ញាតនេះ។</string>
     <string name="home_toggle_blocking">ផ្អាក ឬបន្តការទប់ស្កាត់ពាណិជ្ជកម្ម</string>
     <string name="home_enable_blocking">បើកការទប់ស្កាត់ពាណិជ្ជកម្ម</string>

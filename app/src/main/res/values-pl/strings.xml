@@ -129,6 +129,7 @@
     <string name="vpn_status_waiting_for_network">oczekiwanie na sieć</string>
     <string name="vpn_status_reconnecting">ponowne łączenie</string>
     <string name="vpn_status_dns_unreachable">aktywny, serwer DNS nieosiągalny</string>
+    <string name="vpn_status_dns_fallback">aktywny, używa DNS sieci</string>
     <string name="vpn_status_stopped">zatrzymany</string>
 
     <string name="home_blocking_enabled">Blokowanie reklam: włączone</string>
@@ -136,7 +137,9 @@
     <string name="home_blocking_starting">Uruchamianie…</string>
     <string name="home_blocking_waiting_for_network">Oczekiwanie na połączenie z siecią</string>
     <string name="home_blocking_reconnecting">Ponowne łączenie…</string>
-    <string name="home_blocking_dns_unreachable">Serwer DNS over HTTPS jest nieosiągalny w tej sieci: wybierz inny w Ustawienia › Serwery DNS.</string>
+    <string name="home_blocking_dns_unreachable">Ta sieć blokuje serwer DNS over HTTPS, więc nic się nie ładuje. Wybierz inny w Ustawienia › Serwery DNS albo na razie użyj DNS sieci: będzie on widział odwiedzane strony.</string>
+    <string name="home_blocking_dns_fallback">Ta sieć blokuje serwer DNS over HTTPS: na razie używany jest DNS sieci, który widzi odwiedzane strony. Serwer DNS over HTTPS wróci sam, gdy tylko odpowie.</string>
+    <string name="home_use_network_dns">Użyj na razie DNS sieci</string>
     <string name="home_blocking_consent_required">Wymagane uprawnienie VPN: włącz blokowanie reklam, aby je przyznać.</string>
     <string name="home_toggle_blocking">Wstrzymaj lub wznów blokowanie reklam</string>
     <string name="home_enable_blocking">Włącz blokowanie reklam</string>

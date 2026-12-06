@@ -128,6 +128,7 @@
     <string name="vpn_status_waiting_for_network">se așteaptă rețeaua</string>
     <string name="vpn_status_reconnecting">se reconectează</string>
     <string name="vpn_status_dns_unreachable">activ, server DNS inaccesibil</string>
+    <string name="vpn_status_dns_fallback">activ, se folosește DNS-ul rețelei</string>
     <string name="vpn_status_stopped">oprit</string>
 
     <string name="home_blocking_enabled">Blocarea reclamelor: activată</string>
@@ -135,7 +136,9 @@
     <string name="home_blocking_starting">Se pornește…</string>
     <string name="home_blocking_waiting_for_network">Se așteaptă o conexiune la rețea</string>
     <string name="home_blocking_reconnecting">Se reconectează…</string>
-    <string name="home_blocking_dns_unreachable">Serverul DNS over HTTPS nu poate fi accesat în această rețea: alegeți altul din Setări › Servere DNS.</string>
+    <string name="home_blocking_dns_unreachable">Această rețea blochează serverul DNS over HTTPS, așa că nu se încarcă nimic. Alegeți alt server din Setări › Servere DNS sau folosiți deocamdată DNS-ul rețelei: acesta va vedea atunci site-urile pe care le vizitați.</string>
+    <string name="home_blocking_dns_fallback">Această rețea blochează serverul DNS over HTTPS: deocamdată se folosește DNS-ul rețelei, care vede site-urile pe care le vizitați. Serverul DNS over HTTPS revine singur imediat ce răspunde.</string>
+    <string name="home_use_network_dns">Folosiți deocamdată DNS-ul rețelei</string>
     <string name="home_blocking_consent_required">Permisiunea VPN este necesară: activați blocarea reclamelor pentru a o acorda.</string>
     <string name="home_toggle_blocking">Întrerupeți/reluați blocarea reclamelor</string>
     <string name="home_enable_blocking">Activați blocarea reclamelor</string>

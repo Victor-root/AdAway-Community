@@ -127,6 +127,7 @@
     <string name="vpn_status_waiting_for_network">atendas reton</string>
     <string name="vpn_status_reconnecting">rekonektiĝas</string>
     <string name="vpn_status_dns_unreachable">aktiva, DNS-servilo neatingebla</string>
+    <string name="vpn_status_dns_fallback">aktiva, la DNS de la reto estas uzata</string>
     <string name="vpn_status_stopped">haltinta</string>
 
     <string name="home_blocking_enabled">Reklamblokado: ŝaltita</string>
@@ -134,7 +135,9 @@
     <string name="home_blocking_starting">Ekfunkciado…</string>
     <string name="home_blocking_waiting_for_network">Atendado de retkonekto</string>
     <string name="home_blocking_reconnecting">Rekonektado…</string>
-    <string name="home_blocking_dns_unreachable">La servilo de DNS over HTTPS ne estas atingebla en ĉi tiu reto: elektu alian en Preferoj › DNS-serviloj.</string>
+    <string name="home_blocking_dns_unreachable">Ĉi tiu reto blokas la servilon de DNS over HTTPS, do nenio ŝargiĝas. Elektu alian servilon en Preferoj › DNS-serviloj, aŭ uzu la DNS de la reto provizore: ĝi tiam vidos la retejojn, kiujn vi vizitas.</string>
+    <string name="home_blocking_dns_fallback">Ĉi tiu reto blokas la servilon de DNS over HTTPS: provizore estas uzata la DNS de la reto, kiu vidas la retejojn, kiujn vi vizitas. La servilo de DNS over HTTPS revenas mem tuj kiam ĝi respondas.</string>
+    <string name="home_use_network_dns">Uzi la DNS de la reto provizore</string>
     <string name="home_blocking_consent_required">VPN-permeso necesas: ŝaltu la reklamblokadon por doni ĝin.</string>
     <string name="home_toggle_blocking">Paŭzigi/daŭrigi la reklamblokadon</string>
     <string name="home_enable_blocking">Ŝalti reklamblokadon</string>

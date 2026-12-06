@@ -127,6 +127,7 @@
     <string name="vpn_status_waiting_for_network">şəbəkə gözlənilir</string>
     <string name="vpn_status_reconnecting">yenidən qoşulur</string>
     <string name="vpn_status_dns_unreachable">aktiv, DNS serveri əlçatan deyil</string>
+    <string name="vpn_status_dns_fallback">aktiv, şəbəkənin DNS-i istifadə olunur</string>
     <string name="vpn_status_stopped">dayandırılıb</string>
 
     <string name="home_blocking_enabled">Reklam bloklama: aktiv</string>
@@ -134,7 +135,9 @@
     <string name="home_blocking_starting">Başlayır…</string>
     <string name="home_blocking_waiting_for_network">Şəbəkə bağlantısı gözlənilir</string>
     <string name="home_blocking_reconnecting">Yenidən qoşulur…</string>
-    <string name="home_blocking_dns_unreachable">DNS over HTTPS serveri bu şəbəkədə əlçatan deyil: Tənzimləmələr › DNS serverləri bölməsində başqasını seçin.</string>
+    <string name="home_blocking_dns_unreachable">Bu şəbəkə DNS over HTTPS serverini bloklayır, ona görə heç nə yüklənmir. Tənzimləmələr › DNS serverləri bölməsində başqa server seçin və ya hələlik şəbəkənin DNS-indən istifadə edin: bu halda o, ziyarət etdiyiniz saytları görəcək.</string>
+    <string name="home_blocking_dns_fallback">Bu şəbəkə DNS over HTTPS serverini bloklayır: hələlik şəbəkənin DNS-i istifadə olunur və o, ziyarət etdiyiniz saytları görür. DNS over HTTPS serveri cavab verən kimi özü geri qayıdır.</string>
+    <string name="home_use_network_dns">Hələlik şəbəkənin DNS-indən istifadə edin</string>
     <string name="home_blocking_consent_required">VPN icazəsi lazımdır: onu vermək üçün reklam bloklamanı aktiv edin.</string>
     <string name="home_toggle_blocking">Reklam bloklamanı dayandırın/davam etdirin</string>
     <string name="home_enable_blocking">Reklam bloklamanı aktiv edin</string>

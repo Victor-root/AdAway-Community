@@ -128,6 +128,7 @@
     <string name="vpn_status_waiting_for_network">esperant la xarxa</string>
     <string name="vpn_status_reconnecting">es torna a connectar</string>
     <string name="vpn_status_dns_unreachable">activa, servidor DNS inaccessible</string>
+    <string name="vpn_status_dns_fallback">activa, s’utilitza el DNS de la xarxa</string>
     <string name="vpn_status_stopped">aturada</string>
 
     <string name="home_blocking_enabled">Bloqueig d’anuncis: activat</string>
@@ -135,7 +136,9 @@
     <string name="home_blocking_starting">S’està iniciant…</string>
     <string name="home_blocking_waiting_for_network">S’està esperant una connexió de xarxa</string>
     <string name="home_blocking_reconnecting">Es torna a connectar…</string>
-    <string name="home_blocking_dns_unreachable">El servidor DNS over HTTPS no és accessible en aquesta xarxa: tria’n un altre a Preferències › Servidors DNS.</string>
+    <string name="home_blocking_dns_unreachable">Aquesta xarxa bloqueja el servidor DNS over HTTPS, així que no es carrega res. Tria’n un altre a Preferències › Servidors DNS, o utilitza el DNS de la xarxa de moment: llavors veurà els llocs que visites.</string>
+    <string name="home_blocking_dns_fallback">Aquesta xarxa bloqueja el servidor DNS over HTTPS: de moment s’utilitza el DNS de la xarxa, que veu els llocs que visites. El servidor DNS over HTTPS torna tot sol tan bon punt respon.</string>
+    <string name="home_use_network_dns">Utilitza el DNS de la xarxa de moment</string>
     <string name="home_blocking_consent_required">Cal el permís de VPN: activa el bloqueig d’anuncis per concedir-lo.</string>
     <string name="home_toggle_blocking">Posa en pausa o reprèn el bloqueig d’anuncis</string>
     <string name="home_enable_blocking">Activa el bloqueig d’anuncis</string>

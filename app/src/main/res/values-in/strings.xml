@@ -126,6 +126,7 @@
     <string name="vpn_status_waiting_for_network">menunggu jaringan</string>
     <string name="vpn_status_reconnecting">menyambung ulang</string>
     <string name="vpn_status_dns_unreachable">aktif, server DNS tidak dapat dijangkau</string>
+    <string name="vpn_status_dns_fallback">aktif, memakai DNS jaringan</string>
     <string name="vpn_status_stopped">berhenti</string>
 
     <string name="home_blocking_enabled">Pemblokiran iklan: aktif</string>
@@ -133,7 +134,9 @@
     <string name="home_blocking_starting">Memulai…</string>
     <string name="home_blocking_waiting_for_network">Menunggu koneksi jaringan</string>
     <string name="home_blocking_reconnecting">Menyambung ulang…</string>
-    <string name="home_blocking_dns_unreachable">Server DNS over HTTPS tidak dapat dijangkau di jaringan ini: pilih yang lain di Preferensi › Server DNS.</string>
+    <string name="home_blocking_dns_unreachable">Jaringan ini memblokir server DNS over HTTPS, sehingga tidak ada yang termuat. Pilih server lain di Preferensi › Server DNS, atau gunakan DNS jaringan untuk sementara: DNS tersebut akan melihat situs yang dikunjungi.</string>
+    <string name="home_blocking_dns_fallback">Jaringan ini memblokir server DNS over HTTPS: DNS jaringan dipakai untuk sementara dan dapat melihat situs yang dikunjungi. Server DNS over HTTPS akan kembali sendiri begitu merespons.</string>
+    <string name="home_use_network_dns">Gunakan DNS jaringan untuk sementara</string>
     <string name="home_blocking_consent_required">Izin VPN diperlukan: aktifkan pemblokiran iklan untuk memberikannya.</string>
     <string name="home_toggle_blocking">Jeda/lanjutkan pemblokiran iklan</string>
     <string name="home_enable_blocking">Aktifkan pemblokiran iklan</string>

@@ -126,6 +126,7 @@
     <string name="vpn_status_waiting_for_network">đang chờ mạng</string>
     <string name="vpn_status_reconnecting">đang kết nối lại</string>
     <string name="vpn_status_dns_unreachable">đang hoạt động, không kết nối được máy chủ DNS</string>
+    <string name="vpn_status_dns_fallback">đang hoạt động, dùng DNS của mạng</string>
     <string name="vpn_status_stopped">đã dừng</string>
 
     <string name="home_blocking_enabled">Chặn quảng cáo: đang bật</string>
@@ -133,7 +134,9 @@
     <string name="home_blocking_starting">Đang khởi động…</string>
     <string name="home_blocking_waiting_for_network">Đang chờ kết nối mạng</string>
     <string name="home_blocking_reconnecting">Đang kết nối lại…</string>
-    <string name="home_blocking_dns_unreachable">Không thể kết nối tới máy chủ DNS over HTTPS trên mạng này: hãy chọn máy chủ khác trong Tùy chọn › Máy chủ DNS.</string>
+    <string name="home_blocking_dns_unreachable">Mạng này chặn máy chủ DNS over HTTPS nên không có gì tải được. Hãy chọn máy chủ khác trong Tùy chọn › Máy chủ DNS, hoặc tạm dùng DNS của mạng: khi đó DNS này sẽ thấy các trang web bạn truy cập.</string>
+    <string name="home_blocking_dns_fallback">Mạng này chặn máy chủ DNS over HTTPS: hiện đang tạm dùng DNS của mạng và DNS này thấy các trang web bạn truy cập. Máy chủ DNS over HTTPS sẽ tự hoạt động lại ngay khi phản hồi.</string>
+    <string name="home_use_network_dns">Tạm dùng DNS của mạng</string>
     <string name="home_blocking_consent_required">Cần quyền VPN: hãy bật chặn quảng cáo để cấp quyền.</string>
     <string name="home_toggle_blocking">Tạm dừng/tiếp tục chặn quảng cáo</string>
     <string name="home_enable_blocking">Bật chặn quảng cáo</string>

@@ -127,6 +127,7 @@
     <string name="vpn_status_waiting_for_network">väntar på nätverk</string>
     <string name="vpn_status_reconnecting">ansluter igen</string>
     <string name="vpn_status_dns_unreachable">aktiv, DNS-servern kan inte nås</string>
+    <string name="vpn_status_dns_fallback">aktiv, nätverkets DNS används</string>
     <string name="vpn_status_stopped">stoppad</string>
 
     <string name="home_blocking_enabled">Annonsblockering: på</string>
@@ -134,7 +135,9 @@
     <string name="home_blocking_starting">Startar…</string>
     <string name="home_blocking_waiting_for_network">Väntar på en nätverksanslutning</string>
     <string name="home_blocking_reconnecting">Ansluter igen…</string>
-    <string name="home_blocking_dns_unreachable">DNS over HTTPS-servern kan inte nås på det här nätverket: välj en annan i Inställningar › DNS-servrar.</string>
+    <string name="home_blocking_dns_unreachable">Det här nätverket blockerar DNS over HTTPS-servern, så ingenting laddas. Välj en annan server i Inställningar › DNS-servrar eller använd nätverkets DNS tills vidare: den ser då vilka webbplatser du besöker.</string>
+    <string name="home_blocking_dns_fallback">Det här nätverket blockerar DNS over HTTPS-servern: nätverkets DNS används tills vidare och ser vilka webbplatser du besöker. DNS over HTTPS-servern kommer tillbaka av sig själv så fort den svarar.</string>
+    <string name="home_use_network_dns">Använd nätverkets DNS tills vidare</string>
     <string name="home_blocking_consent_required">VPN-behörighet behövs: slå på annonsblockeringen för att ge den.</string>
     <string name="home_toggle_blocking">Pausa/återuppta annonsblockeringen</string>
     <string name="home_enable_blocking">Aktivera annonsblockering</string>

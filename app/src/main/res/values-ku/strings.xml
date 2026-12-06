@@ -127,6 +127,7 @@
     <string name="vpn_status_waiting_for_network">li benda torê</string>
     <string name="vpn_status_reconnecting">ji nû ve girê dide</string>
     <string name="vpn_status_dns_unreachable">çalak, pêşkêşkera DNS nayê gihîştin</string>
+    <string name="vpn_status_dns_fallback">çalak, DNS-a torê tê bikaranîn</string>
     <string name="vpn_status_stopped">sekiniye</string>
 
     <string name="home_blocking_enabled">Astengkirina reklaman: çalak</string>
@@ -134,7 +135,9 @@
     <string name="home_blocking_starting">Dest pê dike…</string>
     <string name="home_blocking_waiting_for_network">Li benda girêdana torê ye</string>
     <string name="home_blocking_reconnecting">Ji nû ve girê dide…</string>
-    <string name="home_blocking_dns_unreachable">Pêşkêşkera DNS over HTTPS li ser vê torê nayê gihîştin: di Vebijêrk › Pêşkêşkerên DNS de yekî din hilbijêre.</string>
+    <string name="home_blocking_dns_unreachable">Ev tor pêşkêşkera DNS over HTTPS asteng dike, loma tiştek nabare. Di Vebijêrk › Pêşkêşkerên DNS de yekî din hilbijêre, an jî niha DNS-a torê bi kar bîne: wê demê ew ê malperên ku tu serdana wan dikî bibîne.</string>
+    <string name="home_blocking_dns_fallback">Ev tor pêşkêşkera DNS over HTTPS asteng dike: niha DNS-a torê tê bikaranîn û malperên ku tu serdana wan dikî dibîne. Pêşkêşkera DNS over HTTPS bi xwe vedigere gava ku bersiv bide.</string>
+    <string name="home_use_network_dns">Niha DNS-a torê bi kar bîne</string>
     <string name="home_blocking_consent_required">Destûra VPN pêwîst e: ji bo ku bidî, astengkirina reklaman çalak bike.</string>
     <string name="home_toggle_blocking">Astengkirina reklaman bisekinîne/bidomîne</string>
     <string name="home_enable_blocking">Astengkirina reklaman çalak bike</string>

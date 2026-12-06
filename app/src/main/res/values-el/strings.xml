@@ -123,13 +123,16 @@
     <string name="vpn_status_waiting_for_network">αναμονή για δίκτυο</string>
     <string name="vpn_status_reconnecting">επανασύνδεση</string>
     <string name="vpn_status_dns_unreachable">ενεργό, ο διακομιστής DNS δεν είναι προσβάσιμος</string>
+    <string name="vpn_status_dns_fallback">ενεργό, χρησιμοποιείται το DNS του δικτύου</string>
     <string name="vpn_status_stopped">ανενεργό</string>
     <string name="home_blocking_enabled">Αποκλεισμός διαφημίσεων: ενεργός</string>
     <string name="home_blocking_disabled">Αποκλεισμός διαφημίσεων: ανενεργός</string>
     <string name="home_blocking_starting">Εκκίνηση…</string>
     <string name="home_blocking_waiting_for_network">Αναμονή για σύνδεση δικτύου</string>
     <string name="home_blocking_reconnecting">Επανασύνδεση…</string>
-    <string name="home_blocking_dns_unreachable">Ο διακομιστής DNS over HTTPS δεν είναι προσβάσιμος σε αυτό το δίκτυο: επιλέξτε άλλον στις Προτιμήσεις › Διακομιστές DNS.</string>
+    <string name="home_blocking_dns_unreachable">Αυτό το δίκτυο αποκλείει τον διακομιστή DNS over HTTPS, επομένως δεν φορτώνεται τίποτα. Επιλέξτε άλλον διακομιστή στις Προτιμήσεις › Διακομιστές DNS ή χρησιμοποιήστε προς το παρόν το DNS του δικτύου: τότε θα βλέπει τους ιστότοπους που επισκέπτεστε.</string>
+    <string name="home_blocking_dns_fallback">Αυτό το δίκτυο αποκλείει τον διακομιστή DNS over HTTPS: προς το παρόν χρησιμοποιείται το DNS του δικτύου, το οποίο βλέπει τους ιστότοπους που επισκέπτεστε. Ο διακομιστής DNS over HTTPS επανέρχεται από μόνος του μόλις αποκριθεί.</string>
+    <string name="home_use_network_dns">Χρήση του DNS του δικτύου προς το παρόν</string>
     <string name="home_blocking_consent_required">Απαιτείται άδεια VPN: ενεργοποιήστε τον αποκλεισμό διαφημίσεων για να την παραχωρήσετε.</string>
     <string name="home_toggle_blocking">Παύση/συνέχιση αποκλεισμού διαφημίσεων</string>
     <string name="home_enable_blocking">Ενεργοποίηση αποκλεισμού διαφημίσεων</string>

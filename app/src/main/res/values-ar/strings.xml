@@ -131,6 +131,7 @@
     <string name="vpn_status_waiting_for_network">بانتظار الشبكة</string>
     <string name="vpn_status_reconnecting">جارٍ إعادة الاتصال</string>
     <string name="vpn_status_dns_unreachable">قيد التشغيل، تعذّر الوصول إلى خادم DNS</string>
+    <string name="vpn_status_dns_fallback">قيد التشغيل، يُستخدم DNS الشبكة</string>
     <string name="vpn_status_stopped">متوقف</string>
 
     <string name="home_blocking_enabled">حظر الإعلانات: مفعّل</string>
@@ -138,7 +139,9 @@
     <string name="home_blocking_starting">جارٍ البدء…</string>
     <string name="home_blocking_waiting_for_network">في انتظار اتصال بالشبكة</string>
     <string name="home_blocking_reconnecting">جارٍ إعادة الاتصال…</string>
-    <string name="home_blocking_dns_unreachable">تعذّر الوصول إلى خادم DNS عبر HTTPS على هذه الشبكة: اختر خادمًا آخر من التفضيلات › خوادم DNS.</string>
+    <string name="home_blocking_dns_unreachable">هذه الشبكة تحظر خادم DNS عبر HTTPS، لذلك لن يتم تحميل أي شيء. اختر خادمًا آخر من التفضيلات › خوادم DNS، أو استخدم DNS الشبكة في الوقت الحالي: عندها سيرى المواقع التي تزورها.</string>
+    <string name="home_blocking_dns_fallback">هذه الشبكة تحظر خادم DNS عبر HTTPS: يُستخدم DNS الشبكة في الوقت الحالي وهو يرى المواقع التي تزورها. يعود خادم DNS عبر HTTPS تلقائيًا بمجرد أن يستجيب.</string>
+    <string name="home_use_network_dns">استخدام DNS الشبكة حاليًا</string>
     <string name="home_blocking_consent_required">إذن VPN مطلوب: فعّل حظر الإعلانات لمنحه.</string>
     <string name="home_toggle_blocking">إيقاف حظر الإعلانات مؤقتًا أو استئنافه</string>
     <string name="home_enable_blocking">تفعيل حظر الإعلانات</string>

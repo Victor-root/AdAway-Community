@@ -127,6 +127,7 @@
     <string name="vpn_status_waiting_for_network">ootab võrku</string>
     <string name="vpn_status_reconnecting">ühendub uuesti</string>
     <string name="vpn_status_dns_unreachable">aktiivne, DNS-server pole kättesaadav</string>
+    <string name="vpn_status_dns_fallback">aktiivne, kasutusel on võrgu DNS</string>
     <string name="vpn_status_stopped">peatatud</string>
 
     <string name="home_blocking_enabled">Reklaamiblokeering: sees</string>
@@ -134,7 +135,9 @@
     <string name="home_blocking_starting">Käivitumine…</string>
     <string name="home_blocking_waiting_for_network">Võrguühenduse ootamine</string>
     <string name="home_blocking_reconnecting">Uuesti ühendumine…</string>
-    <string name="home_blocking_dns_unreachable">DNS over HTTPS-server pole selles võrgus kättesaadav: vali jaotises Seaded › DNS-serverid mõni teine.</string>
+    <string name="home_blocking_dns_unreachable">See võrk blokeerib DNS over HTTPS-serveri, mistõttu midagi ei laadita. Vali jaotises Seaded › DNS-serverid mõni teine server või kasuta praegu võrgu DNS-i: siis näeb see sinu külastatud saite.</string>
+    <string name="home_blocking_dns_fallback">See võrk blokeerib DNS over HTTPS-serveri: praegu kasutatakse võrgu DNS-i, mis näeb sinu külastatud saite. DNS over HTTPS-server naaseb ise, niipea kui see vastab.</string>
+    <string name="home_use_network_dns">Kasuta praegu võrgu DNS-i</string>
     <string name="home_blocking_consent_required">Vaja on VPN-i luba: selle andmiseks lülita reklaamiblokeering sisse.</string>
     <string name="home_toggle_blocking">Peata/jätka reklaamiblokeerimist</string>
     <string name="home_enable_blocking">Lülita reklaamiblokeering sisse</string>

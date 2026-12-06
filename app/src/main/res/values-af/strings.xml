@@ -127,6 +127,7 @@
     <string name="vpn_status_waiting_for_network">wag vir netwerk</string>
     <string name="vpn_status_reconnecting">koppel weer</string>
     <string name="vpn_status_dns_unreachable">aktief, DNS-bediener onbereikbaar</string>
+    <string name="vpn_status_dns_fallback">aktief, netwerk-DNS word gebruik</string>
     <string name="vpn_status_stopped">gestop</string>
 
     <string name="home_blocking_enabled">Advertensieblokkering: aan</string>
@@ -134,7 +135,9 @@
     <string name="home_blocking_starting">Begin tans…</string>
     <string name="home_blocking_waiting_for_network">Wag vir ’n netwerkverbinding</string>
     <string name="home_blocking_reconnecting">Koppel tans weer…</string>
-    <string name="home_blocking_dns_unreachable">Die DNS oor HTTPS-bediener kan nie op hierdie netwerk bereik word nie: kies ’n ander een in Voorkeure › DNS-bedieners.</string>
+    <string name="home_blocking_dns_unreachable">Hierdie netwerk blokkeer die DNS oor HTTPS-bediener, so niks laai nie. Kies ’n ander bediener in Voorkeure › DNS-bedieners, of gebruik vir eers die netwerk se DNS: dit sal dan die webwerwe sien wat jy besoek.</string>
+    <string name="home_blocking_dns_fallback">Hierdie netwerk blokkeer die DNS oor HTTPS-bediener: vir eers word die netwerk se DNS gebruik en dit sien die webwerwe wat jy besoek. Die DNS oor HTTPS-bediener kom vanself terug sodra dit antwoord.</string>
+    <string name="home_use_network_dns">Gebruik vir eers die netwerk-DNS</string>
     <string name="home_blocking_consent_required">VPN-toestemming nodig: skakel advertensieblokkering aan om dit te gee.</string>
     <string name="home_toggle_blocking">Onderbreek/hervat advertensieblokkering</string>
     <string name="home_enable_blocking">Skakel advertensieblokkering aan</string>

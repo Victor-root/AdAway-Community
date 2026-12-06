@@ -126,6 +126,7 @@
     <string name="vpn_status_waiting_for_network">menunggu rangkaian</string>
     <string name="vpn_status_reconnecting">menyambung semula</string>
     <string name="vpn_status_dns_unreachable">aktif, pelayan DNS tidak dapat dicapai</string>
+    <string name="vpn_status_dns_fallback">aktif, menggunakan DNS rangkaian</string>
     <string name="vpn_status_stopped">dihentikan</string>
 
     <string name="home_blocking_enabled">Penyekatan iklan: didayakan</string>
@@ -133,7 +134,9 @@
     <string name="home_blocking_starting">Memulakan…</string>
     <string name="home_blocking_waiting_for_network">Menunggu sambungan rangkaian</string>
     <string name="home_blocking_reconnecting">Menyambung semula…</string>
-    <string name="home_blocking_dns_unreachable">Pelayan DNS over HTTPS tidak dapat dicapai pada rangkaian ini: pilih pelayan lain di Pilihan › Pelayan DNS.</string>
+    <string name="home_blocking_dns_unreachable">Rangkaian ini menyekat pelayan DNS over HTTPS, jadi tiada apa yang dimuatkan. Pilih pelayan lain di Pilihan › Pelayan DNS, atau gunakan DNS rangkaian buat sementara: DNS itu akan melihat laman yang dilawati.</string>
+    <string name="home_blocking_dns_fallback">Rangkaian ini menyekat pelayan DNS over HTTPS: DNS rangkaian digunakan buat sementara dan melihat laman yang dilawati. Pelayan DNS over HTTPS kembali sendiri sebaik sahaja ia menjawab.</string>
+    <string name="home_use_network_dns">Gunakan DNS rangkaian buat sementara</string>
     <string name="home_blocking_consent_required">Kebenaran VPN diperlukan: hidupkan penyekatan iklan untuk memberikannya.</string>
     <string name="home_toggle_blocking">Jeda/sambung semula penyekatan iklan</string>
     <string name="home_enable_blocking">Dayakan penyekatan iklan</string>

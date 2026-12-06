@@ -127,6 +127,7 @@
     <string name="vpn_status_waiting_for_network">odottaa verkkoa</string>
     <string name="vpn_status_reconnecting">yhdistää uudelleen</string>
     <string name="vpn_status_dns_unreachable">käytössä, DNS-palvelimeen ei saada yhteyttä</string>
+    <string name="vpn_status_dns_fallback">käytössä, verkon DNS:ää käytetään</string>
     <string name="vpn_status_stopped">pysäytetty</string>
 
     <string name="home_blocking_enabled">Mainosten esto: käytössä</string>
@@ -134,7 +135,9 @@
     <string name="home_blocking_starting">Käynnistyy…</string>
     <string name="home_blocking_waiting_for_network">Odotetaan verkkoyhteyttä</string>
     <string name="home_blocking_reconnecting">Yhdistetään uudelleen…</string>
-    <string name="home_blocking_dns_unreachable">DNS over HTTPS -palvelimeen ei saada yhteyttä tässä verkossa: valitse toinen kohdasta Asetukset › DNS-palvelimet.</string>
+    <string name="home_blocking_dns_unreachable">Tämä verkko estää DNS over HTTPS -palvelimen, joten mikään ei lataudu. Valitse toinen palvelin kohdasta Asetukset › DNS-palvelimet tai käytä toistaiseksi verkon DNS:ää: silloin se näkee käymäsi sivustot.</string>
+    <string name="home_blocking_dns_fallback">Tämä verkko estää DNS over HTTPS -palvelimen: toistaiseksi käytetään verkon DNS:ää, joka näkee käymäsi sivustot. DNS over HTTPS -palvelin palaa itsestään heti, kun se vastaa.</string>
+    <string name="home_use_network_dns">Käytä toistaiseksi verkon DNS:ää</string>
     <string name="home_blocking_consent_required">VPN-lupa tarvitaan: ota mainosten esto käyttöön myöntääksesi sen.</string>
     <string name="home_toggle_blocking">Keskeytä tai jatka mainosten estoa</string>
     <string name="home_enable_blocking">Ota mainosten esto käyttöön</string>

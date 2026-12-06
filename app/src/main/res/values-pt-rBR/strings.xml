@@ -127,6 +127,7 @@
     <string name="vpn_status_waiting_for_network">aguardando a rede</string>
     <string name="vpn_status_reconnecting">reconectando</string>
     <string name="vpn_status_dns_unreachable">ativa, servidor DNS inacessível</string>
+    <string name="vpn_status_dns_fallback">ativa, usando o DNS da rede</string>
     <string name="vpn_status_stopped">parada</string>
 
     <string name="home_blocking_enabled">Bloqueio de anúncios: ativado</string>
@@ -134,7 +135,9 @@
     <string name="home_blocking_starting">Iniciando…</string>
     <string name="home_blocking_waiting_for_network">Aguardando uma conexão de rede</string>
     <string name="home_blocking_reconnecting">Reconectando…</string>
-    <string name="home_blocking_dns_unreachable">O servidor DNS over HTTPS está inacessível nesta rede: escolha outro em Preferências › Servidores DNS.</string>
+    <string name="home_blocking_dns_unreachable">Esta rede bloqueia o servidor DNS over HTTPS, por isso nada carrega. Escolha outro servidor em Preferências › Servidores DNS ou use o DNS da rede por enquanto: ele passará a ver os sites que você visita.</string>
+    <string name="home_blocking_dns_fallback">Esta rede bloqueia o servidor DNS over HTTPS: o DNS da rede é usado por enquanto e vê os sites que você visita. O servidor DNS over HTTPS volta sozinho assim que responder.</string>
+    <string name="home_use_network_dns">Usar o DNS da rede por enquanto</string>
     <string name="home_blocking_consent_required">Permissão de VPN necessária: ative o bloqueio de anúncios para concedê-la.</string>
     <string name="home_toggle_blocking">Pausar/retomar o bloqueio de anúncios</string>
     <string name="home_enable_blocking">Ativar o bloqueio de anúncios</string>
