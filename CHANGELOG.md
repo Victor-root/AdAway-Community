@@ -54,6 +54,7 @@
 * Stop a DNS log recording even when ad blocking is off, on phones and on Android TV, and keep telling above the log why nothing is recorded: ad blocking off, or no network
 * Keep the navigation buttons of Android readable on the screens that scroll under them
 * Keep the notifications line of the updates screen, which tells whether they are enabled
+* Keep the words of the counters and tiles of the home screen whole, shrinking them instead, when the font or the display size is large
 
 ## [6.6.1-c] - 2026-09-11
 

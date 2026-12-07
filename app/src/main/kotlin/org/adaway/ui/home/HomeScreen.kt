@@ -59,6 +59,7 @@ import org.adaway.data.db.RuleType
 import org.adaway.data.settings.BlockingMethod
 import org.adaway.sources.UpdateProgress
 import org.adaway.ui.common.PastelIcon
+import org.adaway.ui.common.WordFitText
 import org.adaway.ui.common.ruleTypeDescription
 import org.adaway.ui.common.ruleTypeIcon
 import org.adaway.ui.common.ruleTypeLabel
@@ -288,12 +289,18 @@ private fun CounterCard(type: RuleType, count: Long, onClick: () -> Unit, modifi
                     maxLines = 1,
                     autoSize = TextAutoSize.StepBased(minFontSize = 12.sp, maxFontSize = AdAwayType.large.fontSize, stepSize = 1.sp),
                 )
-                Text(label, style = AdAwayType.small, color = colors.textSecondary)
-                BasicText(
+                WordFitText(
+                    text = label,
+                    style = AdAwayType.small.copy(color = colors.textSecondary, textAlign = TextAlign.Center),
+                    minFontSize = 9.sp,
+                    maxLines = 2,
+                    modifier = Modifier.fillMaxWidth(),
+                )
+                WordFitText(
                     text = ruleTypeDescription(type),
                     style = AdAwayType.caption.copy(color = colors.homeCardSubtitle, textAlign = TextAlign.Center),
+                    minFontSize = 8.sp,
                     maxLines = 2,
-                    autoSize = TextAutoSize.StepBased(minFontSize = 8.sp, maxFontSize = 12.sp, stepSize = 1.sp),
                     modifier = Modifier.fillMaxWidth().padding(top = 2.dp),
                 )
             }
@@ -380,11 +387,11 @@ private fun RowScope.Tile(
                 autoSize = TextAutoSize.StepBased(minFontSize = 9.sp, maxFontSize = 14.sp, stepSize = 1.sp),
                 modifier = Modifier.fillMaxWidth().padding(top = 8.dp),
             )
-            Text(
-                stringResource(subtitle),
-                style = AdAwayType.caption,
-                color = colors.homeCardSubtitle,
-                textAlign = TextAlign.Center,
+            WordFitText(
+                text = stringResource(subtitle),
+                style = AdAwayType.caption.copy(color = colors.homeCardSubtitle, textAlign = TextAlign.Center),
+                minFontSize = 8.sp,
+                maxLines = 3,
                 modifier = Modifier.fillMaxWidth().padding(top = 2.dp),
             )
         }
