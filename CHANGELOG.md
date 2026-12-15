@@ -40,6 +40,8 @@
 * 📋 Tell in the DNS log that it only records while ad blocking is on
 * 🔍 Search the apps to exclude from the VPN, and select or deselect all the apps found at once
 * 📱 Gather the apps to exclude from the VPN in one screen, the user and system ones in a tab each, both excluded in the same ways: none, all but the browsers, all, or chosen one by one
+* 🔎 Search the DNS log, hide the names already blocked, and sort it by time, now its order by default
+* 🕒 Date the names of the backup files
 
 ### 🐛 Fixed
 
@@ -51,10 +53,12 @@
 * Open the release notes at their top on Android TV
 * Show the release notes without the marks of their GitHub formatting: alerts, quotes, separators and code
 * Tell which hosts sources could not be updated when the others were applied, instead of announcing a success
-* Stop a DNS log recording even when ad blocking is off, on phones and on Android TV, and keep telling above the log why nothing is recorded: ad blocking off, or no network
+* Start and stop a DNS log recording even when ad blocking is off, on phones and on Android TV, and keep telling above the log why nothing is recorded: ad blocking off, or no network
 * Keep the navigation buttons of Android readable on the screens that scroll under them
 * Keep the notifications line of the updates screen, which tells whether they are enabled
 * Keep the words of the counters and tiles of the home screen whole, shrinking them instead, when the font or the display size is large
+* Install an app update with one tap, the install permission being asked before the download
+* Wrap the buttons of the Android TV headers to a second line when they do not fit
 
 ## [6.6.1-c] - 2026-09-11
 
