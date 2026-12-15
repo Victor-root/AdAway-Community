@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">Naka-off ang ad blocking: i-on ito para makapag-record, dahil ang VPN nito ang nakakapansin sa mga request.</string>
     <string name="log_no_network">Walang network: kusang magpapatuloy ang pag-record kapag bumalik na ang network.</string>
     <string name="log_stop_recording">Itigil ang pag-record</string>
+    <string name="log_sort_chronological">Ayon sa pagkakasunod-sunod ng oras</string>
+    <string name="log_hide_blocked">Itago ang mga naka-block na kahilingan</string>
+    <string name="log_show_blocked">Ipakita ang mga naka-block na kahilingan</string>
+    <string name="log_blocked_hidden">Nakatago ang mga naka-block na kahilingan</string>
+    <string name="log_blocked_shown">Ipinapakita ang mga naka-block na kahilingan</string>
+    <string name="log_no_match">Walang kahilingang maipapakita sa paghahanap o filter na ito.</string>
+    <string name="log_more_options">Higit pang opsyon</string>
 </resources>

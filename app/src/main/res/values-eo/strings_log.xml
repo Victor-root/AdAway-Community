@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">Reklamblokado estas malŝaltita: ŝaltu ĝin por registri, ĉar ĝia VPN rimarkas la petojn.</string>
     <string name="log_no_network">Neniu reto: la registrado daŭrigos mem, kiam la reto revenos.</string>
     <string name="log_stop_recording">Halti registradon</string>
+    <string name="log_sort_chronological">Kronologia ordo</string>
+    <string name="log_hide_blocked">Kaŝu blokitajn petojn</string>
+    <string name="log_show_blocked">Montru blokitajn petojn</string>
+    <string name="log_blocked_hidden">Blokitaj petoj kaŝitaj</string>
+    <string name="log_blocked_shown">Blokitaj petoj montritaj</string>
+    <string name="log_no_match">Neniu peto montrenda per ĉi tiu serĉo aŭ filtrilo.</string>
+    <string name="log_more_options">Pliaj opcioj</string>
 </resources>

@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">Astengkirina reklaman neçalak e: ji bo tomarkirinê wê çalak bike, ji ber ku daxwazan VPN-a wê dibîne.</string>
     <string name="log_no_network">Tor tune ye: dema tor vegere tomarkirin bi xwe dîsa berdewam dike.</string>
     <string name="log_stop_recording">Tomarkirinê bisekinîne</string>
+    <string name="log_sort_chronological">Rêzkirina kronolojîk</string>
+    <string name="log_hide_blocked">Daxwazên astengkirî veşêre</string>
+    <string name="log_show_blocked">Daxwazên astengkirî nîşan bide</string>
+    <string name="log_blocked_hidden">Daxwazên astengkirî hatin veşartin</string>
+    <string name="log_blocked_shown">Daxwazên astengkirî tên nîşandan</string>
+    <string name="log_no_match">Bi vê lêgerîn an parzûnê re tu daxwaz tune ye ku were nîşandan.</string>
+    <string name="log_more_options">Vebijarkên din</string>
 </resources>

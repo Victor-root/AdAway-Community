@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">Reklam engelleme kapalı: kayıt yapmak için açın, çünkü istekleri not eden onun VPN’idir.</string>
     <string name="log_no_network">Ağ yok: ağ geri geldiğinde kayıt kendiliğinden yeniden başlar.</string>
     <string name="log_stop_recording">Kaydı durdur</string>
+    <string name="log_sort_chronological">Kronolojik sıralama</string>
+    <string name="log_hide_blocked">Engellenen istekleri gizle</string>
+    <string name="log_show_blocked">Engellenen istekleri göster</string>
+    <string name="log_blocked_hidden">Engellenen istekler gizlendi</string>
+    <string name="log_blocked_shown">Engellenen istekler gösteriliyor</string>
+    <string name="log_no_match">Bu arama veya filtreyle gösterilecek istek yok.</string>
+    <string name="log_more_options">Diğer seçenekler</string>
 </resources>

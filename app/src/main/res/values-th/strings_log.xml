@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">การบล็อกโฆษณาปิดอยู่: ต้องเปิดก่อนจึงจะบันทึกได้ เพราะ VPN ของมันเป็นตัวจดคำขอไว้</string>
     <string name="log_no_network">ไม่มีเครือข่าย: การบันทึกจะกลับมาทำงานเองเมื่อมีเครือข่าย</string>
     <string name="log_stop_recording">หยุดบันทึก</string>
+    <string name="log_sort_chronological">เรียงตามลำดับเวลา</string>
+    <string name="log_hide_blocked">ซ่อนคำขอที่ถูกบล็อก</string>
+    <string name="log_show_blocked">แสดงคำขอที่ถูกบล็อก</string>
+    <string name="log_blocked_hidden">ซ่อนคำขอที่ถูกบล็อกแล้ว</string>
+    <string name="log_blocked_shown">แสดงคำขอที่ถูกบล็อกแล้ว</string>
+    <string name="log_no_match">ไม่มีคำขอที่จะแสดงสำหรับการค้นหาหรือตัวกรองนี้</string>
+    <string name="log_more_options">ตัวเลือกเพิ่มเติม</string>
 </resources>

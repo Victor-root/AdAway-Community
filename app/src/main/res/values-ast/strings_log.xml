@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">El bloquéu de publicidá ta desactiváu: actívalu pa grabar, porque la so VPN ye la que rexistra les solicitúes.</string>
     <string name="log_no_network">Ensin rede: la grabación sigue sola cuando vuelva la rede.</string>
     <string name="log_stop_recording">Parar la grabación</string>
+    <string name="log_sort_chronological">Orde cronolóxicu</string>
+    <string name="log_hide_blocked">Anubrir les solicitúes bloquiaes</string>
+    <string name="log_show_blocked">Amosar les solicitúes bloquiaes</string>
+    <string name="log_blocked_hidden">Solicitúes bloquiaes anubríes</string>
+    <string name="log_blocked_shown">Solicitúes bloquiaes amosaes</string>
+    <string name="log_no_match">Nun hai nenguna solicitú que amosar con esta gueta o esti filtru.</string>
+    <string name="log_more_options">Más opciones</string>
 </resources>

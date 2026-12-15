@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">දැන්වීම් අවහිර කිරීම අක්‍රීයයි: පටිගත කිරීමට එය සක්‍රීය කරන්න, මන්ද ඉල්ලීම් සටහන් කරන්නේ එහි VPN එකයි.</string>
     <string name="log_no_network">ජාලය නැත: ජාලය නැවත ලැබුණු විට පටිගත කිරීම ස්වයංක්‍රීයව නැවත ආරම්භ වේ.</string>
     <string name="log_stop_recording">පටිගත කිරීම නවතන්න</string>
+    <string name="log_sort_chronological">කාලානුක්‍රමික පිළිවෙළට</string>
+    <string name="log_hide_blocked">අවහිර කළ ඉල්ලීම් සඟවන්න</string>
+    <string name="log_show_blocked">අවහිර කළ ඉල්ලීම් පෙන්වන්න</string>
+    <string name="log_blocked_hidden">අවහිර කළ ඉල්ලීම් සඟවා ඇත</string>
+    <string name="log_blocked_shown">අවහිර කළ ඉල්ලීම් පෙන්වා ඇත</string>
+    <string name="log_no_match">මෙම සෙවුම හෝ පෙරහන සමඟ පෙන්වීමට ඉල්ලීම් නැත.</string>
+    <string name="log_more_options">තවත් විකල්ප</string>
 </resources>

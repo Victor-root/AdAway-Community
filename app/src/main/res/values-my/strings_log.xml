@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">ကြော်ငြာပိတ်ဆို့ခြင်း ပိတ်ထားသည်။ မှတ်တမ်းတင်ရန် ၎င်းကို ဖွင့်ပါ၊ တောင်းဆိုမှုများကို မှတ်သားသည်မှာ ၎င်း၏ VPN ဖြစ်သောကြောင့် ဖြစ်သည်။</string>
     <string name="log_no_network">ကွန်ရက်မရှိပါ။ ကွန်ရက်ပြန်ရလာသောအခါ မှတ်တမ်းတင်ခြင်းကို အလိုအလျောက် ပြန်စပါမည်။</string>
     <string name="log_stop_recording">မှတ်တမ်းတင်ခြင်း ရပ်ရန်</string>
+    <string name="log_sort_chronological">အချိန်စဉ်အလိုက် စီရန်</string>
+    <string name="log_hide_blocked">ပိတ်ဆို့ထားသော တောင်းဆိုမှုများကို ဖျောက်ရန်</string>
+    <string name="log_show_blocked">ပိတ်ဆို့ထားသော တောင်းဆိုမှုများကို ပြရန်</string>
+    <string name="log_blocked_hidden">ပိတ်ဆို့ထားသော တောင်းဆိုမှုများကို ဖျောက်ထားသည်</string>
+    <string name="log_blocked_shown">ပိတ်ဆို့ထားသော တောင်းဆိုမှုများကို ပြထားသည်</string>
+    <string name="log_no_match">ဤရှာဖွေမှု သို့မဟုတ် စစ်ထုတ်မှုနှင့် ပြရန် တောင်းဆိုမှု မရှိပါ။</string>
+    <string name="log_more_options">နောက်ထပ် ရွေးချယ်စရာများ</string>
 </resources>

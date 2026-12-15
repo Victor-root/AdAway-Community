@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">Blokování reklam je vypnuté: pro záznam ho zapněte, protože požadavky zaznamenává jeho VPN.</string>
     <string name="log_no_network">Bez sítě: záznam se obnoví sám, jakmile se síť vrátí.</string>
     <string name="log_stop_recording">Zastavit záznam</string>
+    <string name="log_sort_chronological">Řazení podle času</string>
+    <string name="log_hide_blocked">Skrýt blokované požadavky</string>
+    <string name="log_show_blocked">Zobrazit blokované požadavky</string>
+    <string name="log_blocked_hidden">Blokované požadavky skryty</string>
+    <string name="log_blocked_shown">Blokované požadavky zobrazeny</string>
+    <string name="log_no_match">Žádný požadavek k zobrazení pro toto hledání nebo filtr.</string>
+    <string name="log_more_options">Další možnosti</string>
 </resources>

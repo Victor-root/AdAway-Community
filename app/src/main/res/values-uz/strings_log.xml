@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">Reklama bloklash oʻchiq: yozib borish uchun uni yoqing, chunki soʻrovlarni uning VPN xizmati qayd etadi.</string>
     <string name="log_no_network">Tarmoq yoʻq: tarmoq qaytganda yozib borish oʻzi davom etadi.</string>
     <string name="log_stop_recording">Yozuvni toʻxtatish</string>
+    <string name="log_sort_chronological">Xronologik saralash</string>
+    <string name="log_hide_blocked">Bloklangan soʻrovlarni yashirish</string>
+    <string name="log_show_blocked">Bloklangan soʻrovlarni koʻrsatish</string>
+    <string name="log_blocked_hidden">Bloklangan soʻrovlar yashirildi</string>
+    <string name="log_blocked_shown">Bloklangan soʻrovlar koʻrsatildi</string>
+    <string name="log_no_match">Ushbu qidiruv yoki filtr boʻyicha koʻrsatish uchun soʻrov yoʻq.</string>
+    <string name="log_more_options">Boshqa parametrlar</string>
 </resources>

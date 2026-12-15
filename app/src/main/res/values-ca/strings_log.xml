@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">El bloqueig d’anuncis està desactivat: activa’l per gravar, perquè és la seva VPN qui detecta les sol·licituds.</string>
     <string name="log_no_network">Sense xarxa: la gravació es reprèn sola quan torni la xarxa.</string>
     <string name="log_stop_recording">Atura la gravació</string>
+    <string name="log_sort_chronological">Ordre cronològic</string>
+    <string name="log_hide_blocked">Amaga les sol·licituds bloquejades</string>
+    <string name="log_show_blocked">Mostra les sol·licituds bloquejades</string>
+    <string name="log_blocked_hidden">Sol·licituds bloquejades amagades</string>
+    <string name="log_blocked_shown">Sol·licituds bloquejades mostrades</string>
+    <string name="log_no_match">Cap sol·licitud per mostrar amb aquesta cerca o aquest filtre.</string>
+    <string name="log_more_options">Més opcions</string>
 </resources>

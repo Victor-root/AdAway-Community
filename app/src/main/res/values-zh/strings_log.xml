@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">广告拦截已关闭：请先开启才能记录，因为请求是由它的 VPN 记录下来的。</string>
     <string name="log_no_network">无网络：网络恢复后将自动继续记录。</string>
     <string name="log_stop_recording">停止记录</string>
+    <string name="log_sort_chronological">按时间顺序排序</string>
+    <string name="log_hide_blocked">隐藏被拦截的请求</string>
+    <string name="log_show_blocked">显示被拦截的请求</string>
+    <string name="log_blocked_hidden">已隐藏被拦截的请求</string>
+    <string name="log_blocked_shown">已显示被拦截的请求</string>
+    <string name="log_no_match">此搜索或筛选条件下没有可显示的请求。</string>
+    <string name="log_more_options">更多选项</string>
 </resources>

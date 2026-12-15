@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">Bllokimi i reklamave është i çaktivizuar: aktivizojeni për të regjistruar, sepse kërkesat i shënon VPN-ja e tij.</string>
     <string name="log_no_network">Pa rrjet: regjistrimi rinis vetë kur rikthehet rrjeti.</string>
     <string name="log_stop_recording">Ndalo regjistrimin</string>
+    <string name="log_sort_chronological">Renditje kronologjike</string>
+    <string name="log_hide_blocked">Fshih kërkesat e bllokuara</string>
+    <string name="log_show_blocked">Shfaq kërkesat e bllokuara</string>
+    <string name="log_blocked_hidden">Kërkesat e bllokuara u fshehën</string>
+    <string name="log_blocked_shown">Kërkesat e bllokuara u shfaqën</string>
+    <string name="log_no_match">Asnjë kërkesë për t’u shfaqur me këtë kërkim ose filtër.</string>
+    <string name="log_more_options">Më shumë opsione</string>
 </resources>

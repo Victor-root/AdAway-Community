@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">Blokiranje oglasov je izklopljeno: vklopite ga za snemanje, saj zahteve beleži njegov VPN.</string>
     <string name="log_no_network">Ni omrežja: snemanje se samodejno nadaljuje, ko se omrežje vrne.</string>
     <string name="log_stop_recording">Ustavi snemanje</string>
+    <string name="log_sort_chronological">Kronološko razvrščanje</string>
+    <string name="log_hide_blocked">Skrij blokirane zahteve</string>
+    <string name="log_show_blocked">Pokaži blokirane zahteve</string>
+    <string name="log_blocked_hidden">Blokirane zahteve so skrite</string>
+    <string name="log_blocked_shown">Blokirane zahteve so prikazane</string>
+    <string name="log_no_match">Za to iskanje ali filter ni zahtev za prikaz.</string>
+    <string name="log_more_options">Več možnosti</string>
 </resources>

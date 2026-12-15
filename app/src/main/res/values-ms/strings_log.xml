@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">Penyekatan iklan dimatikan: hidupkannya untuk merakam, kerana VPN-nya yang mencatat permintaan.</string>
     <string name="log_no_network">Tiada rangkaian: rakaman disambung semula secara automatik apabila rangkaian kembali.</string>
     <string name="log_stop_recording">Henti merakam</string>
+    <string name="log_sort_chronological">Isih mengikut kronologi</string>
+    <string name="log_hide_blocked">Sembunyikan permintaan yang disekat</string>
+    <string name="log_show_blocked">Tunjukkan permintaan yang disekat</string>
+    <string name="log_blocked_hidden">Permintaan yang disekat disembunyikan</string>
+    <string name="log_blocked_shown">Permintaan yang disekat ditunjukkan</string>
+    <string name="log_no_match">Tiada permintaan untuk dipaparkan dengan carian atau penapis ini.</string>
+    <string name="log_more_options">Lagi pilihan</string>
 </resources>

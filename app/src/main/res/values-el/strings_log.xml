@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">Ο αποκλεισμός διαφημίσεων είναι απενεργοποιημένος: ενεργοποιήστε τον για καταγραφή, γιατί το VPN του είναι που εντοπίζει τα αιτήματα.</string>
     <string name="log_no_network">Δεν υπάρχει δίκτυο: η καταγραφή συνεχίζεται από μόνη της όταν επανέλθει το δίκτυο.</string>
     <string name="log_stop_recording">Διακοπή εγγραφής</string>
+    <string name="log_sort_chronological">Χρονολογική ταξινόμηση</string>
+    <string name="log_hide_blocked">Απόκρυψη αποκλεισμένων αιτημάτων</string>
+    <string name="log_show_blocked">Εμφάνιση αποκλεισμένων αιτημάτων</string>
+    <string name="log_blocked_hidden">Τα αποκλεισμένα αιτήματα είναι κρυμμένα</string>
+    <string name="log_blocked_shown">Τα αποκλεισμένα αιτήματα εμφανίζονται</string>
+    <string name="log_no_match">Δεν υπάρχει αίτημα προς εμφάνιση με αυτήν την αναζήτηση ή το φίλτρο.</string>
+    <string name="log_more_options">Περισσότερες επιλογές</string>
 </resources>

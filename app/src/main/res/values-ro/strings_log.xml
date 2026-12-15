@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">Blocarea reclamelor este dezactivată: activați-o pentru a înregistra, deoarece VPN-ul ei este cel care notează cererile.</string>
     <string name="log_no_network">Fără rețea: înregistrarea reia singură când revine rețeaua.</string>
     <string name="log_stop_recording">Opriți înregistrarea</string>
+    <string name="log_sort_chronological">Sortare cronologică</string>
+    <string name="log_hide_blocked">Ascundeți cererile blocate</string>
+    <string name="log_show_blocked">Afișați cererile blocate</string>
+    <string name="log_blocked_hidden">Cererile blocate sunt ascunse</string>
+    <string name="log_blocked_shown">Cererile blocate sunt afișate</string>
+    <string name="log_no_match">Nicio cerere de afișat cu această căutare sau cu acest filtru.</string>
+    <string name="log_more_options">Mai multe opțiuni</string>
 </resources>

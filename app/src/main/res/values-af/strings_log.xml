@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">Advertensieblokkering is af: skakel dit aan om op te neem, want die VPN daarvan sien die versoeke.</string>
     <string name="log_no_network">Geen netwerk nie: die opname hervat vanself wanneer die netwerk terug is.</string>
     <string name="log_stop_recording">Stop opname</string>
+    <string name="log_sort_chronological">Chronologiese volgorde</string>
+    <string name="log_hide_blocked">Versteek geblokkeerde versoeke</string>
+    <string name="log_show_blocked">Wys geblokkeerde versoeke</string>
+    <string name="log_blocked_hidden">Geblokkeerde versoeke versteek</string>
+    <string name="log_blocked_shown">Geblokkeerde versoeke gewys</string>
+    <string name="log_no_match">Geen versoeke om met hierdie soektog of filter te wys nie.</string>
+    <string name="log_more_options">Meer opsies</string>
 </resources>

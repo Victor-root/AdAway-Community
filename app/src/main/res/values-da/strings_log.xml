@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">Annonceblokering er slået fra: slå den til for at optage, da det er dens VPN, der registrerer forespørgslerne.</string>
     <string name="log_no_network">Intet netværk: optagelsen genoptages af sig selv, når netværket er tilbage.</string>
     <string name="log_stop_recording">Stop optagelse</string>
+    <string name="log_sort_chronological">Kronologisk sortering</string>
+    <string name="log_hide_blocked">Skjul blokerede forespørgsler</string>
+    <string name="log_show_blocked">Vis blokerede forespørgsler</string>
+    <string name="log_blocked_hidden">Blokerede forespørgsler skjult</string>
+    <string name="log_blocked_shown">Blokerede forespørgsler vist</string>
+    <string name="log_no_match">Ingen forespørgsler at vise med denne søgning eller dette filter.</string>
+    <string name="log_more_options">Flere valgmuligheder</string>
 </resources>

@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">Annonsblockeringen är avstängd: slå på den för att spela in, eftersom det är dess VPN som noterar förfrågningarna.</string>
     <string name="log_no_network">Inget nätverk: inspelningen återupptas av sig själv när nätverket är tillbaka.</string>
     <string name="log_stop_recording">Stoppa inspelning</string>
+    <string name="log_sort_chronological">Kronologisk sortering</string>
+    <string name="log_hide_blocked">Dölj blockerade förfrågningar</string>
+    <string name="log_show_blocked">Visa blockerade förfrågningar</string>
+    <string name="log_blocked_hidden">Blockerade förfrågningar dolda</string>
+    <string name="log_blocked_shown">Blockerade förfrågningar visas</string>
+    <string name="log_no_match">Inga förfrågningar att visa med den här sökningen eller det här filtret.</string>
+    <string name="log_more_options">Fler alternativ</string>
 </resources>

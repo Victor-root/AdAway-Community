@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">Блокирането на реклами е изключено: включете го, за да записвате, защото заявките се виждат от неговия VPN.</string>
     <string name="log_no_network">Няма мрежа: записът ще се възобнови сам, когато мрежата се върне.</string>
     <string name="log_stop_recording">Край на записа</string>
+    <string name="log_sort_chronological">Сортиране по време</string>
+    <string name="log_hide_blocked">Скриване на блокираните заявки</string>
+    <string name="log_show_blocked">Показване на блокираните заявки</string>
+    <string name="log_blocked_hidden">Блокираните заявки са скрити</string>
+    <string name="log_blocked_shown">Блокираните заявки са показани</string>
+    <string name="log_no_match">Няма заявки за показване с това търсене или филтър.</string>
+    <string name="log_more_options">Още опции</string>
 </resources>

@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">د اعلانونو بندول بند دی: د ثبتولو لپاره یې چالان کړئ، ځکه غوښتنې د هغه VPN ثبتوي.</string>
     <string name="log_no_network">شبکه نشته: کله چې شبکه بېرته راشي، ثبتول به پخپله بیا پیل شي.</string>
     <string name="log_stop_recording">ثبتول ودرول</string>
+    <string name="log_sort_chronological">په زمانیز ډول ترتیب</string>
+    <string name="log_hide_blocked">بندې شوې غوښتنې پټې کړئ</string>
+    <string name="log_show_blocked">بندې شوې غوښتنې ښکاره کړئ</string>
+    <string name="log_blocked_hidden">بندې شوې غوښتنې پټې شوې</string>
+    <string name="log_blocked_shown">بندې شوې غوښتنې ښکاره شوې</string>
+    <string name="log_no_match">د دې لټون یا فلټر سره د ښودلو لپاره هیڅ غوښتنه نشته.</string>
+    <string name="log_more_options">نور اختیارونه</string>
 </resources>

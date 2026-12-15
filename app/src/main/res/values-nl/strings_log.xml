@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">Adblokkering staat uit: zet die aan om op te nemen, want de VPN ervan legt de verzoeken vast.</string>
     <string name="log_no_network">Geen netwerk: de opname gaat vanzelf verder zodra het netwerk terug is.</string>
     <string name="log_stop_recording">Opname stoppen</string>
+    <string name="log_sort_chronological">Chronologisch sorteren</string>
+    <string name="log_hide_blocked">Geblokkeerde verzoeken verbergen</string>
+    <string name="log_show_blocked">Geblokkeerde verzoeken tonen</string>
+    <string name="log_blocked_hidden">Geblokkeerde verzoeken verborgen</string>
+    <string name="log_blocked_shown">Geblokkeerde verzoeken getoond</string>
+    <string name="log_no_match">Geen verzoeken om te tonen met deze zoekopdracht of dit filter.</string>
+    <string name="log_more_options">Meer opties</string>
 </resources>

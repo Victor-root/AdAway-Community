@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">Annonseblokkeringen er av: slå den på for å ta opp, siden det er VPN-en som registrerer forespørslene.</string>
     <string name="log_no_network">Ingen nettverk: opptaket fortsetter av seg selv når nettverket er tilbake.</string>
     <string name="log_stop_recording">Stopp opptak</string>
+    <string name="log_sort_chronological">Kronologisk sortering</string>
+    <string name="log_hide_blocked">Skjul blokkerte forespørsler</string>
+    <string name="log_show_blocked">Vis blokkerte forespørsler</string>
+    <string name="log_blocked_hidden">Blokkerte forespørsler skjult</string>
+    <string name="log_blocked_shown">Blokkerte forespørsler vist</string>
+    <string name="log_no_match">Ingen forespørsler å vise med dette søket eller filteret.</string>
+    <string name="log_more_options">Flere alternativer</string>
 </resources>

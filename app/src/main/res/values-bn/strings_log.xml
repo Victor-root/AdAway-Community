@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">বিজ্ঞাপন ব্লক বন্ধ আছে: রেকর্ড করতে এটি চালু করুন, কারণ এর VPN-ই অনুরোধগুলো লক্ষ করে।</string>
     <string name="log_no_network">নেটওয়ার্ক নেই: নেটওয়ার্ক ফিরে এলে রেকর্ডিং নিজে থেকেই আবার শুরু হবে।</string>
     <string name="log_stop_recording">রেকর্ডিং বন্ধ করুন</string>
+    <string name="log_sort_chronological">কালানুক্রমে সাজান</string>
+    <string name="log_hide_blocked">ব্লক করা অনুরোধ লুকান</string>
+    <string name="log_show_blocked">ব্লক করা অনুরোধ দেখান</string>
+    <string name="log_blocked_hidden">ব্লক করা অনুরোধ লুকানো হয়েছে</string>
+    <string name="log_blocked_shown">ব্লক করা অনুরোধ দেখানো হয়েছে</string>
+    <string name="log_no_match">এই অনুসন্ধান বা ফিল্টারে দেখানোর মতো কোনো অনুরোধ নেই।</string>
+    <string name="log_more_options">আরও বিকল্প</string>
 </resources>

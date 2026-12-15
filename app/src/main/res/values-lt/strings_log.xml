@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">Reklamų blokavimas išjungtas: įjunkite jį, kad galėtumėte įrašyti, nes užklausas fiksuoja jo VPN.</string>
     <string name="log_no_network">Nėra tinklo: tinklui sugrįžus įrašymas tęsiamas automatiškai.</string>
     <string name="log_stop_recording">Sustabdyti įrašymą</string>
+    <string name="log_sort_chronological">Rūšiuoti chronologine tvarka</string>
+    <string name="log_hide_blocked">Slėpti blokuotas užklausas</string>
+    <string name="log_show_blocked">Rodyti blokuotas užklausas</string>
+    <string name="log_blocked_hidden">Blokuotos užklausos paslėptos</string>
+    <string name="log_blocked_shown">Blokuotos užklausos rodomos</string>
+    <string name="log_no_match">Pagal šią paiešką ar filtrą nėra rodytinų užklausų.</string>
+    <string name="log_more_options">Daugiau parinkčių</string>
 </resources>

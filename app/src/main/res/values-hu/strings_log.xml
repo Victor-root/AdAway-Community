@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">A hirdetésblokkolás ki van kapcsolva: a rögzítéshez kapcsolja be, mert a kéréseket a hirdetésblokkoló VPN-je jegyzi fel.</string>
     <string name="log_no_network">Nincs hálózat: a rögzítés magától folytatódik, amint visszatér a hálózat.</string>
     <string name="log_stop_recording">Rögzítés leállítása</string>
+    <string name="log_sort_chronological">Rendezés idő szerint</string>
+    <string name="log_hide_blocked">Blokkolt kérések elrejtése</string>
+    <string name="log_show_blocked">Blokkolt kérések megjelenítése</string>
+    <string name="log_blocked_hidden">Blokkolt kérések elrejtve</string>
+    <string name="log_blocked_shown">Blokkolt kérések megjelenítve</string>
+    <string name="log_no_match">Ezzel a kereséssel vagy szűrővel nincs megjeleníthető kérés.</string>
+    <string name="log_more_options">További lehetőségek</string>
 </resources>

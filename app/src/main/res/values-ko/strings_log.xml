@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">광고 차단이 꺼져 있습니다. 요청은 VPN이 기록하므로 기록하려면 광고 차단을 켜세요.</string>
     <string name="log_no_network">네트워크가 없습니다. 네트워크가 복구되면 기록이 자동으로 다시 시작됩니다.</string>
     <string name="log_stop_recording">기록 중지</string>
+    <string name="log_sort_chronological">시간순 정렬</string>
+    <string name="log_hide_blocked">차단된 요청 숨기기</string>
+    <string name="log_show_blocked">차단된 요청 표시</string>
+    <string name="log_blocked_hidden">차단된 요청을 숨겼습니다</string>
+    <string name="log_blocked_shown">차단된 요청을 표시합니다</string>
+    <string name="log_no_match">이 검색어 또는 필터로 표시할 요청이 없습니다.</string>
+    <string name="log_more_options">옵션 더보기</string>
 </resources>

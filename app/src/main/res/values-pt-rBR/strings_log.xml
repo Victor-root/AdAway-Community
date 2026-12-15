@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">O bloqueio de anúncios está desativado: ative-o para gravar, pois é a VPN dele que registra as solicitações.</string>
     <string name="log_no_network">Sem rede: a gravação é retomada sozinha quando a rede voltar.</string>
     <string name="log_stop_recording">Parar gravação</string>
+    <string name="log_sort_chronological">Ordem cronológica</string>
+    <string name="log_hide_blocked">Ocultar solicitações bloqueadas</string>
+    <string name="log_show_blocked">Mostrar solicitações bloqueadas</string>
+    <string name="log_blocked_hidden">Solicitações bloqueadas ocultas</string>
+    <string name="log_blocked_shown">Solicitações bloqueadas visíveis</string>
+    <string name="log_no_match">Nenhuma solicitação para mostrar com esta busca ou filtro.</string>
+    <string name="log_more_options">Mais opções</string>
 </resources>

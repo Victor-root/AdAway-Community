@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">Il blocco pubblicità è disattivato: attivalo per registrare, perché è la sua VPN a rilevare le richieste.</string>
     <string name="log_no_network">Nessuna rete: la registrazione riprende da sola al ritorno della rete.</string>
     <string name="log_stop_recording">Interrompi registrazione</string>
+    <string name="log_sort_chronological">Ordine cronologico</string>
+    <string name="log_hide_blocked">Nascondi richieste bloccate</string>
+    <string name="log_show_blocked">Mostra richieste bloccate</string>
+    <string name="log_blocked_hidden">Richieste bloccate nascoste</string>
+    <string name="log_blocked_shown">Richieste bloccate visibili</string>
+    <string name="log_no_match">Nessuna richiesta da mostrare con questa ricerca o questo filtro.</string>
+    <string name="log_more_options">Altre opzioni</string>
 </resources>

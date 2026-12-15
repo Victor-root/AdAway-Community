@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">Блакіроўка рэкламы выключана: уключыце яе, каб весці запіс, бо запыты фіксуе яе VPN.</string>
     <string name="log_no_network">Няма сеткі: запіс аднавіцца сам, калі сетка вернецца.</string>
     <string name="log_stop_recording">Спыніць запіс</string>
+    <string name="log_sort_chronological">Па часе</string>
+    <string name="log_hide_blocked">Схаваць заблакіраваныя запыты</string>
+    <string name="log_show_blocked">Паказаць заблакіраваныя запыты</string>
+    <string name="log_blocked_hidden">Заблакіраваныя запыты схаваны</string>
+    <string name="log_blocked_shown">Заблакіраваныя запыты паказаны</string>
+    <string name="log_no_match">Няма запытаў для паказу з гэтым пошукам або фільтрам.</string>
+    <string name="log_more_options">Іншыя параметры</string>
 </resources>

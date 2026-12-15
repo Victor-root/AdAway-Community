@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">പരസ്യ തടയൽ ഓഫാണ്: റെക്കോർഡ് ചെയ്യാൻ അത് ഓണാക്കുക, കാരണം അഭ്യർത്ഥനകൾ രേഖപ്പെടുത്തുന്നത് അതിന്റെ VPN ആണ്.</string>
     <string name="log_no_network">നെറ്റ്‌വർക്ക് ഇല്ല: നെറ്റ്‌വർക്ക് തിരികെ വരുമ്പോൾ റെക്കോർഡിങ് സ്വയം പുനരാരംഭിക്കും.</string>
     <string name="log_stop_recording">റെക്കോർഡിങ് നിർത്തുക</string>
+    <string name="log_sort_chronological">കാലക്രമ ക്രമം</string>
+    <string name="log_hide_blocked">തടഞ്ഞ അഭ്യർത്ഥനകൾ മറയ്ക്കുക</string>
+    <string name="log_show_blocked">തടഞ്ഞ അഭ്യർത്ഥനകൾ കാണിക്കുക</string>
+    <string name="log_blocked_hidden">തടഞ്ഞ അഭ്യർത്ഥനകൾ മറച്ചു</string>
+    <string name="log_blocked_shown">തടഞ്ഞ അഭ്യർത്ഥനകൾ കാണിക്കുന്നു</string>
+    <string name="log_no_match">ഈ തിരച്ചിലിനോ ഫിൽട്ടറിനോ കാണിക്കാൻ അഭ്യർത്ഥനകളൊന്നുമില്ല.</string>
+    <string name="log_more_options">കൂടുതൽ ഓപ്ഷനുകൾ</string>
 </resources>

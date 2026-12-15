@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">広告ブロックがオフです。リクエストを記録するのはそのVPNなので、記録するにはオンにしてください。</string>
     <string name="log_no_network">ネットワークに接続されていません。ネットワークが復旧すると記録は自動的に再開されます。</string>
     <string name="log_stop_recording">記録を停止</string>
+    <string name="log_sort_chronological">時系列順</string>
+    <string name="log_hide_blocked">ブロックされたリクエストを非表示</string>
+    <string name="log_show_blocked">ブロックされたリクエストを表示</string>
+    <string name="log_blocked_hidden">ブロックされたリクエストを非表示にしました</string>
+    <string name="log_blocked_shown">ブロックされたリクエストを表示しました</string>
+    <string name="log_no_match">この検索またはフィルターで表示できるリクエストはありません。</string>
+    <string name="log_more_options">その他のオプション</string>
 </resources>

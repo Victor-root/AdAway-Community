@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">Mainosten esto on pois päältä: kytke se päälle tallentaaksesi, sillä sen VPN kirjaa pyynnöt.</string>
     <string name="log_no_network">Ei verkkoa: tallennus jatkuu itsestään, kun verkko palaa.</string>
     <string name="log_stop_recording">Lopeta tallennus</string>
+    <string name="log_sort_chronological">Aikajärjestys</string>
+    <string name="log_hide_blocked">Piilota estetyt pyynnöt</string>
+    <string name="log_show_blocked">Näytä estetyt pyynnöt</string>
+    <string name="log_blocked_hidden">Estetyt pyynnöt piilotettu</string>
+    <string name="log_blocked_shown">Estetyt pyynnöt näytetään</string>
+    <string name="log_no_match">Tällä haulla tai suodattimella ei ole näytettäviä pyyntöjä.</string>
+    <string name="log_more_options">Lisää vaihtoehtoja</string>
 </resources>

@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">Блокування реклами вимкнено: увімкніть його, щоб вести запис, адже запити фіксує його VPN.</string>
     <string name="log_no_network">Немає мережі: запис відновиться сам, щойно мережа повернеться.</string>
     <string name="log_stop_recording">Зупинити запис</string>
+    <string name="log_sort_chronological">За часом</string>
+    <string name="log_hide_blocked">Сховати заблоковані запити</string>
+    <string name="log_show_blocked">Показати заблоковані запити</string>
+    <string name="log_blocked_hidden">Заблоковані запити сховано</string>
+    <string name="log_blocked_shown">Заблоковані запити показано</string>
+    <string name="log_no_match">Немає запитів для показу за цим пошуком або фільтром.</string>
+    <string name="log_more_options">Більше опцій</string>
 </resources>

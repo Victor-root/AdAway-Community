@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">विज्ञापन ब्लॉकिंग बंद है: रिकॉर्ड करने के लिए इसे चालू करें, क्योंकि अनुरोधों को इसका VPN ही दर्ज करता है।</string>
     <string name="log_no_network">नेटवर्क नहीं है: नेटवर्क वापस आने पर रिकॉर्डिंग अपने आप फिर शुरू हो जाएगी।</string>
     <string name="log_stop_recording">रिकॉर्डिंग रोकें</string>
+    <string name="log_sort_chronological">समय क्रम से क्रमबद्ध करें</string>
+    <string name="log_hide_blocked">ब्लॉक किए गए अनुरोध छिपाएं</string>
+    <string name="log_show_blocked">ब्लॉक किए गए अनुरोध दिखाएं</string>
+    <string name="log_blocked_hidden">ब्लॉक किए गए अनुरोध छिपाए गए</string>
+    <string name="log_blocked_shown">ब्लॉक किए गए अनुरोध दिखाए गए</string>
+    <string name="log_no_match">इस खोज या फ़िल्टर के साथ दिखाने के लिए कोई अनुरोध नहीं है।</string>
+    <string name="log_more_options">और विकल्प</string>
 </resources>

@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">廣告封鎖已關閉：請先開啟才能記錄，因為請求是由它的 VPN 記下的。</string>
     <string name="log_no_network">沒有網路：網路恢復後會自動繼續記錄。</string>
     <string name="log_stop_recording">停止記錄</string>
+    <string name="log_sort_chronological">依時間順序排序</string>
+    <string name="log_hide_blocked">隱藏遭封鎖的要求</string>
+    <string name="log_show_blocked">顯示遭封鎖的要求</string>
+    <string name="log_blocked_hidden">已隱藏遭封鎖的要求</string>
+    <string name="log_blocked_shown">已顯示遭封鎖的要求</string>
+    <string name="log_no_match">此搜尋或篩選條件下沒有可顯示的要求。</string>
+    <string name="log_more_options">更多選項</string>
 </resources>

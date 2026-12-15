@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">Blokowanie reklam jest wyłączone: włącz je, aby nagrywać, ponieważ to jego VPN odnotowuje zapytania.</string>
     <string name="log_no_network">Brak sieci: nagrywanie wznowi się samo po powrocie sieci.</string>
     <string name="log_stop_recording">Zatrzymaj nagrywanie</string>
+    <string name="log_sort_chronological">Sortuj chronologicznie</string>
+    <string name="log_hide_blocked">Ukryj zablokowane zapytania</string>
+    <string name="log_show_blocked">Pokaż zablokowane zapytania</string>
+    <string name="log_blocked_hidden">Zablokowane zapytania ukryte</string>
+    <string name="log_blocked_shown">Zablokowane zapytania widoczne</string>
+    <string name="log_no_match">Brak zapytań do wyświetlenia dla tego wyszukiwania lub filtra.</string>
+    <string name="log_more_options">Więcej opcji</string>
 </resources>

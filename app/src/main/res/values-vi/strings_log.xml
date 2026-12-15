@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">Tính năng chặn quảng cáo đang tắt: hãy bật để ghi, vì chính VPN của nó là thứ ghi nhận các yêu cầu.</string>
     <string name="log_no_network">Không có mạng: tính năng ghi sẽ tự tiếp tục khi có mạng trở lại.</string>
     <string name="log_stop_recording">Dừng ghi</string>
+    <string name="log_sort_chronological">Sắp xếp theo thời gian</string>
+    <string name="log_hide_blocked">Ẩn các yêu cầu bị chặn</string>
+    <string name="log_show_blocked">Hiện các yêu cầu bị chặn</string>
+    <string name="log_blocked_hidden">Đã ẩn các yêu cầu bị chặn</string>
+    <string name="log_blocked_shown">Đã hiện các yêu cầu bị chặn</string>
+    <string name="log_no_match">Không có yêu cầu nào để hiển thị với tìm kiếm hoặc bộ lọc này.</string>
+    <string name="log_more_options">Tùy chọn khác</string>
 </resources>

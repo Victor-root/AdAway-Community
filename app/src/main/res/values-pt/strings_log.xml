@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">O bloqueio de anúncios está desativado: ative-o para gravar, pois é a VPN dele que regista os pedidos.</string>
     <string name="log_no_network">Sem rede: a gravação retoma sozinha quando a rede voltar.</string>
     <string name="log_stop_recording">Parar gravação</string>
+    <string name="log_sort_chronological">Ordem cronológica</string>
+    <string name="log_hide_blocked">Ocultar pedidos bloqueados</string>
+    <string name="log_show_blocked">Mostrar pedidos bloqueados</string>
+    <string name="log_blocked_hidden">Pedidos bloqueados ocultados</string>
+    <string name="log_blocked_shown">Pedidos bloqueados mostrados</string>
+    <string name="log_no_match">Nenhum pedido para mostrar com esta pesquisa ou filtro.</string>
+    <string name="log_more_options">Mais opções</string>
 </resources>

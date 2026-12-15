@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">Die Werbeblockierung ist aus: Schalte sie ein, um aufzuzeichnen, denn nur ihr VPN sieht die Anfragen.</string>
     <string name="log_no_network">Kein Netzwerk: Die Aufzeichnung wird von selbst fortgesetzt, sobald das Netzwerk wieder da ist.</string>
     <string name="log_stop_recording">Aufzeichnung beenden</string>
+    <string name="log_sort_chronological">Chronologisch sortieren</string>
+    <string name="log_hide_blocked">Blockierte Anfragen ausblenden</string>
+    <string name="log_show_blocked">Blockierte Anfragen einblenden</string>
+    <string name="log_blocked_hidden">Blockierte Anfragen ausgeblendet</string>
+    <string name="log_blocked_shown">Blockierte Anfragen eingeblendet</string>
+    <string name="log_no_match">Keine Anfragen für diese Suche oder diesen Filter vorhanden.</string>
+    <string name="log_more_options">Weitere Optionen</string>
 </resources>

@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">Reklaamiblokeerimine on välja lülitatud: lülita see salvestamiseks sisse, sest päringuid märgib üles just selle VPN.</string>
     <string name="log_no_network">Võrk puudub: salvestamine jätkub ise, kui võrk on tagasi.</string>
     <string name="log_stop_recording">Peata salvestamine</string>
+    <string name="log_sort_chronological">Sorteeri ajajärje järgi</string>
+    <string name="log_hide_blocked">Peida blokeeritud päringud</string>
+    <string name="log_show_blocked">Näita blokeeritud päringuid</string>
+    <string name="log_blocked_hidden">Blokeeritud päringud peidetud</string>
+    <string name="log_blocked_shown">Blokeeritud päringud nähtaval</string>
+    <string name="log_no_match">Selle otsingu või filtriga pole ühtegi päringut, mida kuvada.</string>
+    <string name="log_more_options">Rohkem valikuid</string>
 </resources>

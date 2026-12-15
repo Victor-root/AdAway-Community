@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">Блокировка рекламы выключена: включите её, чтобы вести запись, ведь запросы фиксирует её VPN.</string>
     <string name="log_no_network">Нет сети: запись возобновится сама, когда сеть появится снова.</string>
     <string name="log_stop_recording">Остановить запись</string>
+    <string name="log_sort_chronological">По времени</string>
+    <string name="log_hide_blocked">Скрыть заблокированные запросы</string>
+    <string name="log_show_blocked">Показать заблокированные запросы</string>
+    <string name="log_blocked_hidden">Заблокированные запросы скрыты</string>
+    <string name="log_blocked_shown">Заблокированные запросы показаны</string>
+    <string name="log_no_match">Нет запросов для этого поиска или фильтра.</string>
+    <string name="log_more_options">Дополнительные параметры</string>
 </resources>

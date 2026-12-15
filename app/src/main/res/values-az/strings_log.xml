@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">Reklam bloklama söndürülüb: qeyd etmək üçün onu aktiv edin, çünki sorğuları onun VPN-i görür.</string>
     <string name="log_no_network">Şəbəkə yoxdur: şəbəkə qayıdanda qeyd özü davam edəcək.</string>
     <string name="log_stop_recording">Qeydi dayandırın</string>
+    <string name="log_sort_chronological">Xronoloji sıra ilə</string>
+    <string name="log_hide_blocked">Bloklanmış sorğuları gizlədin</string>
+    <string name="log_show_blocked">Bloklanmış sorğuları göstərin</string>
+    <string name="log_blocked_hidden">Bloklanmış sorğular gizlədildi</string>
+    <string name="log_blocked_shown">Bloklanmış sorğular göstərildi</string>
+    <string name="log_no_match">Bu axtarış və ya filtrlə göstəriləcək sorğu yoxdur.</string>
+    <string name="log_more_options">Digər seçimlər</string>
 </resources>

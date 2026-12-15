@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">Iragarki-blokeoa desaktibatuta dago: aktibatu grabatzeko, bere VPNak jasotzen baititu eskaerak.</string>
     <string name="log_no_network">Sarerik ez: sarea itzultzean grabatzen jarraituko du bere kabuz.</string>
     <string name="log_stop_recording">Gelditu grabaketa</string>
+    <string name="log_sort_chronological">Ordena kronologikoa</string>
+    <string name="log_hide_blocked">Ezkutatu blokeatutako eskaerak</string>
+    <string name="log_show_blocked">Erakutsi blokeatutako eskaerak</string>
+    <string name="log_blocked_hidden">Blokeatutako eskaerak ezkutatuta</string>
+    <string name="log_blocked_shown">Blokeatutako eskaerak erakusten dira</string>
+    <string name="log_no_match">Ez dago erakusteko eskaerarik bilaketa edo iragazki honekin.</string>
+    <string name="log_more_options">Aukera gehiago</string>
 </resources>

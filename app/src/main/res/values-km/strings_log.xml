@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">ការទប់ស្កាត់ពាណិជ្ជកម្មត្រូវបានបិទ: សូមបើកវាដើម្បីថត ព្រោះ VPN របស់វាជាអ្នកកត់ត្រាសំណើ។</string>
     <string name="log_no_network">គ្មានបណ្តាញ: ការថតនឹងបន្តដោយខ្លួនឯងវិញ នៅពេលបណ្តាញត្រឡប់មកវិញ។</string>
     <string name="log_stop_recording">ឈប់ថត</string>
+    <string name="log_sort_chronological">តម្រៀបតាមលំដាប់ពេលវេលា</string>
+    <string name="log_hide_blocked">លាក់សំណើដែលត្រូវបានទប់ស្កាត់</string>
+    <string name="log_show_blocked">បង្ហាញសំណើដែលត្រូវបានទប់ស្កាត់</string>
+    <string name="log_blocked_hidden">សំណើដែលត្រូវបានទប់ស្កាត់ត្រូវបានលាក់</string>
+    <string name="log_blocked_shown">សំណើដែលត្រូវបានទប់ស្កាត់ត្រូវបានបង្ហាញ</string>
+    <string name="log_no_match">គ្មានសំណើត្រូវបង្ហាញជាមួយការស្វែងរក ឬតម្រងនេះទេ។</string>
+    <string name="log_more_options">ជម្រើសបន្ថែម</string>
 </resources>

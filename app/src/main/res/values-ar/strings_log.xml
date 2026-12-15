@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">حظر الإعلانات متوقف: فعّله للتسجيل، لأن VPN الخاص به هو من يرصد الطلبات.</string>
     <string name="log_no_network">لا توجد شبكة: يُستأنف التسجيل تلقائيًا عند عودة الشبكة.</string>
     <string name="log_stop_recording">إيقاف التسجيل</string>
+    <string name="log_sort_chronological">ترتيب زمني</string>
+    <string name="log_hide_blocked">إخفاء الطلبات المحظورة</string>
+    <string name="log_show_blocked">إظهار الطلبات المحظورة</string>
+    <string name="log_blocked_hidden">تم إخفاء الطلبات المحظورة</string>
+    <string name="log_blocked_shown">تم إظهار الطلبات المحظورة</string>
+    <string name="log_no_match">لا يوجد طلب لعرضه مع هذا البحث أو عامل التصفية.</string>
+    <string name="log_more_options">مزيد من الخيارات</string>
 </resources>

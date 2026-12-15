@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">விளம்பரத் தடுப்பு அணைந்துள்ளது: பதிவு செய்ய அதை இயக்குங்கள், ஏனெனில் கோரிக்கைகளைக் குறிப்பது அதன் VPN தான்.</string>
     <string name="log_no_network">நெட்வொர்க் இல்லை: நெட்வொர்க் திரும்பியதும் பதிவு தானாகத் தொடரும்.</string>
     <string name="log_stop_recording">பதிவை நிறுத்து</string>
+    <string name="log_sort_chronological">காலவரிசைப்படி</string>
+    <string name="log_hide_blocked">தடுக்கப்பட்ட கோரிக்கைகளை மறை</string>
+    <string name="log_show_blocked">தடுக்கப்பட்ட கோரிக்கைகளைக் காட்டு</string>
+    <string name="log_blocked_hidden">தடுக்கப்பட்ட கோரிக்கைகள் மறைக்கப்பட்டன</string>
+    <string name="log_blocked_shown">தடுக்கப்பட்ட கோரிக்கைகள் காட்டப்படுகின்றன</string>
+    <string name="log_no_match">இந்தத் தேடல் அல்லது வடிகட்டியில் காட்டுவதற்குக் கோரிக்கைகள் இல்லை.</string>
+    <string name="log_more_options">கூடுதல் விருப்பங்கள்</string>
 </resources>

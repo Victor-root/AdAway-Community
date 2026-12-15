@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">اشتہار بلاکنگ بند ہے: ریکارڈ کرنے کے لیے اسے آن کریں، کیونکہ درخواستیں اسی کا VPN نوٹ کرتا ہے۔</string>
     <string name="log_no_network">نیٹ ورک نہیں ہے: نیٹ ورک واپس آنے پر ریکارڈنگ خود بخود دوبارہ شروع ہو جائے گی۔</string>
     <string name="log_stop_recording">ریکارڈنگ روکیں</string>
+    <string name="log_sort_chronological">وقت کے مطابق</string>
+    <string name="log_hide_blocked">بلاک شدہ درخواستیں چھپائیں</string>
+    <string name="log_show_blocked">بلاک شدہ درخواستیں دکھائیں</string>
+    <string name="log_blocked_hidden">بلاک شدہ درخواستیں چھپا دی گئیں</string>
+    <string name="log_blocked_shown">بلاک شدہ درخواستیں دکھا دی گئیں</string>
+    <string name="log_no_match">اس تلاش یا فلٹر کے ساتھ دکھانے کے لیے کوئی درخواست نہیں۔</string>
+    <string name="log_more_options">مزید اختیارات</string>
 </resources>

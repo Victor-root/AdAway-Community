@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">חסימת הפרסומות כבויה: הפעל אותה כדי להקליט, כי ה-VPN שלה הוא שמתעד את הבקשות.</string>
     <string name="log_no_network">אין רשת: ההקלטה תתחדש מעצמה כשהרשת תחזור.</string>
     <string name="log_stop_recording">עצירת הקלטה</string>
+    <string name="log_sort_chronological">מיון כרונולוגי</string>
+    <string name="log_hide_blocked">הסתרת בקשות חסומות</string>
+    <string name="log_show_blocked">הצגת בקשות חסומות</string>
+    <string name="log_blocked_hidden">בקשות חסומות מוסתרות</string>
+    <string name="log_blocked_shown">בקשות חסומות מוצגות</string>
+    <string name="log_no_match">אין בקשות להצגה עם החיפוש או המסנן הזה.</string>
+    <string name="log_more_options">אפשרויות נוספות</string>
 </resources>

@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">Pemblokiran iklan sedang nonaktif: aktifkan untuk merekam, karena VPN-nya yang mencatat permintaan.</string>
     <string name="log_no_network">Tidak ada jaringan: perekaman akan berlanjut sendiri saat jaringan kembali.</string>
     <string name="log_stop_recording">Berhenti merekam</string>
+    <string name="log_sort_chronological">Urut kronologis</string>
+    <string name="log_hide_blocked">Sembunyikan permintaan yang diblokir</string>
+    <string name="log_show_blocked">Tampilkan permintaan yang diblokir</string>
+    <string name="log_blocked_hidden">Permintaan yang diblokir disembunyikan</string>
+    <string name="log_blocked_shown">Permintaan yang diblokir ditampilkan</string>
+    <string name="log_no_match">Tidak ada permintaan untuk ditampilkan dengan pencarian atau filter ini.</string>
+    <string name="log_more_options">Opsi lainnya</string>
 </resources>
