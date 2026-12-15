@@ -5,6 +5,7 @@ import androidx.lifecycle.viewModelScope
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
 import org.adaway.AppContainer
 import org.adaway.R
@@ -56,6 +57,7 @@ class UpdateViewModel(container: AppContainer) : ViewModel() {
             try {
                 updater.install(apk)
                 // The Android installer takes over; the update is offered again if the user cancels it.
+                updater.installing.first { !it }
                 mutableProgress.value = null
             } catch (_: IOException) {
                 fail(R.string.update_install_failed)

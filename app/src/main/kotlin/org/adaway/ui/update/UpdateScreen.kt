@@ -1,7 +1,12 @@
 package org.adaway.ui.update
 
+import android.content.Intent
+import android.net.Uri
+import android.provider.Settings
 import android.text.format.Formatter
 import android.widget.Toast
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
@@ -45,6 +50,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import org.adaway.R
+import org.adaway.system.launchOr
 import org.adaway.ui.common.AdAwayScreen
 import org.adaway.ui.common.appViewModel
 import org.adaway.ui.common.remoteScroll
@@ -68,6 +74,17 @@ fun UpdateScreen(onBack: () -> Unit) {
         val message = failure ?: return@LaunchedEffect
         Toast.makeText(context, resources.getString(message), Toast.LENGTH_LONG).show()
         viewModel.failureShown()
+    }
+    // Android drops the install when it has to ask for this permission on the way: asked first, one tap is enough.
+    val installPermission = rememberLauncherForActivityResult(ActivityResultContracts.StartActivityForResult()) {
+        if (context.packageManager.canRequestPackageInstalls()) viewModel.update()
+    }
+    val update = {
+        if (context.packageManager.canRequestPackageInstalls()) {
+            viewModel.update()
+        } else {
+            installPermission.launchOr(Intent(Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES, Uri.fromParts("package", context.packageName, null)), context, viewModel::update)
+        }
     }
     val release = latest
     val updateAvailable = release?.isNewer == true
@@ -116,7 +133,7 @@ fun UpdateScreen(onBack: () -> Unit) {
                 if (current != null) {
                     DownloadProgress(current)
                 } else if (updateAvailable) {
-                    OutlinedWhiteButton(stringResource(R.string.update_update_button), viewModel::update)
+                    OutlinedWhiteButton(stringResource(R.string.update_update_button), update)
                 }
                 if (release != null) {
                     Text(

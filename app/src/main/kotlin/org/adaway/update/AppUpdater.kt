@@ -33,11 +33,15 @@ data class AppRelease(val version: String, val changelog: String, val apkUrl: St
  */
 class AppUpdater(private val context: Context) {
     private val mutableLatest = MutableStateFlow<AppRelease?>(null)
+    private val mutableInstalling = MutableStateFlow(false)
     private val startupCheckDone = AtomicBoolean(false)
     private val apk = File(File(context.cacheDir, "update"), "adaway-update.apk")
 
     /** The latest release found by the last check. */
     val latest: StateFlow<AppRelease?> = mutableLatest.asStateFlow()
+
+    /** From the APK handed to Android until its installer is done with it, which can take a few seconds to ask the user. */
+    val installing: StateFlow<Boolean> = mutableInstalling.asStateFlow()
 
     /** The latest release when newer than the installed version. */
     val available: Flow<AppRelease?> = latest.map { release -> release?.takeIf { it.isNewer } }
@@ -116,9 +120,15 @@ class AppUpdater(private val context: Context) {
                 Intent(context, InstallStatusReceiver::class.java),
                 PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_MUTABLE,
             )
+            mutableInstalling.value = true
             session.commit(status.intentSender)
         }
         file.delete()
+    }
+
+    /** Called with the final word of the installer: installed, cancelled or failed. */
+    fun installEnded() {
+        mutableInstalling.value = false
     }
 
     private fun toRelease(release: JSONObject): AppRelease? {
