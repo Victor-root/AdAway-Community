@@ -3,6 +3,7 @@ package org.adaway.ui.log
 import android.widget.Toast
 import androidx.annotation.DrawableRes
 import androidx.annotation.StringRes
+import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.combinedClickable
@@ -22,6 +23,8 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.DropdownMenu
+import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
@@ -29,6 +32,7 @@ import androidx.compose.material3.pulltorefresh.PullToRefreshBox
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -49,11 +53,14 @@ import org.adaway.engine.Engine
 import org.adaway.system.copyHost
 import org.adaway.system.openWebPage
 import org.adaway.ui.common.AdAwayAlertDialog
+import org.adaway.ui.common.AdAwayAppBar
 import org.adaway.ui.common.AdAwayDialog
 import org.adaway.ui.common.AdAwayEditText
 import org.adaway.ui.common.AdAwayFab
 import org.adaway.ui.common.AdAwayScreen
 import org.adaway.ui.common.AppBarAction
+import org.adaway.ui.common.AppBarSearchField
+import org.adaway.ui.common.AppBarTitle
 import org.adaway.ui.common.ApplyConfigurationSnackbar
 import org.adaway.ui.common.DialogButton
 import org.adaway.ui.common.appViewModel
@@ -76,6 +83,16 @@ fun DnsLogScreen(onBack: () -> Unit) {
     val blockedRequestsIgnored by viewModel.blockedRequestsIgnored.collectAsStateWithLifecycle()
     val vpnInactive by viewModel.vpnInactive.collectAsStateWithLifecycle()
     val noNetwork by viewModel.noNetwork.collectAsStateWithLifecycle()
+    val hasEntries by viewModel.hasEntries.collectAsStateWithLifecycle()
+    val filter by viewModel.filter.collectAsStateWithLifecycle()
+    val hideBlocked by viewModel.hideBlocked.collectAsStateWithLifecycle()
+    var searching by rememberSaveable { mutableStateOf(filter.isNotEmpty()) }
+    val closeSearch = {
+        searching = false
+        viewModel.search("")
+    }
+    // The back key ends the search before leaving the screen, as the arrow of the bar does.
+    BackHandler(enabled = searching, onBack = closeSearch)
     val context = LocalContext.current
     var redirecting by rememberSaveable { mutableStateOf<String?>(null) }
     val resources = LocalResources.current
@@ -86,18 +103,34 @@ fun DnsLogScreen(onBack: () -> Unit) {
     AdAwayScreen(
         title = stringResource(R.string.shortcut_dns_requests),
         onBack = onBack,
-        actions = {
-            AppBarAction(painterResource(R.drawable.baseline_sort_by_alpha_24), stringResource(R.string.log_sort)) {
-                Toast.makeText(context, resources.getString(viewModel.toggleSort().label), Toast.LENGTH_SHORT).show()
+        topBar = {
+            if (searching) {
+                AdAwayAppBar(onNavigation = closeSearch) {
+                    AppBarSearchField(filter, stringResource(R.string.lists_search_hint), KeyboardType.Uri, viewModel::search)
+                }
+            } else {
+                AdAwayAppBar(
+                    onNavigation = onBack,
+                    actions = {
+                        AppBarAction(painterResource(R.drawable.baseline_search_24), stringResource(R.string.lists_search)) { searching = true }
+                        LogMenu(
+                            hideBlocked,
+                            onToggleHideBlocked = {
+                                val hidden = viewModel.toggleHideBlocked()
+                                Toast.makeText(context, resources.getString(if (hidden) R.string.log_blocked_hidden else R.string.log_blocked_shown), Toast.LENGTH_SHORT).show()
+                            },
+                            onSort = { Toast.makeText(context, resources.getString(viewModel.toggleSort().label), Toast.LENGTH_SHORT).show() },
+                            onClear = viewModel::clear,
+                        )
+                    },
+                ) { AppBarTitle(stringResource(R.string.shortcut_dns_requests)) }
             }
-            AppBarAction(painterResource(R.drawable.outline_delete_24), stringResource(R.string.log_clear), viewModel::clear)
         },
         floatingActionButton = {
-            // A recording is always stoppable, but only a running VPN notes names to start one.
+            // Without the VPN, a recording started now notes the names once it runs again.
             AdAwayFab(
                 painterResource(if (recording) R.drawable.ic_pause_24dp else R.drawable.ic_record_24dp),
                 stringResource(R.string.log_toggle_recording_description),
-                enabled = recording || !vpnInactive,
                 onClick = viewModel::toggleRecording,
             )
         },
@@ -108,7 +141,7 @@ fun DnsLogScreen(onBack: () -> Unit) {
             Column(modifier = Modifier.fillMaxSize()) {
                 RecordingNote(vpnInactive, noNetwork)
                 if (list.isEmpty()) {
-                    EmptyLog(blockedRequestsIgnored)
+                    EmptyLog(if (hasEntries) stringResource(R.string.log_no_match) else startText(blockedRequestsIgnored))
                 } else {
                     LazyColumn(
                         modifier = Modifier.fillMaxWidth().weight(1f),
@@ -137,6 +170,27 @@ fun DnsLogScreen(onBack: () -> Unit) {
     error?.let { DnsLogErrorDialog(it, onDismiss = viewModel::dismissError) }
 }
 
+/** The actions on the shown names, in a menu that leaves room for the title. */
+@Composable
+private fun LogMenu(hideBlocked: Boolean, onToggleHideBlocked: () -> Unit, onSort: () -> Unit, onClear: () -> Unit) {
+    var menuOpen by remember { mutableStateOf(false) }
+    Box {
+        AppBarAction(painterResource(R.drawable.ic_more_vert_24dp), stringResource(R.string.log_more_options)) { menuOpen = true }
+        DropdownMenu(expanded = menuOpen, onDismissRequest = { menuOpen = false }) {
+            listOf(
+                (if (hideBlocked) R.string.log_show_blocked else R.string.log_hide_blocked) to onToggleHideBlocked,
+                R.string.log_sort to onSort,
+                R.string.log_clear to onClear,
+            ).forEach { (label, action) ->
+                DropdownMenuItem(text = { Text(stringResource(label)) }, onClick = {
+                    menuOpen = false
+                    action()
+                })
+            }
+        }
+    }
+}
+
 /** Why nothing is recorded now, kept above the names so that it is told whatever the log holds. */
 @Composable
 private fun RecordingNote(vpnInactive: Boolean, noNetwork: Boolean) {
@@ -155,8 +209,7 @@ private fun RecordingNote(vpnInactive: Boolean, noNetwork: Boolean) {
 
 /** Scrollable, so that the pull to refresh works on it too. */
 @Composable
-private fun ColumnScope.EmptyLog(blockedRequestsIgnored: Boolean) {
-    val text = stringResource(R.string.log_start_recording) + if (blockedRequestsIgnored) stringResource(R.string.log_blocked_requests_ignored) else ""
+private fun ColumnScope.EmptyLog(text: String) {
     Column(modifier = Modifier.fillMaxWidth().weight(1f).verticalScroll(rememberScrollState())) {
         Text(
             text,
@@ -166,6 +219,10 @@ private fun ColumnScope.EmptyLog(blockedRequestsIgnored: Boolean) {
         )
     }
 }
+
+@Composable
+private fun startText(blockedRequestsIgnored: Boolean): String =
+    stringResource(R.string.log_start_recording) + if (blockedRequestsIgnored) stringResource(R.string.log_blocked_requests_ignored) else ""
 
 @OptIn(ExperimentalFoundationApi::class)
 @Composable

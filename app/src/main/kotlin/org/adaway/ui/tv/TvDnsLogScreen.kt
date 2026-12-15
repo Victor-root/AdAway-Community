@@ -22,6 +22,7 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -65,6 +66,10 @@ fun TvDnsLogScreen() {
     val entries by viewModel.entries.collectAsStateWithLifecycle()
     val recording by viewModel.recording.collectAsStateWithLifecycle()
     val vpnInactive by viewModel.vpnInactive.collectAsStateWithLifecycle()
+    val hasEntries by viewModel.hasEntries.collectAsStateWithLifecycle()
+    val filter by viewModel.filter.collectAsStateWithLifecycle()
+    val hideBlocked by viewModel.hideBlocked.collectAsStateWithLifecycle()
+    var searching by rememberSaveable { mutableStateOf(false) }
     val error by viewModel.error.collectAsStateWithLifecycle()
     val context = LocalContext.current
     val lifecycle = LocalLifecycleOwner.current.lifecycle
@@ -110,9 +115,20 @@ fun TvDnsLogScreen() {
                         },
                     ),
                     painterResource(R.drawable.ic_record_24dp),
+                    // Without the VPN, a recording started now notes the names once it runs again.
                     onClick = viewModel::toggleRecording,
-                    // A recording is always stoppable, but only a running VPN notes names to start one.
-                    enabled = recording || !vpnInactive,
+                    modifier = Modifier.padding(end = 8.dp),
+                )
+                TvHeaderButton(
+                    stringResource(R.string.tv_dialog_search),
+                    painterResource(R.drawable.baseline_search_24),
+                    onClick = { searching = true },
+                    modifier = Modifier.padding(end = 8.dp),
+                )
+                TvHeaderButton(
+                    stringResource(if (hideBlocked) R.string.log_show_blocked else R.string.log_hide_blocked),
+                    painterResource(if (hideBlocked) R.drawable.baseline_visibility_off_24 else R.drawable.baseline_visibility_24),
+                    onClick = { viewModel.toggleHideBlocked() },
                     modifier = Modifier.padding(end = 8.dp),
                 )
                 TvHeaderButton(
@@ -132,10 +148,14 @@ fun TvDnsLogScreen() {
         }
         AnimatedVisibility(visible = entries != null && list.isEmpty(), enter = fadeIn(tween(FADE_MILLIS)), exit = fadeOut(tween(FADE_MILLIS))) {
             TvEmptyText(
-                listOfNotNull(
-                    stringResource(R.string.log_start_recording),
-                    if (vpnInactive) stringResource(R.string.log_vpn_inactive) else null,
-                ).joinToString("\n\n"),
+                if (hasEntries) {
+                    stringResource(R.string.log_no_match)
+                } else {
+                    listOfNotNull(
+                        stringResource(R.string.log_start_recording),
+                        if (vpnInactive) stringResource(R.string.log_vpn_inactive) else null,
+                    ).joinToString("\n\n")
+                },
             )
         }
     }
@@ -158,6 +178,7 @@ fun TvDnsLogScreen() {
             onDismiss = { selected = null },
         )
     }
+    if (searching) TvSearchDialog(filter, onSearch = viewModel::search, onDismiss = { searching = false })
     error?.let { DnsLogErrorDialog(it, onDismiss = viewModel::dismissError) }
     LaunchedEffect(Unit) { refreshFocus.requestFocus() }
 }

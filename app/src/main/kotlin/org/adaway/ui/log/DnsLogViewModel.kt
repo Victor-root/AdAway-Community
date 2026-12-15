@@ -9,6 +9,7 @@ import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.flowOn
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
@@ -33,7 +34,9 @@ data class DnsLogEntry(val host: String, val userType: RuleType?, val verdict: I
         }
 }
 
-enum class DnsLogSort(@StringRes val label: Int, val comparator: Comparator<DnsLogEntry>) {
+/** The order of the names; [comparator] is null for the order in which they were first asked. */
+enum class DnsLogSort(@StringRes val label: Int, val comparator: Comparator<DnsLogEntry>?) {
+    CHRONOLOGICAL(R.string.log_sort_chronological, null),
     ALPHABETICAL(R.string.log_sort_alphabetical, compareBy { it.host }),
 
     /** By domain, then subdomain: the names of a site stay together. */
@@ -45,16 +48,31 @@ enum class DnsLogSort(@StringRes val label: Int, val comparator: Comparator<DnsL
 class DnsLogViewModel(private val container: AppContainer) : ViewModel() {
     private val dnsLog = container.dnsLog
     private val userRules = container.userRuleRepository
+    /** In the order first asked. */
     private val mutableEntries = MutableStateFlow<List<DnsLogEntry>?>(null)
     private val mutableRecording = MutableStateFlow(false)
     private val mutableRefreshing = MutableStateFlow(false)
-    private val mutableSort = MutableStateFlow(DnsLogSort.TOP_LEVEL_DOMAIN)
+    private val mutableSort = MutableStateFlow(DnsLogSort.CHRONOLOGICAL)
+    private val mutableFilter = MutableStateFlow("")
+    private val mutableHideBlocked = MutableStateFlow(false)
     private val mutableError = MutableStateFlow<DnsLogError?>(null)
 
     val applier = ConfigurationApplier(container, viewModelScope)
 
-    /** Null until first read. */
-    val entries: StateFlow<List<DnsLogEntry>?> = mutableEntries.asStateFlow()
+    /** The names to show, sorted and filtered. Null until first read. */
+    val entries: StateFlow<List<DnsLogEntry>?> = combine(mutableEntries, mutableSort, mutableFilter, mutableHideBlocked) { entries, sort, filter, hideBlocked ->
+        entries?.filter { entry ->
+            (!hideBlocked || entry.type != RuleType.BLOCKED) && (filter.isEmpty() || entry.host.contains(filter, ignoreCase = true))
+        }?.let { shown -> sort.comparator?.let(shown::sortedWith) ?: shown }
+    }.flowOn(Dispatchers.Default).stateIn(viewModelScope, SharingStarted.WhileSubscribed(STOP_TIMEOUT_MILLIS), null)
+
+    /** Whether the log holds names, some of which may be hidden by the search or [hideBlocked]. */
+    val hasEntries: StateFlow<Boolean> = mutableEntries.map { !it.isNullOrEmpty() }
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(STOP_TIMEOUT_MILLIS), false)
+    val filter: StateFlow<String> = mutableFilter.asStateFlow()
+
+    /** Leaves out the names the lists block, to see what still goes through. */
+    val hideBlocked: StateFlow<Boolean> = mutableHideBlocked.asStateFlow()
     val recording: StateFlow<Boolean> = mutableRecording.asStateFlow()
     val refreshing: StateFlow<Boolean> = mutableRefreshing.asStateFlow()
     val error: StateFlow<DnsLogError?> = mutableError.asStateFlow()
@@ -81,7 +99,6 @@ class DnsLogViewModel(private val container: AppContainer) : ViewModel() {
             val types = userRules.enabledTypes()
             val verdicts = verdicts(names)
             mutableEntries.value = names.mapIndexed { index, host -> DnsLogEntry(host, types[host], verdicts[index]) }
-                .sortedWith(mutableSort.value.comparator)
             mutableRecording.value = dnsLog.isRecording()
             mutableRefreshing.value = false
         }
@@ -97,12 +114,23 @@ class DnsLogViewModel(private val container: AppContainer) : ViewModel() {
         }
     }
 
-    /** Returns the new sort. */
+    /** Goes to the next sort, and returns it. */
     fun toggleSort(): DnsLogSort {
-        val sort = if (mutableSort.value == DnsLogSort.ALPHABETICAL) DnsLogSort.TOP_LEVEL_DOMAIN else DnsLogSort.ALPHABETICAL
+        val sorts = DnsLogSort.entries
+        val sort = sorts[(mutableSort.value.ordinal + 1) % sorts.size]
         mutableSort.value = sort
-        mutableEntries.value = mutableEntries.value?.sortedWith(sort.comparator)
         return sort
+    }
+
+    fun search(filter: String) {
+        mutableFilter.value = filter
+    }
+
+    /** Returns whether the blocked names are now hidden. */
+    fun toggleHideBlocked(): Boolean {
+        val hide = !mutableHideBlocked.value
+        mutableHideBlocked.value = hide
+        return hide
     }
 
     fun clear() {

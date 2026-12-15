@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">Le blocage des publicités est désactivé : activez-le pour enregistrer, car c’est son VPN qui note les requêtes.</string>
     <string name="log_no_network">Pas de réseau : l’enregistrement reprend tout seul au retour du réseau.</string>
     <string name="log_stop_recording">Arrêter l’enregistrement</string>
+    <string name="log_sort_chronological">Tri chronologique</string>
+    <string name="log_hide_blocked">Masquer les requêtes bloquées</string>
+    <string name="log_show_blocked">Afficher les requêtes bloquées</string>
+    <string name="log_blocked_hidden">Requêtes bloquées masquées</string>
+    <string name="log_blocked_shown">Requêtes bloquées affichées</string>
+    <string name="log_no_match">Aucune requête à afficher avec cette recherche ou ce filtre.</string>
+    <string name="log_more_options">Plus d’options</string>
 </resources>

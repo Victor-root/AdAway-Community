@@ -17,4 +17,11 @@
     <string name="log_vpn_inactive">Ad blocking is off: turn it on to record, as its VPN is what notes the requests.</string>
     <string name="log_no_network">No network: recording resumes by itself when the network is back.</string>
     <string name="log_stop_recording">Stop Recording</string>
+    <string name="log_sort_chronological">Chronological sort</string>
+    <string name="log_hide_blocked">Hide blocked requests</string>
+    <string name="log_show_blocked">Show blocked requests</string>
+    <string name="log_blocked_hidden">Blocked requests hidden</string>
+    <string name="log_blocked_shown">Blocked requests shown</string>
+    <string name="log_no_match">No request to show with this search or filter.</string>
+    <string name="log_more_options">More options</string>
 </resources>

@@ -1,12 +1,9 @@
 package org.adaway.ui.tv
 
-import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
-import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -22,7 +19,6 @@ import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -31,8 +27,6 @@ import org.adaway.R
 import org.adaway.data.db.RuleType
 import org.adaway.data.db.UserRuleEntity
 import org.adaway.system.copyHost
-import org.adaway.ui.common.AdAwayDialog
-import org.adaway.ui.common.AdAwayEditText
 import org.adaway.ui.common.ApplyProgressSnackbar
 import org.adaway.ui.common.DialogButton
 import org.adaway.ui.common.appViewModel
@@ -134,7 +128,11 @@ fun TvListsScreen(type: RuleType) {
     editing?.let { current ->
         RuleDialog(type, rule = (current as? RuleEditing.Existing)?.rule, viewModel = viewModel, onDismiss = { editing = null })
     }
-    if (searching) SearchDialog(viewModel, onDismiss = { searching = false })
+    if (searching) {
+        val filter by viewModel.filter.collectAsStateWithLifecycle()
+        // The hosts containing the text, with the * and ? wildcards.
+        TvSearchDialog(filter, onSearch = viewModel::search, onDismiss = { searching = false })
+    }
     LaunchedEffect(Unit) { addFocus.requestFocus() }
 }
 
@@ -147,37 +145,6 @@ private fun RuleRow(host: String, redirection: String?, onClick: () -> Unit, ena
         Text(host, style = AdAwayType.subtitle1, color = colors.textPrimary, maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = fade)
         redirection?.takeIf { it.isNotEmpty() }?.let {
             Text(it, style = AdAwayType.caption, color = colors.textSecondary, maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = fade)
-        }
-    }
-}
-
-/** Filters the list on the hosts containing the text, with the * and ? wildcards. */
-@Composable
-private fun SearchDialog(viewModel: ListsViewModel, onDismiss: () -> Unit) {
-    val filter by viewModel.filter.collectAsStateWithLifecycle()
-    var text by rememberSaveable { mutableStateOf(filter) }
-    val search = DialogButton(stringResource(R.string.tv_dialog_search), onClick = {
-        onDismiss()
-        viewModel.search(text)
-    })
-    AdAwayDialog(
-        onDismissRequest = onDismiss,
-        title = stringResource(R.string.lists_search),
-        confirmButton = search,
-        dismissButton = DialogButton(stringResource(R.string.cancel), onClick = onDismiss),
-        neutralButton = DialogButton(stringResource(R.string.lists_search_clear), onClick = {
-            onDismiss()
-            viewModel.search("")
-        }),
-    ) {
-        Box(modifier = Modifier.fillMaxWidth().padding(16.dp)) {
-            AdAwayEditText(
-                text,
-                { text = it },
-                hint = stringResource(R.string.lists_search_hint),
-                keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Uri, autoCorrectEnabled = false),
-                onDone = search::press,
-            )
         }
     }
 }
