@@ -14,6 +14,9 @@ import org.adaway.AppContainer
 import org.json.JSONException
 import java.io.File
 import java.io.IOException
+import java.time.LocalDateTime
+import java.time.format.DateTimeFormatter
+import java.util.Locale
 
 class BackupRestoreViewModel(private val container: AppContainer) : ViewModel() {
     private val contentResolver = container.applicationContext.contentResolver
@@ -49,7 +52,7 @@ class BackupRestoreViewModel(private val container: AppContainer) : ViewModel() 
     @RequiresApi(Build.VERSION_CODES.Q)
     private suspend fun exportToMediaStore(): String? {
         val values = ContentValues().apply {
-            put(MediaStore.Downloads.DISPLAY_NAME, BACKUP_FILE_NAME)
+            put(MediaStore.Downloads.DISPLAY_NAME, backupFileName())
             put(MediaStore.Downloads.MIME_TYPE, JSON_MIME_TYPE)
             put(MediaStore.Downloads.IS_PENDING, 1)
         }
@@ -67,9 +70,10 @@ class BackupRestoreViewModel(private val container: AppContainer) : ViewModel() 
     private suspend fun exportToDownloadsFolder(): String? {
         val folder = Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOWNLOADS)
         if (!folder.isDirectory && !folder.mkdirs()) return null
-        val base = BACKUP_FILE_NAME.substringBeforeLast('.')
+        val name = backupFileName()
+        val base = name.substringBeforeLast('.')
         val file = generateSequence(1) { it + 1 }
-            .map { index -> File(folder, if (index == 1) BACKUP_FILE_NAME else "$base ($index).json") }
+            .map { index -> File(folder, if (index == 1) name else "$base ($index).json") }
             .first { !it.exists() }
         return if (export(Uri.fromFile(file))) "${Environment.DIRECTORY_DOWNLOADS}/${file.name}" else null
     }
@@ -83,6 +87,10 @@ class BackupRestoreViewModel(private val container: AppContainer) : ViewModel() 
 
     companion object {
         const val JSON_MIME_TYPE = "application/json"
-        const val BACKUP_FILE_NAME = "adaway-backup.json"
+
+        /** Dated to the second, so that the backups sort by date and do not replace each other. */
+        fun backupFileName(): String = "adaway-backup-${LocalDateTime.now().format(FILE_DATE_FORMAT)}.json"
+
+        private val FILE_DATE_FORMAT = DateTimeFormatter.ofPattern("yyyy-MM-dd-HH-mm-ss", Locale.ROOT)
     }
 }

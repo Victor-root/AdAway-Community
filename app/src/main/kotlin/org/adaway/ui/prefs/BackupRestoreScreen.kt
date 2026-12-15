@@ -26,7 +26,7 @@ import org.adaway.ui.common.AdAwayAlertDialog
 import org.adaway.ui.common.AdAwayScreen
 import org.adaway.ui.common.DialogButton
 import org.adaway.ui.common.appViewModel
-import org.adaway.ui.prefs.BackupRestoreViewModel.Companion.BACKUP_FILE_NAME
+import org.adaway.ui.prefs.BackupRestoreViewModel.Companion.backupFileName
 import org.adaway.ui.prefs.BackupRestoreViewModel.Companion.JSON_MIME_TYPE
 
 /**
@@ -55,14 +55,14 @@ fun BackupRestoreScreen(onBack: () -> Unit) {
     val exportToDownloads = {
         scope.launch {
             val path = viewModel.exportToDownloads()
-            if (path != null) savedTo = path else exportFailed(BACKUP_FILE_NAME)
+            if (path != null) savedTo = path else exportFailed(backupFileName())
         }
     }
     val storagePermission = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
         if (granted) {
             exportToDownloads()
         } else {
-            exportFailed(BACKUP_FILE_NAME)
+            exportFailed(backupFileName())
         }
     }
     val restoreFrom = { uri: Uri? ->
@@ -82,7 +82,7 @@ fun BackupRestoreScreen(onBack: () -> Unit) {
                 stringResource(R.string.pref_backup),
                 stringResource(R.string.pref_backup_summary),
                 onClick = {
-                    export.launchOr(BACKUP_FILE_NAME, context) {
+                    export.launchOr(backupFileName(), context) {
                         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
                             exportToDownloads()
                         } else {
