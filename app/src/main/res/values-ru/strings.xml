@@ -94,6 +94,8 @@
     <string name="sync_error_storage">не удалось записать данные в хранилище устройства</string>
     <string name="update_error_no_network_title">Нет подключения к интернету</string>
     <string name="update_error_no_network_text">Не удалось подключиться к интернету. Проверьте подключение вашего устройства.</string>
+    <string name="update_error_app_network_blocked_title">Нет доступа AdAway к сети</string>
+    <string name="update_error_app_network_blocked_text">Доступ AdAway к сети отключён в настройках Android. Разрешите доступ в настройках приложения.</string>
     <string name="update_error_download_title">Не удалось загрузить источник hosts</string>
     <string name="update_error_download_text">Ни один из включённых источников hosts недоступен. Убедитесь, что устройство подключено к интернету.</string>
     <string name="update_error_some_failed_text">Некоторые источники hosts не удалось обновить. Остальные были применены.</string>
@@ -130,6 +132,7 @@
     <string name="vpn_status_reconnecting">переподключение</string>
     <string name="vpn_status_dns_unreachable">активен, DNS-сервер недоступен</string>
     <string name="vpn_status_dns_fallback">активен, используется DNS сети</string>
+    <string name="vpn_status_app_network_blocked">активен, без доступа к сети</string>
     <string name="vpn_status_stopped">остановлен</string>
 
     <string name="home_blocking_enabled">Блокировка рекламы: включена</string>
@@ -140,6 +143,8 @@
     <string name="home_blocking_dns_unreachable">Эта сеть блокирует сервер DNS over HTTPS, поэтому ничего не загружается. Выберите другой сервер в разделе Настройки › DNS-серверы или пока используйте DNS сети: тогда он будет видеть посещаемые вами сайты.</string>
     <string name="home_blocking_dns_fallback">Эта сеть блокирует сервер DNS over HTTPS: пока используется DNS сети, и он видит посещаемые вами сайты. Сервер DNS over HTTPS вернётся сам, как только ответит.</string>
     <string name="home_use_network_dns">Использовать DNS сети пока</string>
+    <string name="home_blocking_app_network_blocked">У AdAway нет доступа к сети, так как он отключён в настройках Android, поэтому ничего не загружается. Разрешите доступ в настройках приложения.</string>
+    <string name="home_open_app_settings">Открыть настройки приложения</string>
     <string name="home_blocking_consent_required">Нужно разрешение VPN: включите блокировку рекламы, чтобы предоставить его.</string>
     <string name="home_toggle_blocking">Приостановить или возобновить блокировку рекламы</string>
     <string name="home_enable_blocking">Включить блокировку рекламы</string>

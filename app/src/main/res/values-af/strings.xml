@@ -94,6 +94,8 @@
     <string name="sync_error_storage">daar kon nie na die toestel se berging geskryf word nie</string>
     <string name="update_error_no_network_title">Geen internetverbinding</string>
     <string name="update_error_no_network_text">Kon nie ’n verbinding met die internet maak nie. Kontroleer asseblief jou toestel se konnektiwiteit.</string>
+    <string name="update_error_app_network_blocked_title">AdAway het geen netwerktoegang nie</string>
+    <string name="update_error_app_network_blocked_text">Die netwerktoegang van AdAway is in die Android-instellings afgeskakel. Laat dit toe in die instellings van die toepassing.</string>
     <string name="update_error_download_title">Kon nie hosts-bron aflaai nie</string>
     <string name="update_error_download_text">Nie een van jou geaktiveerde hosts-bronne kan bereik word nie. Kontroleer asseblief of jy behoorlik met die internet verbind is.</string>
     <string name="update_error_some_failed_text">Sommige van jou hosts-bronne kon nie opgedateer word nie. Die ander is toegepas.</string>
@@ -128,6 +130,7 @@
     <string name="vpn_status_reconnecting">koppel weer</string>
     <string name="vpn_status_dns_unreachable">aktief, DNS-bediener onbereikbaar</string>
     <string name="vpn_status_dns_fallback">aktief, netwerk-DNS word gebruik</string>
+    <string name="vpn_status_app_network_blocked">aktief, sonder netwerktoegang</string>
     <string name="vpn_status_stopped">gestop</string>
 
     <string name="home_blocking_enabled">Advertensieblokkering: aan</string>
@@ -138,6 +141,8 @@
     <string name="home_blocking_dns_unreachable">Hierdie netwerk blokkeer die DNS oor HTTPS-bediener, so niks laai nie. Kies ’n ander bediener in Voorkeure › DNS-bedieners, of gebruik vir eers die netwerk se DNS: dit sal dan die webwerwe sien wat jy besoek.</string>
     <string name="home_blocking_dns_fallback">Hierdie netwerk blokkeer die DNS oor HTTPS-bediener: vir eers word die netwerk se DNS gebruik en dit sien die webwerwe wat jy besoek. Die DNS oor HTTPS-bediener kom vanself terug sodra dit antwoord.</string>
     <string name="home_use_network_dns">Gebruik vir eers die netwerk-DNS</string>
+    <string name="home_blocking_app_network_blocked">AdAway het nie netwerktoegang nie, want dit is in die Android-instellings afgeskakel, en niks laai dus nie. Laat dit toe in die instellings van die toepassing.</string>
+    <string name="home_open_app_settings">Maak die toepassingsinstellings oop</string>
     <string name="home_blocking_consent_required">VPN-toestemming nodig: skakel advertensieblokkering aan om dit te gee.</string>
     <string name="home_toggle_blocking">Onderbreek/hervat advertensieblokkering</string>
     <string name="home_enable_blocking">Skakel advertensieblokkering aan</string>

@@ -94,6 +94,8 @@
     <string name="sync_error_storage">tidak dapat menulis ke penyimpanan perangkat</string>
     <string name="update_error_no_network_title">Tidak ada koneksi internet</string>
     <string name="update_error_no_network_text">Tidak dapat terhubung ke internet. Periksa konektivitas perangkat Anda.</string>
+    <string name="update_error_app_network_blocked_title">AdAway tidak memiliki akses jaringan</string>
+    <string name="update_error_app_network_blocked_text">Akses jaringan AdAway dinonaktifkan di pengaturan Android. Izinkan di pengaturan aplikasi.</string>
     <string name="update_error_download_title">Gagal mengunduh sumber hosts</string>
     <string name="update_error_download_text">Tidak ada sumber hosts aktif Anda yang dapat dijangkau. Pastikan perangkat Anda terhubung ke internet dengan baik.</string>
     <string name="update_error_some_failed_text">Beberapa sumber hosts Anda tidak dapat diperbarui. Sumber lainnya telah diterapkan.</string>
@@ -127,6 +129,7 @@
     <string name="vpn_status_reconnecting">menyambung ulang</string>
     <string name="vpn_status_dns_unreachable">aktif, server DNS tidak dapat dijangkau</string>
     <string name="vpn_status_dns_fallback">aktif, memakai DNS jaringan</string>
+    <string name="vpn_status_app_network_blocked">aktif, tanpa akses jaringan</string>
     <string name="vpn_status_stopped">berhenti</string>
 
     <string name="home_blocking_enabled">Pemblokiran iklan: aktif</string>
@@ -137,6 +140,8 @@
     <string name="home_blocking_dns_unreachable">Jaringan ini memblokir server DNS over HTTPS, sehingga tidak ada yang termuat. Pilih server lain di Preferensi › Server DNS, atau gunakan DNS jaringan untuk sementara: DNS tersebut akan melihat situs yang dikunjungi.</string>
     <string name="home_blocking_dns_fallback">Jaringan ini memblokir server DNS over HTTPS: DNS jaringan dipakai untuk sementara dan dapat melihat situs yang dikunjungi. Server DNS over HTTPS akan kembali sendiri begitu merespons.</string>
     <string name="home_use_network_dns">Gunakan DNS jaringan untuk sementara</string>
+    <string name="home_blocking_app_network_blocked">AdAway tidak memiliki akses jaringan karena dinonaktifkan di pengaturan Android-nya, sehingga tidak ada yang dimuat. Izinkan di pengaturan aplikasi.</string>
+    <string name="home_open_app_settings">Buka pengaturan aplikasi</string>
     <string name="home_blocking_consent_required">Izin VPN diperlukan: aktifkan pemblokiran iklan untuk memberikannya.</string>
     <string name="home_toggle_blocking">Jeda/lanjutkan pemblokiran iklan</string>
     <string name="home_enable_blocking">Aktifkan pemblokiran iklan</string>

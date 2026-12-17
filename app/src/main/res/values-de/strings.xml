@@ -94,6 +94,8 @@
     <string name="sync_error_storage">auf den Gerätespeicher konnte nicht geschrieben werden</string>
     <string name="update_error_no_network_title">Keine Internetverbindung</string>
     <string name="update_error_no_network_text">Es konnte keine Verbindung zum Internet hergestellt werden. Bitte prüfe die Netzwerkverbindung deines Geräts.</string>
+    <string name="update_error_app_network_blocked_title">AdAway hat keinen Netzwerkzugriff</string>
+    <string name="update_error_app_network_blocked_text">Der Netzwerkzugriff von AdAway ist in den Android-Einstellungen deaktiviert. Der Zugriff muss in den Einstellungen der App erlaubt werden.</string>
     <string name="update_error_download_title">Hosts-Quelle konnte nicht heruntergeladen werden</string>
     <string name="update_error_download_text">Keine deiner aktivierten Hosts-Quellen ist erreichbar. Bitte prüfe, ob du mit dem Internet verbunden bist.</string>
     <string name="update_error_some_failed_text">Einige deiner Hosts-Quellen konnten nicht aktualisiert werden. Die anderen wurden übernommen.</string>
@@ -128,6 +130,7 @@
     <string name="vpn_status_reconnecting">stellt Verbindung wieder her</string>
     <string name="vpn_status_dns_unreachable">aktiv, DNS-Server nicht erreichbar</string>
     <string name="vpn_status_dns_fallback">aktiv, DNS des Netzwerks wird verwendet</string>
+    <string name="vpn_status_app_network_blocked">aktiv, ohne Netzwerkzugriff</string>
     <string name="vpn_status_stopped">gestoppt</string>
 
     <string name="home_blocking_enabled">Werbeblockierung: aktiviert</string>
@@ -138,6 +141,8 @@
     <string name="home_blocking_dns_unreachable">Dieses Netzwerk blockiert den DNS-over-HTTPS-Server, daher wird nichts geladen. Wähle unter Einstellungen › DNS-Server einen anderen aus oder verwende vorerst den DNS des Netzwerks: Dieser sieht dann die Websites, die du besuchst.</string>
     <string name="home_blocking_dns_fallback">Dieses Netzwerk blockiert den DNS-over-HTTPS-Server: Vorerst wird der DNS des Netzwerks verwendet, der die Websites sieht, die du besuchst. Der DNS-over-HTTPS-Server kehrt von selbst zurück, sobald er antwortet.</string>
     <string name="home_use_network_dns">DNS des Netzwerks vorerst verwenden</string>
+    <string name="home_blocking_app_network_blocked">AdAway hat keinen Netzwerkzugriff, da dieser in den Android-Einstellungen deaktiviert ist, daher wird nichts geladen. Der Zugriff muss in den Einstellungen der App erlaubt werden.</string>
+    <string name="home_open_app_settings">App-Einstellungen öffnen</string>
     <string name="home_blocking_consent_required">VPN-Berechtigung erforderlich: Schalte die Werbeblockierung ein, um sie zu erteilen.</string>
     <string name="home_toggle_blocking">Werbeblockierung pausieren/fortsetzen</string>
     <string name="home_enable_blocking">Werbeblockierung aktivieren</string>

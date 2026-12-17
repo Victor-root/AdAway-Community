@@ -94,6 +94,8 @@
     <string name="sync_error_storage">ne eblis skribi en la memoron de la aparato</string>
     <string name="update_error_no_network_title">Neniu interreta konekto</string>
     <string name="update_error_no_network_text">Ne eblas konektiĝi al la interreto. Bonvolu kontroli la konekton de via aparato.</string>
+    <string name="update_error_app_network_blocked_title">AdAway ne havas retaliron</string>
+    <string name="update_error_app_network_blocked_text">La retaliro de AdAway estas malŝaltita en la agordoj de Android. Permesu ĝin en la agordoj de la aplikaĵo.</string>
     <string name="update_error_download_title">Elŝuto de hosts-fonto malsukcesis</string>
     <string name="update_error_download_text">Neniu el viaj ŝaltitaj hosts-fontoj estas atingebla. Bonvolu kontroli, ĉu vi bone konektiĝis al la interreto.</string>
     <string name="update_error_some_failed_text">Kelkaj el viaj hosts-fontoj ne povis esti ĝisdatigitaj. La aliaj estis aplikitaj.</string>
@@ -128,6 +130,7 @@
     <string name="vpn_status_reconnecting">rekonektiĝas</string>
     <string name="vpn_status_dns_unreachable">aktiva, DNS-servilo neatingebla</string>
     <string name="vpn_status_dns_fallback">aktiva, la DNS de la reto estas uzata</string>
+    <string name="vpn_status_app_network_blocked">aktiva, sen retaliro</string>
     <string name="vpn_status_stopped">haltinta</string>
 
     <string name="home_blocking_enabled">Reklamblokado: ŝaltita</string>
@@ -138,6 +141,8 @@
     <string name="home_blocking_dns_unreachable">Ĉi tiu reto blokas la servilon de DNS over HTTPS, do nenio ŝargiĝas. Elektu alian servilon en Preferoj › DNS-serviloj, aŭ uzu la DNS de la reto provizore: ĝi tiam vidos la retejojn, kiujn vi vizitas.</string>
     <string name="home_blocking_dns_fallback">Ĉi tiu reto blokas la servilon de DNS over HTTPS: provizore estas uzata la DNS de la reto, kiu vidas la retejojn, kiujn vi vizitas. La servilo de DNS over HTTPS revenas mem tuj kiam ĝi respondas.</string>
     <string name="home_use_network_dns">Uzi la DNS de la reto provizore</string>
+    <string name="home_blocking_app_network_blocked">AdAway ne havas retaliron, ĉar ĝi estas malŝaltita en la agordoj de Android, do nenio ŝargiĝas. Permesu ĝin en la agordoj de la aplikaĵo.</string>
+    <string name="home_open_app_settings">Malfermi la agordojn de la aplikaĵo</string>
     <string name="home_blocking_consent_required">VPN-permeso necesas: ŝaltu la reklamblokadon por doni ĝin.</string>
     <string name="home_toggle_blocking">Paŭzigi/daŭrigi la reklamblokadon</string>
     <string name="home_enable_blocking">Ŝalti reklamblokadon</string>

@@ -94,6 +94,8 @@
     <string name="sync_error_storage">端末のストレージに書き込めませんでした</string>
     <string name="update_error_no_network_title">インターネットに接続されていません</string>
     <string name="update_error_no_network_text">インターネットに接続できません。端末の接続状況を確認してください。</string>
+    <string name="update_error_app_network_blocked_title">AdAwayはネットワークにアクセスできません</string>
+    <string name="update_error_app_network_blocked_text">AdAwayのネットワークアクセスがAndroidの設定でオフになっています。アプリの設定で許可してください。</string>
     <string name="update_error_download_title">hostsソースをダウンロードできませんでした</string>
     <string name="update_error_download_text">有効にしているhostsソースのいずれにも接続できません。インターネットに正しく接続されているか確認してください。</string>
     <string name="update_error_some_failed_text">一部のhostsソースを更新できませんでした。その他のソースは適用されました。</string>
@@ -127,6 +129,7 @@
     <string name="vpn_status_reconnecting">再接続中</string>
     <string name="vpn_status_dns_unreachable">動作中、DNSサーバーに接続できません</string>
     <string name="vpn_status_dns_fallback">動作中、ネットワークのDNSを使用中</string>
+    <string name="vpn_status_app_network_blocked">動作中、ネットワークにアクセスできません</string>
     <string name="vpn_status_stopped">停止</string>
 
     <string name="home_blocking_enabled">広告ブロック：有効</string>
@@ -137,6 +140,8 @@
     <string name="home_blocking_dns_unreachable">このネットワークではDNS over HTTPSサーバーがブロックされているため、何も読み込まれません。「設定 › DNSサーバー」で別のサーバーを選ぶか、当面はネットワークのDNSを使用してください。その場合、アクセスしたサイトがそのDNSに知られます。</string>
     <string name="home_blocking_dns_fallback">このネットワークではDNS over HTTPSサーバーがブロックされています。当面はネットワークのDNSを使用しており、アクセスしたサイトがそのDNSに知られます。DNS over HTTPSサーバーは応答次第、自動的に戻ります。</string>
     <string name="home_use_network_dns">当面はネットワークのDNSを使用する</string>
+    <string name="home_blocking_app_network_blocked">AdAwayのネットワークアクセスがAndroidの設定でオフになっているため、何も読み込まれません。アプリの設定で許可してください。</string>
+    <string name="home_open_app_settings">アプリの設定を開く</string>
     <string name="home_blocking_consent_required">VPNの許可が必要です。広告ブロックをオンにして許可してください。</string>
     <string name="home_toggle_blocking">広告ブロックの一時停止/再開</string>
     <string name="home_enable_blocking">広告ブロックを有効にする</string>

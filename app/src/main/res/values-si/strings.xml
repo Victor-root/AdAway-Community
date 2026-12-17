@@ -94,6 +94,8 @@
     <string name="sync_error_storage">උපාංගයේ ආචයනයට ලිවීමට නොහැකි විය</string>
     <string name="update_error_no_network_title">අන්තර්ජාල සම්බන්ධතාවක් නැත</string>
     <string name="update_error_no_network_text">අන්තර්ජාලයට සම්බන්ධ විය නොහැකි විය. කරුණාකර ඔබේ උපාංගයේ සම්බන්ධතාව පරීක්ෂා කරන්න.</string>
+    <string name="update_error_app_network_blocked_title">AdAway සඳහා ජාල ප්‍රවේශය නැත</string>
+    <string name="update_error_app_network_blocked_text">AdAway හි ජාල ප්‍රවේශය එහි Android සැකසුම්වල අක්‍රිය කර ඇත. යෙදුමේ සැකසුම්වල එයට ඉඩ දෙන්න.</string>
     <string name="update_error_download_title">hosts මූලාශ්‍රය බාගත කිරීමට නොහැකි විය</string>
     <string name="update_error_download_text">ඔබ සක්‍රීය කළ hosts මූලාශ්‍ර කිසිවකට ළඟා විය නොහැක. කරුණාකර ඔබ අන්තර්ජාලයට නිසි ලෙස සම්බන්ධ වී ඇති බව පරීක්ෂා කරන්න.</string>
     <string name="update_error_some_failed_text">ඔබේ hosts මූලාශ්‍ර කිහිපයක් යාවත්කාලීන කළ නොහැකි විය. අනෙක් ඒවා යොදන ලදී.</string>
@@ -128,6 +130,7 @@
     <string name="vpn_status_reconnecting">නැවත සම්බන්ධ වෙමින්</string>
     <string name="vpn_status_dns_unreachable">සක්‍රීයයි, DNS සේවාදායකයට ළඟා විය නොහැක</string>
     <string name="vpn_status_dns_fallback">සක්‍රීයයි, ජාලයේ DNS භාවිත කරයි</string>
+    <string name="vpn_status_app_network_blocked">සක්‍රීයයි, ජාල ප්‍රවේශය නොමැතිව</string>
     <string name="vpn_status_stopped">නැවතුණි</string>
 
     <string name="home_blocking_enabled">දැන්වීම් අවහිර කිරීම: සක්‍රීයයි</string>
@@ -138,6 +141,8 @@
     <string name="home_blocking_dns_unreachable">මෙම ජාලය DNS over HTTPS සේවාදායකය අවහිර කරයි, එබැවින් කිසිවක් පූරණය නොවේ. මනාප › DNS සේවාදායක තුළ වෙනත් එකක් තෝරන්න, නැතහොත් දැනට ජාලයේ DNS භාවිත කරන්න: එවිට එයට ඔබ බලන අඩවි පෙනෙනු ඇත.</string>
     <string name="home_blocking_dns_fallback">මෙම ජාලය DNS over HTTPS සේවාදායකය අවහිර කරයි: දැනට ජාලයේ DNS භාවිත කෙරෙන අතර එයට ඔබ බලන අඩවි පෙනේ. DNS over HTTPS සේවාදායකය පිළිතුරු දුන් වහාම නැවත ස්වයංක්‍රීයව භාවිත වේ.</string>
     <string name="home_use_network_dns">දැනට ජාලයේ DNS භාවිත කරන්න</string>
+    <string name="home_blocking_app_network_blocked">AdAway හි ජාල ප්‍රවේශය එහි Android සැකසුම්වල අක්‍රිය කර ඇත.</string>
+    <string name="home_open_app_settings">යෙදුමේ සැකසුම් විවෘත කරන්න</string>
     <string name="home_blocking_consent_required">VPN අවසරය අවශ්‍යයි: එය ලබා දීමට දැන්වීම් අවහිර කිරීම සක්‍රීය කරන්න.</string>
     <string name="home_toggle_blocking">දැන්වීම් අවහිර කිරීම නවත්වන්න/නැවත ආරම්භ කරන්න</string>
     <string name="home_enable_blocking">දැන්වීම් අවහිර කිරීම සක්‍රීය කරන්න</string>

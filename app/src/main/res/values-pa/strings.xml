@@ -94,6 +94,8 @@
     <string name="sync_error_storage">ਡੀਵਾਈਸ ਦੀ ਸਟੋਰੇਜ ਵਿੱਚ ਲਿਖਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ</string>
     <string name="update_error_no_network_title">ਇੰਟਰਨੈੱਟ ਕਨੈਕਸ਼ਨ ਨਹੀਂ ਹੈ</string>
     <string name="update_error_no_network_text">ਇੰਟਰਨੈੱਟ ਨਾਲ ਕਨੈਕਸ਼ਨ ਨਹੀਂ ਬਣ ਸਕਿਆ। ਕਿਰਪਾ ਕਰਕੇ ਆਪਣੇ ਡੀਵਾਈਸ ਦੀ ਕਨੈਕਟੀਵਿਟੀ ਜਾਂਚੋ।</string>
+    <string name="update_error_app_network_blocked_title">AdAway ਲਈ ਨੈੱਟਵਰਕ ਪਹੁੰਚ ਨਹੀਂ ਹੈ</string>
+    <string name="update_error_app_network_blocked_text">AdAway ਦੀ ਨੈੱਟਵਰਕ ਪਹੁੰਚ ਇਸ ਦੀਆਂ Android ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਬੰਦ ਹੈ। ਐਪ ਦੀਆਂ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਇਸ ਨੂੰ ਇਜਾਜ਼ਤ ਦਿਓ।</string>
     <string name="update_error_download_title">hosts ਸਰੋਤ ਡਾਊਨਲੋਡ ਨਹੀਂ ਹੋ ਸਕਿਆ</string>
     <string name="update_error_download_text">ਤੁਹਾਡੇ ਚਾਲੂ ਕੀਤੇ hosts ਸਰੋਤਾਂ ਵਿੱਚੋਂ ਕੋਈ ਵੀ ਪਹੁੰਚਯੋਗ ਨਹੀਂ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਜਾਂਚੋ ਕਿ ਤੁਸੀਂ ਇੰਟਰਨੈੱਟ ਨਾਲ ਠੀਕ ਤਰ੍ਹਾਂ ਕਨੈਕਟ ਹੋ।</string>
     <string name="update_error_some_failed_text">ਤੁਹਾਡੇ ਕੁਝ hosts ਸਰੋਤ ਅੱਪਡੇਟ ਨਹੀਂ ਹੋ ਸਕੇ। ਬਾਕੀ ਲਾਗੂ ਕਰ ਦਿੱਤੇ ਗਏ ਹਨ।</string>
@@ -128,6 +130,7 @@
     <string name="vpn_status_reconnecting">ਮੁੜ ਕਨੈਕਟ ਹੋ ਰਿਹਾ ਹੈ</string>
     <string name="vpn_status_dns_unreachable">ਸਰਗਰਮ, DNS ਸਰਵਰ ਤੱਕ ਪਹੁੰਚ ਨਹੀਂ ਹੋ ਰਹੀ</string>
     <string name="vpn_status_dns_fallback">ਸਰਗਰਮ, ਨੈੱਟਵਰਕ ਦਾ DNS ਵਰਤਿਆ ਜਾ ਰਿਹਾ ਹੈ</string>
+    <string name="vpn_status_app_network_blocked">ਸਰਗਰਮ, ਨੈੱਟਵਰਕ ਪਹੁੰਚ ਤੋਂ ਬਿਨਾਂ</string>
     <string name="vpn_status_stopped">ਰੁਕਿਆ ਹੋਇਆ</string>
 
     <string name="home_blocking_enabled">ਇਸ਼ਤਿਹਾਰ ਬਲਾਕ ਕਰਨਾ: ਚਾਲੂ</string>
@@ -138,6 +141,8 @@
     <string name="home_blocking_dns_unreachable">ਇਹ ਨੈੱਟਵਰਕ DNS over HTTPS ਸਰਵਰ ਨੂੰ ਬਲਾਕ ਕਰਦਾ ਹੈ, ਇਸ ਲਈ ਕੁਝ ਵੀ ਲੋਡ ਨਹੀਂ ਹੁੰਦਾ: ਤਰਜੀਹਾਂ › DNS ਸਰਵਰ ਵਿੱਚ ਕੋਈ ਹੋਰ ਚੁਣੋ, ਜਾਂ ਹਾਲ ਦੀ ਘੜੀ ਨੈੱਟਵਰਕ ਦਾ DNS ਵਰਤੋ। ਫਿਰ ਉਹ ਤੁਹਾਡੀਆਂ ਵੇਖੀਆਂ ਸਾਈਟਾਂ ਵੇਖ ਸਕੇਗਾ।</string>
     <string name="home_blocking_dns_fallback">ਇਹ ਨੈੱਟਵਰਕ DNS over HTTPS ਸਰਵਰ ਨੂੰ ਬਲਾਕ ਕਰਦਾ ਹੈ: ਹਾਲ ਦੀ ਘੜੀ ਨੈੱਟਵਰਕ ਦਾ DNS ਵਰਤਿਆ ਜਾ ਰਿਹਾ ਹੈ ਅਤੇ ਉਹ ਤੁਹਾਡੀਆਂ ਵੇਖੀਆਂ ਸਾਈਟਾਂ ਵੇਖ ਸਕਦਾ ਹੈ। DNS over HTTPS ਸਰਵਰ ਦੇ ਜਵਾਬ ਦਿੰਦੇ ਹੀ ਉਹ ਆਪਣੇ ਆਪ ਵਾਪਸ ਆ ਜਾਂਦਾ ਹੈ।</string>
     <string name="home_use_network_dns">ਹਾਲ ਦੀ ਘੜੀ ਨੈੱਟਵਰਕ ਦਾ DNS ਵਰਤੋ</string>
+    <string name="home_blocking_app_network_blocked">AdAway ਕੋਲ ਨੈੱਟਵਰਕ ਪਹੁੰਚ ਨਹੀਂ ਹੈ, ਕਿਉਂਕਿ ਇਹ ਇਸ ਦੀਆਂ Android ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਬੰਦ ਹੈ, ਇਸ ਲਈ ਕੁਝ ਵੀ ਲੋਡ ਨਹੀਂ ਹੁੰਦਾ। ਐਪ ਦੀਆਂ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਇਸ ਨੂੰ ਇਜਾਜ਼ਤ ਦਿਓ।</string>
+    <string name="home_open_app_settings">ਐਪ ਦੀਆਂ ਸੈਟਿੰਗਾਂ ਖੋਲ੍ਹੋ</string>
     <string name="home_blocking_consent_required">VPN ਦੀ ਇਜਾਜ਼ਤ ਲੋੜੀਂਦੀ ਹੈ: ਇਹ ਦੇਣ ਲਈ ਇਸ਼ਤਿਹਾਰ ਬਲਾਕ ਕਰਨਾ ਚਾਲੂ ਕਰੋ।</string>
     <string name="home_toggle_blocking">ਇਸ਼ਤਿਹਾਰ ਬਲਾਕ ਕਰਨਾ ਰੋਕੋ ਜਾਂ ਮੁੜ ਚਾਲੂ ਕਰੋ</string>
     <string name="home_enable_blocking">ਇਸ਼ਤਿਹਾਰ ਬਲਾਕ ਕਰਨਾ ਚਾਲੂ ਕਰੋ</string>

@@ -94,6 +94,8 @@
     <string name="sync_error_storage">उपकरणको भण्डारणमा लेख्न सकिएन</string>
     <string name="update_error_no_network_title">इन्टरनेट जडान छैन</string>
     <string name="update_error_no_network_text">इन्टरनेटमा जडान गर्न सकिएन। कृपया आफ्नो उपकरणको जडान जाँच गर्नुहोस्।</string>
+    <string name="update_error_app_network_blocked_title">AdAway को नेटवर्क पहुँच छैन</string>
+    <string name="update_error_app_network_blocked_text">AdAway को नेटवर्क पहुँच यसको Android सेटिङमा बन्द गरिएको छ। एपका सेटिङहरूमा यसलाई अनुमति दिनुहोस्।</string>
     <string name="update_error_download_title">hosts स्रोत डाउनलोड गर्न सकिएन</string>
     <string name="update_error_download_text">तपाईंले सक्षम पारेका कुनै पनि hosts स्रोतमा पुग्न सकिएन। कृपया इन्टरनेटमा ठीकसँग जडान भएको जाँच गर्नुहोस्।</string>
     <string name="update_error_some_failed_text">तपाईंका केही hosts स्रोत अपडेट गर्न सकिएन। बाँकी स्रोत लागू गरिए।</string>
@@ -128,6 +130,7 @@
     <string name="vpn_status_reconnecting">पुन: जडान हुँदै</string>
     <string name="vpn_status_dns_unreachable">सक्रिय, DNS सर्भरमा पुग्न सकिँदैन</string>
     <string name="vpn_status_dns_fallback">सक्रिय, नेटवर्कको DNS प्रयोग भइरहेको छ</string>
+    <string name="vpn_status_app_network_blocked">सक्रिय, नेटवर्क पहुँचबिना</string>
     <string name="vpn_status_stopped">रोकिएको</string>
 
     <string name="home_blocking_enabled">विज्ञापन ब्लक: सक्षम</string>
@@ -138,6 +141,8 @@
     <string name="home_blocking_dns_unreachable">यो नेटवर्कले DNS over HTTPS सर्भर रोकेको छ, त्यसैले केही लोड हुँदैन: प्राथमिकताहरू › DNS सर्भरहरू मा अर्को छान्नुहोस्, वा अहिलेका लागि नेटवर्कको DNS प्रयोग गर्नुहोस्। त्यसपछि त्यसले तपाईंले हेर्ने साइटहरू देख्नेछ।</string>
     <string name="home_blocking_dns_fallback">यो नेटवर्कले DNS over HTTPS सर्भर रोकेको छ: अहिलेका लागि नेटवर्कको DNS प्रयोग भइरहेको छ र त्यसले तपाईंले हेर्ने साइटहरू देख्छ। DNS over HTTPS सर्भरले जवाफ दिनेबित्तिकै आफैं फर्किन्छ।</string>
     <string name="home_use_network_dns">अहिलेका लागि नेटवर्कको DNS प्रयोग गर्नुहोस्</string>
+    <string name="home_blocking_app_network_blocked">AdAway को Android सेटिङमा नेटवर्क पहुँच बन्द गरिएकाले यसको नेटवर्क पहुँच छैन, त्यसैले केही पनि लोड हुँदैन। एपका सेटिङहरूमा यसलाई अनुमति दिनुहोस्।</string>
+    <string name="home_open_app_settings">एपका सेटिङहरू खोल्नुहोस्</string>
     <string name="home_blocking_consent_required">VPN अनुमति आवश्यक छ: यो दिनका लागि विज्ञापन ब्लक सुरु गर्नुहोस्।</string>
     <string name="home_toggle_blocking">विज्ञापन ब्लक रोक्नुहोस् / पुन: सुरु गर्नुहोस्</string>
     <string name="home_enable_blocking">विज्ञापन ब्लक सक्षम पार्नुहोस्</string>

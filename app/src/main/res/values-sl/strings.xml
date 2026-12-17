@@ -94,6 +94,8 @@
     <string name="sync_error_storage">v pomnilnik naprave ni bilo mogoče pisati</string>
     <string name="update_error_no_network_title">Ni internetne povezave</string>
     <string name="update_error_no_network_text">Povezave z internetom ni bilo mogoče vzpostaviti. Preverite povezljivost naprave.</string>
+    <string name="update_error_app_network_blocked_title">AdAway nima dostopa do omrežja</string>
+    <string name="update_error_app_network_blocked_text">Dostop AdAway do omrežja je izklopljen v njegovih nastavitvah Androida. Dovolite ga v nastavitvah aplikacije.</string>
     <string name="update_error_download_title">Prenos vira hosts ni uspel</string>
     <string name="update_error_download_text">Noben od omogočenih virov hosts ni dosegljiv. Preverite, ali ste pravilno povezani z internetom.</string>
     <string name="update_error_some_failed_text">Nekaterih virov hosts ni bilo mogoče posodobiti. Preostali so bili uporabljeni.</string>
@@ -130,6 +132,7 @@
     <string name="vpn_status_reconnecting">ponovno povezovanje</string>
     <string name="vpn_status_dns_unreachable">aktiven, strežnik DNS ni dosegljiv</string>
     <string name="vpn_status_dns_fallback">aktiven, uporablja se DNS omrežja</string>
+    <string name="vpn_status_app_network_blocked">aktiven, brez dostopa do omrežja</string>
     <string name="vpn_status_stopped">ustavljen</string>
 
     <string name="home_blocking_enabled">Blokiranje oglasov: omogočeno</string>
@@ -140,6 +143,8 @@
     <string name="home_blocking_dns_unreachable">To omrežje blokira strežnik DNS over HTTPS, zato se nič ne naloži. Izberite drugega v Nastavitve › Strežniki DNS ali zaenkrat uporabite DNS omrežja: ta bo nato videl spletna mesta, ki jih obiščete.</string>
     <string name="home_blocking_dns_fallback">To omrežje blokira strežnik DNS over HTTPS: zaenkrat se uporablja DNS omrežja, ki vidi spletna mesta, ki jih obiščete. Strežnik DNS over HTTPS se vrne sam, ko odgovori.</string>
     <string name="home_use_network_dns">Uporabite DNS omrežja zaenkrat</string>
+    <string name="home_blocking_app_network_blocked">AdAway nima dostopa do omrežja, ker je izklopljen v njegovih nastavitvah Androida.</string>
+    <string name="home_open_app_settings">Odprite nastavitve aplikacije</string>
     <string name="home_blocking_consent_required">Potrebno je dovoljenje za VPN: vklopite blokiranje oglasov, da ga podelite.</string>
     <string name="home_toggle_blocking">Začasno ustavi ali nadaljuj blokiranje oglasov</string>
     <string name="home_enable_blocking">Omogoči blokiranje oglasov</string>

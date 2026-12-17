@@ -94,6 +94,8 @@
     <string name="sync_error_storage">ezin izan da gailuaren biltegiratzean idatzi</string>
     <string name="update_error_no_network_title">Interneteko konexiorik ez</string>
     <string name="update_error_no_network_text">Ezin izan da Internetekin konexiorik ezarri. Egiaztatu gailuaren konexioa.</string>
+    <string name="update_error_app_network_blocked_title">AdAway-k ez du sarerako sarbiderik</string>
+    <string name="update_error_app_network_blocked_text">AdAway-ren sarerako sarbidea desaktibatuta dago Android-eko ezarpenetan. Baimendu aplikazioaren ezarpenetan.</string>
     <string name="update_error_download_title">Ezin izan da hosts iturria deskargatu</string>
     <string name="update_error_download_text">Gaitutako hosts iturrietako bat ere ez dago eskuragarri. Egiaztatu Internetera behar bezala konektatuta zaudela.</string>
     <string name="update_error_some_failed_text">Zure hosts iturri batzuk ezin izan dira eguneratu. Gainerakoak aplikatu dira.</string>
@@ -128,6 +130,7 @@
     <string name="vpn_status_reconnecting">berriro konektatzen</string>
     <string name="vpn_status_dns_unreachable">aktibo, DNS zerbitzaria ez dago eskuragarri</string>
     <string name="vpn_status_dns_fallback">aktibo, sareko DNSa erabiltzen da</string>
+    <string name="vpn_status_app_network_blocked">aktibo, sarerako sarbiderik gabe</string>
     <string name="vpn_status_stopped">geldituta</string>
 
     <string name="home_blocking_enabled">Iragarkien blokeoa: gaituta</string>
@@ -138,6 +141,8 @@
     <string name="home_blocking_dns_unreachable">Sare honek DNS over HTTPS zerbitzaria blokeatzen du, beraz ez da ezer kargatzen. Aukeratu beste zerbitzari bat Hobespenak › DNS zerbitzariak atalean, edo erabili oraingoz sareko DNSa: orduan zuk bisitatzen dituzun guneak ikusiko ditu.</string>
     <string name="home_blocking_dns_fallback">Sare honek DNS over HTTPS zerbitzaria blokeatzen du: oraingoz sareko DNSa erabiltzen da, eta honek zuk bisitatzen dituzun guneak ikusten ditu. DNS over HTTPS zerbitzaria berez itzultzen da erantzuten duenean.</string>
     <string name="home_use_network_dns">Erabili oraingoz sareko DNSa</string>
+    <string name="home_blocking_app_network_blocked">AdAway-k ez du sarerako sarbiderik, Android-eko ezarpenetan desaktibatuta dagoelako, eta horregatik ez da ezer kargatzen. Baimendu aplikazioaren ezarpenetan.</string>
+    <string name="home_open_app_settings">Ireki aplikazioaren ezarpenak</string>
     <string name="home_blocking_consent_required">VPN baimena behar da: gaitu iragarkien blokeoa hura emateko.</string>
     <string name="home_toggle_blocking">Eten/berrekin iragarkien blokeoa</string>
     <string name="home_enable_blocking">Gaitu iragarkien blokeoa</string>

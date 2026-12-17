@@ -94,6 +94,8 @@
     <string name="sync_error_storage">نوشتن روی حافظه دستگاه ممکن نبود</string>
     <string name="update_error_no_network_title">اتصال به اینترنت وجود ندارد</string>
     <string name="update_error_no_network_text">برقراری اتصال به اینترنت ممکن نبود. لطفاً اتصال دستگاه خود را بررسی کنید.</string>
+    <string name="update_error_app_network_blocked_title">AdAway به شبکه دسترسی ندارد</string>
+    <string name="update_error_app_network_blocked_text">دسترسی AdAway به شبکه در تنظیمات اندروید غیرفعال شده است. در تنظیمات برنامه آن را مجاز کنید.</string>
     <string name="update_error_download_title">دانلود منبع hosts ناموفق بود</string>
     <string name="update_error_download_text">هیچ‌یک از منابع hosts فعال شما در دسترس نیست. لطفاً بررسی کنید که به اینترنت وصل هستید.</string>
     <string name="update_error_some_failed_text">برخی از منابع hosts شما به‌روزرسانی نشدند. بقیه اعمال شدند.</string>
@@ -128,6 +130,7 @@
     <string name="vpn_status_reconnecting">در حال اتصال مجدد</string>
     <string name="vpn_status_dns_unreachable">فعال، سرور DNS در دسترس نیست</string>
     <string name="vpn_status_dns_fallback">فعال، از DNS شبکه استفاده می‌شود</string>
+    <string name="vpn_status_app_network_blocked">فعال، بدون دسترسی به شبکه</string>
     <string name="vpn_status_stopped">متوقف</string>
 
     <string name="home_blocking_enabled">مسدودسازی تبلیغات: فعال</string>
@@ -138,6 +141,8 @@
     <string name="home_blocking_dns_unreachable">این شبکه سرور DNS over HTTPS را مسدود می‌کند، بنابراین چیزی بارگذاری نمی‌شود. از تنظیمات › سرورهای DNS سرور دیگری انتخاب کنید یا فعلاً از DNS شبکه استفاده کنید: در این صورت سایت‌هایی را که بازدید می‌کنید خواهد دید.</string>
     <string name="home_blocking_dns_fallback">این شبکه سرور DNS over HTTPS را مسدود می‌کند: فعلاً از DNS شبکه استفاده می‌شود و سایت‌هایی را که بازدید می‌کنید می‌بیند. سرور DNS over HTTPS به محض اینکه پاسخ دهد، خودش برمی‌گردد.</string>
     <string name="home_use_network_dns">استفاده از DNS شبکه فعلاً</string>
+    <string name="home_blocking_app_network_blocked">AdAway به شبکه دسترسی ندارد، زیرا در تنظیمات اندروید آن غیرفعال شده است و به همین دلیل چیزی بارگذاری نمی‌شود. در تنظیمات برنامه آن را مجاز کنید.</string>
+    <string name="home_open_app_settings">باز کردن تنظیمات برنامه</string>
     <string name="home_blocking_consent_required">مجوز VPN لازم است: برای دادن آن، مسدودسازی تبلیغات را روشن کنید.</string>
     <string name="home_toggle_blocking">توقف/ازسرگیری مسدودسازی تبلیغات</string>
     <string name="home_enable_blocking">فعال کردن مسدودسازی تبلیغات</string>

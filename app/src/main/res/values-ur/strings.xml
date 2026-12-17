@@ -94,6 +94,8 @@
     <string name="sync_error_storage">آلے کے اسٹوریج میں لکھا نہیں جا سکا</string>
     <string name="update_error_no_network_title">انٹرنیٹ کنکشن موجود نہیں</string>
     <string name="update_error_no_network_text">انٹرنیٹ سے کنکشن قائم نہیں ہو سکا۔ براہ کرم اپنے آلے کا کنکشن چیک کریں۔</string>
+    <string name="update_error_app_network_blocked_title">AdAway کے لیے نیٹ ورک رسائی نہیں ہے</string>
+    <string name="update_error_app_network_blocked_text">AdAway کی نیٹ ورک تک رسائی اس کی Android سیٹنگز میں بند ہے۔ ایپ کی سیٹنگز میں اسے اجازت دیں۔</string>
     <string name="update_error_download_title">hosts ماخذ ڈاؤن لوڈ نہیں ہو سکا</string>
     <string name="update_error_download_text">آپ کے فعال کردہ hosts ماخذ میں سے کسی تک رسائی نہیں ہو سکی۔ براہ کرم چیک کریں کہ آپ انٹرنیٹ سے درست طریقے سے جڑے ہیں۔</string>
     <string name="update_error_some_failed_text">آپ کے کچھ hosts ماخذ اپ ڈیٹ نہیں ہو سکے۔ باقی لاگو کر دیے گئے۔</string>
@@ -128,6 +130,7 @@
     <string name="vpn_status_reconnecting">دوبارہ جڑ رہا ہے</string>
     <string name="vpn_status_dns_unreachable">فعال، DNS سرور تک رسائی نہیں ہو رہی</string>
     <string name="vpn_status_dns_fallback">فعال، نیٹ ورک کا DNS استعمال ہو رہا ہے</string>
+    <string name="vpn_status_app_network_blocked">فعال، نیٹ ورک تک رسائی کے بغیر</string>
     <string name="vpn_status_stopped">رکا ہوا</string>
 
     <string name="home_blocking_enabled">اشتہارات کی بلاکنگ: فعال</string>
@@ -138,6 +141,8 @@
     <string name="home_blocking_dns_unreachable">یہ نیٹ ورک DNS over HTTPS سرور کو بلاک کرتا ہے، اس لیے کچھ لوڈ نہیں ہوتا۔ ترجیحات › DNS سرورز میں کوئی اور منتخب کریں، یا فی الحال نیٹ ورک کا DNS استعمال کریں: پھر وہ آپ کی دیکھی ہوئی سائٹس دیکھ سکے گا۔</string>
     <string name="home_blocking_dns_fallback">یہ نیٹ ورک DNS over HTTPS سرور کو بلاک کرتا ہے: فی الحال نیٹ ورک کا DNS استعمال ہو رہا ہے اور وہ آپ کی دیکھی ہوئی سائٹس دیکھ سکتا ہے۔ DNS over HTTPS سرور جواب دیتے ہی خود بخود واپس آ جاتا ہے۔</string>
     <string name="home_use_network_dns">فی الحال نیٹ ورک کا DNS استعمال کریں</string>
+    <string name="home_blocking_app_network_blocked">AdAway کی نیٹ ورک تک رسائی اس کی Android سیٹنگز میں بند ہے۔</string>
+    <string name="home_open_app_settings">ایپ کی سیٹنگز کھولیں</string>
     <string name="home_blocking_consent_required">VPN کی اجازت درکار ہے: اجازت دینے کے لیے اشتہارات کی بلاکنگ آن کریں۔</string>
     <string name="home_toggle_blocking">اشتہارات کی بلاکنگ روکیں / دوبارہ شروع کریں</string>
     <string name="home_enable_blocking">اشتہارات کی بلاکنگ فعال کریں</string>

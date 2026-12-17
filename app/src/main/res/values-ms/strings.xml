@@ -94,6 +94,8 @@
     <string name="sync_error_storage">storan peranti tidak dapat ditulis</string>
     <string name="update_error_no_network_title">Tiada sambungan Internet</string>
     <string name="update_error_no_network_text">Sambungan ke Internet tidak dapat diwujudkan. Sila semak sambungan peranti anda.</string>
+    <string name="update_error_app_network_blocked_title">AdAway tiada akses rangkaian</string>
+    <string name="update_error_app_network_blocked_text">Akses rangkaian AdAway dimatikan dalam tetapan Androidnya. Benarkannya dalam tetapan aplikasi.</string>
     <string name="update_error_download_title">Sumber hosts gagal dimuat turun</string>
     <string name="update_error_download_text">Tiada satu pun sumber hosts anda yang didayakan dapat dihubungi. Sila pastikan anda disambungkan ke Internet dengan betul.</string>
     <string name="update_error_some_failed_text">Sesetengah sumber hosts anda tidak dapat dikemas kini. Yang lain telah diterapkan.</string>
@@ -127,6 +129,7 @@
     <string name="vpn_status_reconnecting">menyambung semula</string>
     <string name="vpn_status_dns_unreachable">aktif, pelayan DNS tidak dapat dicapai</string>
     <string name="vpn_status_dns_fallback">aktif, menggunakan DNS rangkaian</string>
+    <string name="vpn_status_app_network_blocked">aktif, tanpa akses rangkaian</string>
     <string name="vpn_status_stopped">dihentikan</string>
 
     <string name="home_blocking_enabled">Penyekatan iklan: didayakan</string>
@@ -137,6 +140,8 @@
     <string name="home_blocking_dns_unreachable">Rangkaian ini menyekat pelayan DNS over HTTPS, jadi tiada apa yang dimuatkan. Pilih pelayan lain di Pilihan › Pelayan DNS, atau gunakan DNS rangkaian buat sementara: DNS itu akan melihat laman yang dilawati.</string>
     <string name="home_blocking_dns_fallback">Rangkaian ini menyekat pelayan DNS over HTTPS: DNS rangkaian digunakan buat sementara dan melihat laman yang dilawati. Pelayan DNS over HTTPS kembali sendiri sebaik sahaja ia menjawab.</string>
     <string name="home_use_network_dns">Gunakan DNS rangkaian buat sementara</string>
+    <string name="home_blocking_app_network_blocked">AdAway tiada akses rangkaian kerana dimatikan dalam tetapan Androidnya, jadi tiada apa yang dimuatkan. Benarkannya dalam tetapan aplikasi.</string>
+    <string name="home_open_app_settings">Buka tetapan aplikasi</string>
     <string name="home_blocking_consent_required">Kebenaran VPN diperlukan: hidupkan penyekatan iklan untuk memberikannya.</string>
     <string name="home_toggle_blocking">Jeda/sambung semula penyekatan iklan</string>
     <string name="home_enable_blocking">Dayakan penyekatan iklan</string>

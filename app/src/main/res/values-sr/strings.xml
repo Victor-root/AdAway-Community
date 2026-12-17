@@ -91,6 +91,8 @@
     <string name="sync_error_storage">није могуће писати у меморију уређаја</string>
     <string name="update_error_no_network_title">Нема интернет везе</string>
     <string name="update_error_no_network_text">Није могуће успоставити везу са интернетом. Проверите повезаност уређаја.</string>
+    <string name="update_error_app_network_blocked_title">AdAway нема приступ мрежи</string>
+    <string name="update_error_app_network_blocked_text">Приступ мрежи за AdAway је искључен у његовим Android подешавањима. Дозволите га у подешавањима апликације.</string>
     <string name="update_error_download_title">Преузимање hosts извора није успело</string>
     <string name="update_error_download_text">Ниједан од омогућених hosts извора није доступан. Проверите да ли сте исправно повезани на интернет.</string>
     <string name="update_error_some_failed_text">Неки од ваших hosts извора нису могли да се ажурирају. Остали су примењени.</string>
@@ -125,6 +127,7 @@
     <string name="vpn_status_reconnecting">поново се повезује</string>
     <string name="vpn_status_dns_unreachable">активан, DNS сервер није доступан</string>
     <string name="vpn_status_dns_fallback">активан, користи се DNS мреже</string>
+    <string name="vpn_status_app_network_blocked">активан, без приступа мрежи</string>
     <string name="vpn_status_stopped">заустављен</string>
     <string name="home_blocking_enabled">Блокирање огласа: укључено</string>
     <string name="home_blocking_disabled">Блокирање огласа: искључено</string>
@@ -134,6 +137,8 @@
     <string name="home_blocking_dns_unreachable">Ова мрежа блокира DNS over HTTPS сервер, па се ништа не учитава. Изаберите други сервер у менију Подешавања › DNS сервери или за сада користите DNS мреже: он ће тада видети сајтове које посећујете.</string>
     <string name="home_blocking_dns_fallback">Ова мрежа блокира DNS over HTTPS сервер: за сада се користи DNS мреже, који види сајтове које посећујете. DNS over HTTPS сервер се враћа сам чим одговори.</string>
     <string name="home_use_network_dns">Користите DNS мреже за сада</string>
+    <string name="home_blocking_app_network_blocked">Приступ мрежи за AdAway је искључен у његовим Android подешавањима.</string>
+    <string name="home_open_app_settings">Отворите подешавања апликације</string>
     <string name="home_blocking_consent_required">Потребна је VPN дозвола: укључите блокирање огласа да бисте је одобрили.</string>
     <string name="home_toggle_blocking">Паузирај или настави блокирање огласа</string>
     <string name="home_enable_blocking">Укључи блокирање огласа</string>

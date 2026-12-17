@@ -94,6 +94,8 @@
     <string name="sync_error_storage">det gick inte att skriva till enhetens lagring</string>
     <string name="update_error_no_network_title">Ingen internetanslutning</string>
     <string name="update_error_no_network_text">Det gick inte att ansluta till internet. Kontrollera enhetens anslutning.</string>
+    <string name="update_error_app_network_blocked_title">Ingen nätverksåtkomst för AdAway</string>
+    <string name="update_error_app_network_blocked_text">AdAways nätverksåtkomst är avstängd i appens Android-inställningar. Tillåt den i appens inställningar.</string>
     <string name="update_error_download_title">Det gick inte att ladda ned hosts-källan</string>
     <string name="update_error_download_text">Ingen av dina aktiverade hosts-källor kan nås. Kontrollera att du är ansluten till internet.</string>
     <string name="update_error_some_failed_text">Några av dina hosts-källor kunde inte uppdateras. De andra tillämpades.</string>
@@ -128,6 +130,7 @@
     <string name="vpn_status_reconnecting">ansluter igen</string>
     <string name="vpn_status_dns_unreachable">aktiv, DNS-servern kan inte nås</string>
     <string name="vpn_status_dns_fallback">aktiv, nätverkets DNS används</string>
+    <string name="vpn_status_app_network_blocked">aktiv, utan nätverksåtkomst</string>
     <string name="vpn_status_stopped">stoppad</string>
 
     <string name="home_blocking_enabled">Annonsblockering: på</string>
@@ -138,6 +141,8 @@
     <string name="home_blocking_dns_unreachable">Det här nätverket blockerar DNS over HTTPS-servern, så ingenting laddas. Välj en annan server i Inställningar › DNS-servrar eller använd nätverkets DNS tills vidare: den ser då vilka webbplatser du besöker.</string>
     <string name="home_blocking_dns_fallback">Det här nätverket blockerar DNS over HTTPS-servern: nätverkets DNS används tills vidare och ser vilka webbplatser du besöker. DNS over HTTPS-servern kommer tillbaka av sig själv så fort den svarar.</string>
     <string name="home_use_network_dns">Använd nätverkets DNS tills vidare</string>
+    <string name="home_blocking_app_network_blocked">AdAway har ingen nätverksåtkomst eftersom den är avstängd i appens Android-inställningar.</string>
+    <string name="home_open_app_settings">Öppna appens inställningar</string>
     <string name="home_blocking_consent_required">VPN-behörighet behövs: slå på annonsblockeringen för att ge den.</string>
     <string name="home_toggle_blocking">Pausa/återuppta annonsblockeringen</string>
     <string name="home_enable_blocking">Aktivera annonsblockering</string>

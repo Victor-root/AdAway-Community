@@ -94,6 +94,8 @@
     <string name="sync_error_storage">no se ha podido escribir en el almacenamiento del dispositivo</string>
     <string name="update_error_no_network_title">Sin conexión a internet</string>
     <string name="update_error_no_network_text">No se ha podido establecer una conexión a internet. Comprueba la conectividad de tu dispositivo.</string>
+    <string name="update_error_app_network_blocked_title">AdAway no tiene acceso a la red</string>
+    <string name="update_error_app_network_blocked_text">El acceso a la red de AdAway está desactivado en los ajustes de Android. Permítalo en los ajustes de la aplicación.</string>
     <string name="update_error_download_title">No se ha podido descargar la fuente de hosts</string>
     <string name="update_error_download_text">No se puede acceder a ninguna de las fuentes de hosts que tienes activadas. Comprueba que estás conectado correctamente a internet.</string>
     <string name="update_error_some_failed_text">Algunas de tus fuentes de hosts no se han podido actualizar. Las demás se han aplicado.</string>
@@ -129,6 +131,7 @@
     <string name="vpn_status_reconnecting">reconectando</string>
     <string name="vpn_status_dns_unreachable">activa, servidor DNS inaccesible</string>
     <string name="vpn_status_dns_fallback">activa, se usa el DNS de la red</string>
+    <string name="vpn_status_app_network_blocked">activa, sin acceso a la red</string>
     <string name="vpn_status_stopped">detenida</string>
 
     <string name="home_blocking_enabled">Bloqueo de anuncios: activado</string>
@@ -139,6 +142,8 @@
     <string name="home_blocking_dns_unreachable">Esta red bloquea el servidor DNS over HTTPS, así que no se carga nada. Elige otro servidor en Preferencias › Servidores DNS, o usa el DNS de la red por ahora: entonces verá los sitios que visitas.</string>
     <string name="home_blocking_dns_fallback">Esta red bloquea el servidor DNS over HTTPS: por ahora se usa el DNS de la red, que ve los sitios que visitas. El servidor DNS over HTTPS vuelve solo en cuanto responde.</string>
     <string name="home_use_network_dns">Usar el DNS de la red por ahora</string>
+    <string name="home_blocking_app_network_blocked">AdAway no tiene acceso a la red porque está desactivado en los ajustes de Android, por lo que no se carga nada. Permítalo en los ajustes de la aplicación.</string>
+    <string name="home_open_app_settings">Abrir los ajustes de la aplicación</string>
     <string name="home_blocking_consent_required">Se necesita permiso de VPN: activa el bloqueo de anuncios para concederlo.</string>
     <string name="home_toggle_blocking">Pausar o reanudar el bloqueo de anuncios</string>
     <string name="home_enable_blocking">Activar el bloqueo de anuncios</string>

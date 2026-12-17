@@ -94,6 +94,8 @@
     <string name="sync_error_storage">laitteen tallennustilaan ei voitu kirjoittaa</string>
     <string name="update_error_no_network_title">Ei internetyhteyttä</string>
     <string name="update_error_no_network_text">Internetyhteyden muodostaminen ei onnistu. Tarkista laitteesi yhteydet.</string>
+    <string name="update_error_app_network_blocked_title">AdAwaylla ei ole verkkoyhteyttä</string>
+    <string name="update_error_app_network_blocked_text">AdAwayn verkkoyhteys on poistettu käytöstä Android-asetuksissa. Salli se sovelluksen asetuksissa.</string>
     <string name="update_error_download_title">Hosts-lähteen lataus epäonnistui</string>
     <string name="update_error_download_text">Mihinkään käyttöön ottamistasi hosts-lähteistä ei saada yhteyttä. Tarkista, että laitteesi on yhteydessä internetiin.</string>
     <string name="update_error_some_failed_text">Joitakin hosts-lähteistäsi ei voitu päivittää. Muut otettiin käyttöön.</string>
@@ -128,6 +130,7 @@
     <string name="vpn_status_reconnecting">yhdistää uudelleen</string>
     <string name="vpn_status_dns_unreachable">käytössä, DNS-palvelimeen ei saada yhteyttä</string>
     <string name="vpn_status_dns_fallback">käytössä, verkon DNS:ää käytetään</string>
+    <string name="vpn_status_app_network_blocked">käytössä, ei verkkoyhteyttä</string>
     <string name="vpn_status_stopped">pysäytetty</string>
 
     <string name="home_blocking_enabled">Mainosten esto: käytössä</string>
@@ -138,6 +141,8 @@
     <string name="home_blocking_dns_unreachable">Tämä verkko estää DNS over HTTPS -palvelimen, joten mikään ei lataudu. Valitse toinen palvelin kohdasta Asetukset › DNS-palvelimet tai käytä toistaiseksi verkon DNS:ää: silloin se näkee käymäsi sivustot.</string>
     <string name="home_blocking_dns_fallback">Tämä verkko estää DNS over HTTPS -palvelimen: toistaiseksi käytetään verkon DNS:ää, joka näkee käymäsi sivustot. DNS over HTTPS -palvelin palaa itsestään heti, kun se vastaa.</string>
     <string name="home_use_network_dns">Käytä toistaiseksi verkon DNS:ää</string>
+    <string name="home_blocking_app_network_blocked">AdAwaylla ei ole verkkoyhteyttä, koska se on poistettu käytöstä sen Android-asetuksissa, joten mitään ei lataudu. Salli se sovelluksen asetuksissa.</string>
+    <string name="home_open_app_settings">Avaa sovelluksen asetukset</string>
     <string name="home_blocking_consent_required">VPN-lupa tarvitaan: ota mainosten esto käyttöön myöntääksesi sen.</string>
     <string name="home_toggle_blocking">Keskeytä tai jatka mainosten estoa</string>
     <string name="home_enable_blocking">Ota mainosten esto käyttöön</string>

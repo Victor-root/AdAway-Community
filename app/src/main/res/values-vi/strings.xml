@@ -94,6 +94,8 @@
     <string name="sync_error_storage">không thể ghi vào bộ nhớ của thiết bị</string>
     <string name="update_error_no_network_title">Không có kết nối Internet</string>
     <string name="update_error_no_network_text">Không thể kết nối Internet. Vui lòng kiểm tra kết nối của thiết bị.</string>
+    <string name="update_error_app_network_blocked_title">AdAway không có quyền truy cập mạng</string>
+    <string name="update_error_app_network_blocked_text">Quyền truy cập mạng của AdAway đã bị tắt trong cài đặt Android của ứng dụng. Vui lòng cho phép trong cài đặt của ứng dụng.</string>
     <string name="update_error_download_title">Không thể tải nguồn hosts</string>
     <string name="update_error_download_text">Không truy cập được nguồn hosts nào trong số những nguồn bạn đã bật. Vui lòng kiểm tra xem thiết bị đã kết nối Internet ổn định chưa.</string>
     <string name="update_error_some_failed_text">Không thể cập nhật một số nguồn hosts của bạn. Các nguồn còn lại đã được áp dụng.</string>
@@ -127,6 +129,7 @@
     <string name="vpn_status_reconnecting">đang kết nối lại</string>
     <string name="vpn_status_dns_unreachable">đang hoạt động, không kết nối được máy chủ DNS</string>
     <string name="vpn_status_dns_fallback">đang hoạt động, dùng DNS của mạng</string>
+    <string name="vpn_status_app_network_blocked">đang hoạt động, không có quyền truy cập mạng</string>
     <string name="vpn_status_stopped">đã dừng</string>
 
     <string name="home_blocking_enabled">Chặn quảng cáo: đang bật</string>
@@ -137,6 +140,8 @@
     <string name="home_blocking_dns_unreachable">Mạng này chặn máy chủ DNS over HTTPS nên không có gì tải được. Hãy chọn máy chủ khác trong Tùy chọn › Máy chủ DNS, hoặc tạm dùng DNS của mạng: khi đó DNS này sẽ thấy các trang web bạn truy cập.</string>
     <string name="home_blocking_dns_fallback">Mạng này chặn máy chủ DNS over HTTPS: hiện đang tạm dùng DNS của mạng và DNS này thấy các trang web bạn truy cập. Máy chủ DNS over HTTPS sẽ tự hoạt động lại ngay khi phản hồi.</string>
     <string name="home_use_network_dns">Tạm dùng DNS của mạng</string>
+    <string name="home_blocking_app_network_blocked">Quyền truy cập mạng của AdAway đã bị tắt trong cài đặt Android của ứng dụng.</string>
+    <string name="home_open_app_settings">Mở cài đặt ứng dụng</string>
     <string name="home_blocking_consent_required">Cần quyền VPN: hãy bật chặn quảng cáo để cấp quyền.</string>
     <string name="home_toggle_blocking">Tạm dừng/tiếp tục chặn quảng cáo</string>
     <string name="home_enable_blocking">Bật chặn quảng cáo</string>

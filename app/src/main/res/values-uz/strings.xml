@@ -94,6 +94,8 @@
     <string name="sync_error_storage">qurilma xotirasiga yozib boʻlmadi</string>
     <string name="update_error_no_network_title">Internet aloqasi yoʻq</string>
     <string name="update_error_no_network_text">Internetga ulanib boʻlmadi. Qurilmangizdagi aloqani tekshiring.</string>
+    <string name="update_error_app_network_blocked_title">AdAway uchun tarmoq ruxsati yoʻq</string>
+    <string name="update_error_app_network_blocked_text">AdAway uchun tarmoqqa kirish uning Android sozlamalarida oʻchirilgan. Ilova sozlamalarida unga ruxsat bering.</string>
     <string name="update_error_download_title">Hosts manbasini yuklab olib boʻlmadi</string>
     <string name="update_error_download_text">Yoqilgan hosts manbalaringizning birortasiga ulanib boʻlmadi. Internetga toʻgʻri ulanganingizni tekshiring.</string>
     <string name="update_error_some_failed_text">Ayrim hosts manbalarini yangilab boʻlmadi. Qolganlari qoʻllandi.</string>
@@ -128,6 +130,7 @@
     <string name="vpn_status_reconnecting">qayta ulanmoqda</string>
     <string name="vpn_status_dns_unreachable">faol, DNS serverga ulanib boʻlmayapti</string>
     <string name="vpn_status_dns_fallback">faol, tarmoqning DNS serveri ishlatilmoqda</string>
+    <string name="vpn_status_app_network_blocked">faol, tarmoqqa kirishsiz</string>
     <string name="vpn_status_stopped">toʻxtatilgan</string>
 
     <string name="home_blocking_enabled">Reklama bloklash: yoqilgan</string>
@@ -138,6 +141,8 @@
     <string name="home_blocking_dns_unreachable">Bu tarmoq DNS over HTTPS serverini bloklaydi, shuning uchun hech narsa yuklanmaydi. Sozlamalar › DNS serverlar boʻlimida boshqasini tanlang yoki hozircha tarmoqning DNS serveridan foydalaning: u siz kirgan saytlarni koʻradi.</string>
     <string name="home_blocking_dns_fallback">Bu tarmoq DNS over HTTPS serverini bloklaydi: hozircha tarmoqning DNS serveri ishlatilmoqda va u siz kirgan saytlarni koʻradi. DNS over HTTPS serveri javob bergan zahoti oʻzi qaytadi.</string>
     <string name="home_use_network_dns">Hozircha tarmoqning DNS serveridan foydalanish</string>
+    <string name="home_blocking_app_network_blocked">AdAway uchun tarmoqqa kirish uning Android sozlamalarida oʻchirilgan.</string>
+    <string name="home_open_app_settings">Ilova sozlamalarini ochish</string>
     <string name="home_blocking_consent_required">VPN uchun ruxsat kerak: uni berish uchun reklama bloklashni yoqing.</string>
     <string name="home_toggle_blocking">Reklama bloklashni toʻxtatish yoki davom ettirish</string>
     <string name="home_enable_blocking">Reklama bloklashni yoqish</string>

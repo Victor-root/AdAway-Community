@@ -94,6 +94,8 @@
     <string name="sync_error_storage">seadme mällu ei õnnestunud kirjutada</string>
     <string name="update_error_no_network_title">Internetiühendus puudub</string>
     <string name="update_error_no_network_text">Internetiühenduse loomine ei õnnestunud. Palun kontrolli oma seadme ühendust.</string>
+    <string name="update_error_app_network_blocked_title">AdAwayl puudub võrgujuurdepääs</string>
+    <string name="update_error_app_network_blocked_text">AdAway võrgujuurdepääs on Androidi sätetes välja lülitatud. Lubage see rakenduse sätetes.</string>
     <string name="update_error_download_title">Hosts-allika allalaadimine ebaõnnestus</string>
     <string name="update_error_download_text">Ükski sinu lubatud hosts-allikatest ei ole kättesaadav. Palun kontrolli, et oled internetiga korralikult ühendatud.</string>
     <string name="update_error_some_failed_text">Mõnda sinu hosts-allikat ei õnnestunud värskendada. Ülejäänud rakendati.</string>
@@ -128,6 +130,7 @@
     <string name="vpn_status_reconnecting">ühendub uuesti</string>
     <string name="vpn_status_dns_unreachable">aktiivne, DNS-server pole kättesaadav</string>
     <string name="vpn_status_dns_fallback">aktiivne, kasutusel on võrgu DNS</string>
+    <string name="vpn_status_app_network_blocked">aktiivne, ilma võrgujuurdepääsuta</string>
     <string name="vpn_status_stopped">peatatud</string>
 
     <string name="home_blocking_enabled">Reklaamiblokeering: sees</string>
@@ -138,6 +141,8 @@
     <string name="home_blocking_dns_unreachable">See võrk blokeerib DNS over HTTPS-serveri, mistõttu midagi ei laadita. Vali jaotises Seaded › DNS-serverid mõni teine server või kasuta praegu võrgu DNS-i: siis näeb see sinu külastatud saite.</string>
     <string name="home_blocking_dns_fallback">See võrk blokeerib DNS over HTTPS-serveri: praegu kasutatakse võrgu DNS-i, mis näeb sinu külastatud saite. DNS over HTTPS-server naaseb ise, niipea kui see vastab.</string>
     <string name="home_use_network_dns">Kasuta praegu võrgu DNS-i</string>
+    <string name="home_blocking_app_network_blocked">AdAwayl puudub võrgujuurdepääs, sest see on Androidi sätetes välja lülitatud, mistõttu midagi ei laeta. Lubage see rakenduse sätetes.</string>
+    <string name="home_open_app_settings">Ava rakenduse sätted</string>
     <string name="home_blocking_consent_required">Vaja on VPN-i luba: selle andmiseks lülita reklaamiblokeering sisse.</string>
     <string name="home_toggle_blocking">Peata/jätka reklaamiblokeerimist</string>
     <string name="home_enable_blocking">Lülita reklaamiblokeering sisse</string>

@@ -94,6 +94,8 @@
     <string name="sync_error_storage">無法寫入裝置儲存空間</string>
     <string name="update_error_no_network_title">沒有網際網路連線</string>
     <string name="update_error_no_network_text">無法連上網際網路，請檢查裝置的連線狀態。</string>
+    <string name="update_error_app_network_blocked_title">AdAway 無法存取網路</string>
+    <string name="update_error_app_network_blocked_text">AdAway 的網路存取已在其 Android 設定中關閉。請在應用程式的設定中允許。</string>
     <string name="update_error_download_title">無法下載 hosts 來源</string>
     <string name="update_error_download_text">你啟用的 hosts 來源全都無法連線，請確認裝置已正確連上網際網路。</string>
     <string name="update_error_some_failed_text">你的部分 hosts 來源無法更新，其餘來源已套用。</string>
@@ -127,6 +129,7 @@
     <string name="vpn_status_reconnecting">重新連線中</string>
     <string name="vpn_status_dns_unreachable">運作中，無法連線至 DNS 伺服器</string>
     <string name="vpn_status_dns_fallback">運作中，使用網路 DNS</string>
+    <string name="vpn_status_app_network_blocked">運作中，無法存取網路</string>
     <string name="vpn_status_stopped">已停止</string>
 
     <string name="home_blocking_enabled">廣告封鎖：已啟用</string>
@@ -137,6 +140,8 @@
     <string name="home_blocking_dns_unreachable">此網路封鎖了 DNS over HTTPS 伺服器，因此無法載入任何內容。請在「偏好設定」 › 「DNS 伺服器」中選擇其他伺服器，或暫時使用網路 DNS：它將能看到你造訪的網站。</string>
     <string name="home_blocking_dns_fallback">此網路封鎖了 DNS over HTTPS 伺服器：暫時使用網路 DNS，它能看到你造訪的網站。DNS over HTTPS 伺服器一旦回應就會自動恢復。</string>
     <string name="home_use_network_dns">暫時使用網路 DNS</string>
+    <string name="home_blocking_app_network_blocked">AdAway 的網路存取已在其 Android 設定中關閉。</string>
+    <string name="home_open_app_settings">開啟應用程式設定</string>
     <string name="home_blocking_consent_required">需要 VPN 權限：開啟廣告封鎖即可授予權限。</string>
     <string name="home_toggle_blocking">暫停 / 繼續廣告封鎖</string>
     <string name="home_enable_blocking">啟用廣告封鎖</string>

@@ -94,6 +94,8 @@
     <string name="sync_error_storage">无法写入设备存储</string>
     <string name="update_error_no_network_title">无网络连接</string>
     <string name="update_error_no_network_text">无法连接到互联网。请检查设备的网络连接。</string>
+    <string name="update_error_app_network_blocked_title">AdAway 无法访问网络</string>
+    <string name="update_error_app_network_blocked_text">AdAway 的网络访问权限已在其 Android 设置中关闭。请在应用的设置中允许。</string>
     <string name="update_error_download_title">下载 hosts 来源失败</string>
     <string name="update_error_download_text">您已启用的 hosts 来源均无法访问。请检查设备是否已正常连接到互联网。</string>
     <string name="update_error_some_failed_text">您的部分 hosts 来源无法更新，其余来源已应用。</string>
@@ -127,6 +129,7 @@
     <string name="vpn_status_reconnecting">正在重新连接</string>
     <string name="vpn_status_dns_unreachable">运行中，无法连接 DNS 服务器</string>
     <string name="vpn_status_dns_fallback">运行中，正在使用网络 DNS</string>
+    <string name="vpn_status_app_network_blocked">运行中，无网络访问权限</string>
     <string name="vpn_status_stopped">已停止</string>
 
     <string name="home_blocking_enabled">广告拦截：已开启</string>
@@ -137,6 +140,8 @@
     <string name="home_blocking_dns_unreachable">此网络屏蔽了 DNS over HTTPS 服务器，因此无法加载任何内容。请在“设置 › DNS 服务器”中选择其他服务器，或暂时使用网络 DNS：它将能看到您访问的网站。</string>
     <string name="home_blocking_dns_fallback">此网络屏蔽了 DNS over HTTPS 服务器：暂时使用网络 DNS，它能看到您访问的网站。DNS over HTTPS 服务器一旦响应就会自动恢复。</string>
     <string name="home_use_network_dns">暂时使用网络 DNS</string>
+    <string name="home_blocking_app_network_blocked">AdAway 的网络访问权限已在其 Android 设置中关闭。</string>
+    <string name="home_open_app_settings">打开应用设置</string>
     <string name="home_blocking_consent_required">需要 VPN 权限：开启广告拦截即可授予。</string>
     <string name="home_toggle_blocking">暂停/恢复广告拦截</string>
     <string name="home_enable_blocking">开启广告拦截</string>

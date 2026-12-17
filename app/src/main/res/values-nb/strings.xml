@@ -94,6 +94,8 @@
     <string name="sync_error_storage">det kunne ikke skrives til enhetens lagring</string>
     <string name="update_error_no_network_title">Ingen internettforbindelse</string>
     <string name="update_error_no_network_text">Kan ikke opprette forbindelse til nettet. Sjekk tilkoblingen på enheten din.</string>
+    <string name="update_error_app_network_blocked_title">Ingen nettverkstilgang for AdAway</string>
+    <string name="update_error_app_network_blocked_text">Nettverkstilgangen til AdAway er slått av i Android-innstillingene. Tillat den i appens innstillinger.</string>
     <string name="update_error_download_title">Kunne ikke laste ned hosts-kilde</string>
     <string name="update_error_download_text">Ingen av de aktiverte hosts-kildene dine kan nås. Sjekk at du er riktig koblet til nettet.</string>
     <string name="update_error_some_failed_text">Noen av hosts-kildene dine kunne ikke oppdateres. De andre ble tatt i bruk.</string>
@@ -128,6 +130,7 @@
     <string name="vpn_status_reconnecting">kobler til på nytt</string>
     <string name="vpn_status_dns_unreachable">aktiv, DNS-serveren kan ikke nås</string>
     <string name="vpn_status_dns_fallback">aktiv, bruker nettverkets DNS</string>
+    <string name="vpn_status_app_network_blocked">aktiv, uten nettverkstilgang</string>
     <string name="vpn_status_stopped">stoppet</string>
 
     <string name="home_blocking_enabled">Annonseblokkering: på</string>
@@ -138,6 +141,8 @@
     <string name="home_blocking_dns_unreachable">Dette nettverket blokkerer DNS over HTTPS-serveren, så ingenting lastes. Velg en annen server i Innstillinger › DNS-servere, eller bruk nettverkets DNS inntil videre: da ser den nettstedene du besøker.</string>
     <string name="home_blocking_dns_fallback">Dette nettverket blokkerer DNS over HTTPS-serveren: nettverkets DNS brukes inntil videre og ser nettstedene du besøker. DNS over HTTPS-serveren kommer tilbake av seg selv så snart den svarer.</string>
     <string name="home_use_network_dns">Bruk nettverkets DNS inntil videre</string>
+    <string name="home_blocking_app_network_blocked">AdAway har ikke nettverkstilgang fordi den er slått av i Android-innstillingene, så ingenting lastes. Tillat det i appens innstillinger.</string>
+    <string name="home_open_app_settings">Åpne appinnstillingene</string>
     <string name="home_blocking_consent_required">VPN-tillatelse trengs: slå på annonseblokkering for å gi den.</string>
     <string name="home_toggle_blocking">Sett annonseblokkering på pause eller gjenoppta den</string>
     <string name="home_enable_blocking">Slå på annonseblokkering</string>

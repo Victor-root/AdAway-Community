@@ -94,6 +94,8 @@
     <string name="sync_error_storage">cihazın depolama alanına yazılamadı</string>
     <string name="update_error_no_network_title">İnternet bağlantısı yok</string>
     <string name="update_error_no_network_text">İnternet bağlantısı kurulamıyor. Lütfen cihazınızın bağlantısını denetleyin.</string>
+    <string name="update_error_app_network_blocked_title">AdAway için ağ erişimi yok</string>
+    <string name="update_error_app_network_blocked_text">AdAway’in ağ erişimi, Android ayarlarında kapatılmış. Uygulamanın ayarlarından izin verin.</string>
     <string name="update_error_download_title">Hosts kaynağı indirilemedi</string>
     <string name="update_error_download_text">Etkinleştirdiğiniz hosts kaynaklarının hiçbirine ulaşılamıyor. Lütfen internete düzgün şekilde bağlı olduğunuzdan emin olun.</string>
     <string name="update_error_some_failed_text">Hosts kaynaklarınızdan bazıları güncellenemedi. Diğerleri uygulandı.</string>
@@ -128,6 +130,7 @@
     <string name="vpn_status_reconnecting">yeniden bağlanıyor</string>
     <string name="vpn_status_dns_unreachable">etkin, DNS sunucusuna ulaşılamıyor</string>
     <string name="vpn_status_dns_fallback">etkin, ağın DNS’i kullanılıyor</string>
+    <string name="vpn_status_app_network_blocked">etkin, ağ erişimi olmadan</string>
     <string name="vpn_status_stopped">durduruldu</string>
 
     <string name="home_blocking_enabled">Reklam engelleme: etkin</string>
@@ -138,6 +141,8 @@
     <string name="home_blocking_dns_unreachable">Bu ağ DNS over HTTPS sunucusunu engelliyor, bu yüzden hiçbir şey yüklenmiyor. Tercihler › DNS sunucuları bölümünden başka bir sunucu seçin veya şimdilik ağın DNS’ini kullanın: bu durumda ziyaret ettiğiniz siteleri görür.</string>
     <string name="home_blocking_dns_fallback">Bu ağ DNS over HTTPS sunucusunu engelliyor: şimdilik ağın DNS’i kullanılıyor ve ziyaret ettiğiniz siteleri görüyor. DNS over HTTPS sunucusu yanıt verir vermez kendiliğinden geri gelir.</string>
     <string name="home_use_network_dns">Şimdilik ağın DNS’ini kullanın</string>
+    <string name="home_blocking_app_network_blocked">AdAway’in ağ erişimi, Android ayarlarında kapatılmış.</string>
+    <string name="home_open_app_settings">Uygulama ayarlarını açın</string>
     <string name="home_blocking_consent_required">VPN izni gerekli: vermek için reklam engellemeyi açın.</string>
     <string name="home_toggle_blocking">Reklam engellemeyi duraklat/sürdür</string>
     <string name="home_enable_blocking">Reklam engellemeyi etkinleştir</string>

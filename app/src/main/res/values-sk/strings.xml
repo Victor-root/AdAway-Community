@@ -94,6 +94,8 @@
     <string name="sync_error_storage">do úložiska zariadenia sa nepodarilo zapísať</string>
     <string name="update_error_no_network_title">Žiadne pripojenie k internetu</string>
     <string name="update_error_no_network_text">Nepodarilo sa pripojiť k internetu. Skontrolujte pripojenie zariadenia k sieti.</string>
+    <string name="update_error_app_network_blocked_title">AdAway nemá prístup k sieti</string>
+    <string name="update_error_app_network_blocked_text">Prístup AdAway k sieti je vypnutý v jeho nastaveniach systému Android. Povoľte ho v nastaveniach aplikácie.</string>
     <string name="update_error_download_title">Zdroj hosts sa nepodarilo stiahnuť</string>
     <string name="update_error_download_text">Žiadny z vašich zapnutých zdrojov hosts nie je dostupný. Skontrolujte, či ste správne pripojení k internetu.</string>
     <string name="update_error_some_failed_text">Niektoré z vašich zdrojov hosts sa nepodarilo aktualizovať. Ostatné boli použité.</string>
@@ -130,6 +132,7 @@
     <string name="vpn_status_reconnecting">pripája sa znova</string>
     <string name="vpn_status_dns_unreachable">aktívna, server DNS je nedostupný</string>
     <string name="vpn_status_dns_fallback">aktívna, používa sa DNS siete</string>
+    <string name="vpn_status_app_network_blocked">aktívna, bez prístupu k sieti</string>
     <string name="vpn_status_stopped">zastavená</string>
 
     <string name="home_blocking_enabled">Blokovanie reklám: zapnuté</string>
@@ -140,6 +143,8 @@
     <string name="home_blocking_dns_unreachable">Táto sieť blokuje server DNS over HTTPS, takže sa nič nenačíta. Vyberte iný server v časti Nastavenia › Servery DNS alebo zatiaľ použite DNS siete: ten potom uvidí stránky, ktoré navštevujete.</string>
     <string name="home_blocking_dns_fallback">Táto sieť blokuje server DNS over HTTPS: zatiaľ sa používa DNS siete, ktorý vidí stránky, ktoré navštevujete. Server DNS over HTTPS sa vráti sám, hneď ako odpovie.</string>
     <string name="home_use_network_dns">Použiť zatiaľ DNS siete</string>
+    <string name="home_blocking_app_network_blocked">Prístup AdAway k sieti je vypnutý v jeho nastaveniach systému Android.</string>
+    <string name="home_open_app_settings">Otvoriť nastavenia aplikácie</string>
     <string name="home_blocking_consent_required">Vyžaduje sa povolenie VPN: udelíte ho zapnutím blokovania reklám.</string>
     <string name="home_toggle_blocking">Pozastaviť alebo obnoviť blokovanie reklám</string>
     <string name="home_enable_blocking">Zapnúť blokovanie reklám</string>

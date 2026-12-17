@@ -94,6 +94,8 @@
     <string name="sync_error_storage">no s’ha pogut escriure a l’emmagatzematge del dispositiu</string>
     <string name="update_error_no_network_title">Sense connexió a Internet</string>
     <string name="update_error_no_network_text">No s’ha pogut establir una connexió a Internet. Comprova la connectivitat del dispositiu.</string>
+    <string name="update_error_app_network_blocked_title">AdAway no té accés a la xarxa</string>
+    <string name="update_error_app_network_blocked_text">L’accés a la xarxa d’AdAway està desactivat als paràmetres d’Android. Permeteu-lo als paràmetres de l’aplicació.</string>
     <string name="update_error_download_title">No s’ha pogut baixar la font d’amfitrions</string>
     <string name="update_error_download_text">No es pot accedir a cap de les fonts d’amfitrions activades. Comprova que estàs connectat correctament a Internet.</string>
     <string name="update_error_some_failed_text">Algunes de les teves fonts d’amfitrions no s’han pogut actualitzar. Les altres s’han aplicat.</string>
@@ -129,6 +131,7 @@
     <string name="vpn_status_reconnecting">es torna a connectar</string>
     <string name="vpn_status_dns_unreachable">activa, servidor DNS inaccessible</string>
     <string name="vpn_status_dns_fallback">activa, s’utilitza el DNS de la xarxa</string>
+    <string name="vpn_status_app_network_blocked">activa, sense accés a la xarxa</string>
     <string name="vpn_status_stopped">aturada</string>
 
     <string name="home_blocking_enabled">Bloqueig d’anuncis: activat</string>
@@ -139,6 +142,8 @@
     <string name="home_blocking_dns_unreachable">Aquesta xarxa bloqueja el servidor DNS over HTTPS, així que no es carrega res. Tria’n un altre a Preferències › Servidors DNS, o utilitza el DNS de la xarxa de moment: llavors veurà els llocs que visites.</string>
     <string name="home_blocking_dns_fallback">Aquesta xarxa bloqueja el servidor DNS over HTTPS: de moment s’utilitza el DNS de la xarxa, que veu els llocs que visites. El servidor DNS over HTTPS torna tot sol tan bon punt respon.</string>
     <string name="home_use_network_dns">Utilitza el DNS de la xarxa de moment</string>
+    <string name="home_blocking_app_network_blocked">AdAway no té accés a la xarxa perquè està desactivat als paràmetres d’Android, de manera que no es carrega res. Permeteu-lo als paràmetres de l’aplicació.</string>
+    <string name="home_open_app_settings">Obre els paràmetres de l’aplicació</string>
     <string name="home_blocking_consent_required">Cal el permís de VPN: activa el bloqueig d’anuncis per concedir-lo.</string>
     <string name="home_toggle_blocking">Posa en pausa o reprèn el bloqueig d’anuncis</string>
     <string name="home_enable_blocking">Activa el bloqueig d’anuncis</string>

@@ -94,6 +94,8 @@
     <string name="sync_error_storage">เขียนข้อมูลลงที่เก็บข้อมูลของอุปกรณ์ไม่ได้</string>
     <string name="update_error_no_network_title">ไม่มีการเชื่อมต่ออินเทอร์เน็ต</string>
     <string name="update_error_no_network_text">เชื่อมต่ออินเทอร์เน็ตไม่ได้ โปรดตรวจสอบการเชื่อมต่อของอุปกรณ์</string>
+    <string name="update_error_app_network_blocked_title">AdAway ไม่มีสิทธิ์เข้าถึงเครือข่าย</string>
+    <string name="update_error_app_network_blocked_text">สิทธิ์เข้าถึงเครือข่ายของ AdAway ถูกปิดในการตั้งค่า Android ของแอป โปรดอนุญาตในการตั้งค่าของแอป</string>
     <string name="update_error_download_title">ดาวน์โหลดแหล่งที่มา hosts ไม่สำเร็จ</string>
     <string name="update_error_download_text">เข้าถึงแหล่งที่มา hosts ที่เปิดใช้งานของคุณไม่ได้เลย โปรดตรวจสอบว่าเชื่อมต่ออินเทอร์เน็ตเรียบร้อยดี</string>
     <string name="update_error_some_failed_text">อัปเดตแหล่งที่มา hosts ของคุณบางส่วนไม่สำเร็จ ส่วนที่เหลือถูกนำไปใช้แล้ว</string>
@@ -127,6 +129,7 @@
     <string name="vpn_status_reconnecting">กำลังเชื่อมต่อใหม่</string>
     <string name="vpn_status_dns_unreachable">ทำงานอยู่ แต่เข้าถึงเซิร์ฟเวอร์ DNS ไม่ได้</string>
     <string name="vpn_status_dns_fallback">ทำงานอยู่ โดยใช้ DNS ของเครือข่าย</string>
+    <string name="vpn_status_app_network_blocked">ทำงานอยู่ โดยไม่มีสิทธิ์เข้าถึงเครือข่าย</string>
     <string name="vpn_status_stopped">หยุดแล้ว</string>
 
     <string name="home_blocking_enabled">การบล็อกโฆษณา: เปิดอยู่</string>
@@ -137,6 +140,8 @@
     <string name="home_blocking_dns_unreachable">เครือข่ายนี้บล็อกเซิร์ฟเวอร์ DNS over HTTPS จึงโหลดอะไรไม่ได้: โปรดเลือกเซิร์ฟเวอร์อื่นใน การตั้งค่า › เซิร์ฟเวอร์ DNS หรือใช้ DNS ของเครือข่ายไปก่อน ซึ่งจะเห็นเว็บไซต์ที่คุณเข้าชม</string>
     <string name="home_blocking_dns_fallback">เครือข่ายนี้บล็อกเซิร์ฟเวอร์ DNS over HTTPS: ตอนนี้ใช้ DNS ของเครือข่ายไปก่อน และ DNS นี้จะเห็นเว็บไซต์ที่คุณเข้าชม เซิร์ฟเวอร์ DNS over HTTPS จะกลับมาใช้เองทันทีที่ตอบสนอง</string>
     <string name="home_use_network_dns">ใช้ DNS ของเครือข่ายไปก่อน</string>
+    <string name="home_blocking_app_network_blocked">AdAway ถูกปิดสิทธิ์เข้าถึงเครือข่ายในการตั้งค่า Android ของแอป</string>
+    <string name="home_open_app_settings">เปิดการตั้งค่าแอป</string>
     <string name="home_blocking_consent_required">ต้องได้รับอนุญาตให้ใช้ VPN: เปิดการบล็อกโฆษณาเพื่ออนุญาต</string>
     <string name="home_toggle_blocking">หยุดชั่วคราว/เปิดการบล็อกโฆษณาต่อ</string>
     <string name="home_enable_blocking">เปิดการบล็อกโฆษณา</string>

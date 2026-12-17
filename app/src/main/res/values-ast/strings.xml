@@ -91,6 +91,8 @@
     <string name="sync_error_storage">nun se pudo escribir nel almacenamientu del preséu</string>
     <string name="update_error_no_network_title">Ensin conexón a internet</string>
     <string name="update_error_no_network_text">Nun se pudo establecer conexón con internet. Comprueba la conectividá del preséu.</string>
+    <string name="update_error_app_network_blocked_title">AdAway nun tien accesu a la rede</string>
+    <string name="update_error_app_network_blocked_text">L’accesu a la rede d’AdAway ta desactiváu nos axustes d’Android. Permítalu nos axustes de l’aplicación.</string>
     <string name="update_error_download_title">Nun se pudo descargar la fonte de hosts</string>
     <string name="update_error_download_text">Nenguna de les fontes de hosts activaes ta accesible. Comprueba la conexón a internet.</string>
     <string name="update_error_some_failed_text">Dalgunes de les fontes de hosts nun se pudieron anovar. Les otres aplicáronse.</string>
@@ -124,6 +126,7 @@
     <string name="vpn_status_reconnecting">reconectándose</string>
     <string name="vpn_status_dns_unreachable">activa, sirvidor DNS inaccesible</string>
     <string name="vpn_status_dns_fallback">activa, usando el DNS de la rede</string>
+    <string name="vpn_status_app_network_blocked">activa, ensin accesu a la rede</string>
     <string name="vpn_status_stopped">parada</string>
     <string name="home_blocking_enabled">Bloquéu de publicidá: activáu</string>
     <string name="home_blocking_disabled">Bloquéu de publicidá: desactiváu</string>
@@ -133,6 +136,8 @@
     <string name="home_blocking_dns_unreachable">Esta rede bloquia el sirvidor DNS over HTTPS, polo que nun se carga nada. Escueyi otru sirvidor en Preferencies › Sirvidores DNS, o usa el DNS de la rede de momentu: entós va ver los sitios que visites.</string>
     <string name="home_blocking_dns_fallback">Esta rede bloquia el sirvidor DNS over HTTPS: de momentu úsase el DNS de la rede, que ve los sitios que visites. El sirvidor DNS over HTTPS vuelve él solu en cuantes respuenda.</string>
     <string name="home_use_network_dns">Usar el DNS de la rede de momentu</string>
+    <string name="home_blocking_app_network_blocked">AdAway nun tien accesu a la rede porque ta desactiváu nos axustes d’Android, polo que nun se carga nada. Permítalu nos axustes de l’aplicación.</string>
+    <string name="home_open_app_settings">Abrir los axustes de l’aplicación</string>
     <string name="home_blocking_consent_required">Fai falta el permisu de la VPN: activa’l bloquéu de publicidá pa concedelu.</string>
     <string name="home_toggle_blocking">Posar o reanudar el bloquéu de publicidá</string>
     <string name="home_enable_blocking">Activar el bloquéu de publicidá</string>

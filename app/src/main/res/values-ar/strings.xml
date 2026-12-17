@@ -94,6 +94,8 @@
     <string name="sync_error_storage">تعذّرت الكتابة في وحدة تخزين الجهاز</string>
     <string name="update_error_no_network_title">لا يوجد اتصال بالإنترنت</string>
     <string name="update_error_no_network_text">يتعذّر إنشاء اتصال بالإنترنت. يُرجى التحقق من اتصال جهازك.</string>
+    <string name="update_error_app_network_blocked_title">لا يملك AdAway إمكانية الوصول إلى الشبكة</string>
+    <string name="update_error_app_network_blocked_text">إمكانية وصول AdAway إلى الشبكة معطّلة في إعدادات Android. اسمح بها من إعدادات التطبيق.</string>
     <string name="update_error_download_title">تعذّر تنزيل مصدر hosts</string>
     <string name="update_error_download_text">لا يمكن الوصول إلى أي من مصادر hosts المفعّلة لديك. يُرجى التأكد من اتصالك بالإنترنت.</string>
     <string name="update_error_some_failed_text">تعذّر تحديث بعض مصادر hosts لديك. وقد طُبّقت المصادر الأخرى.</string>
@@ -132,6 +134,7 @@
     <string name="vpn_status_reconnecting">جارٍ إعادة الاتصال</string>
     <string name="vpn_status_dns_unreachable">قيد التشغيل، تعذّر الوصول إلى خادم DNS</string>
     <string name="vpn_status_dns_fallback">قيد التشغيل، يُستخدم DNS الشبكة</string>
+    <string name="vpn_status_app_network_blocked">قيد التشغيل، بدون وصول إلى الشبكة</string>
     <string name="vpn_status_stopped">متوقف</string>
 
     <string name="home_blocking_enabled">حظر الإعلانات: مفعّل</string>
@@ -142,6 +145,8 @@
     <string name="home_blocking_dns_unreachable">هذه الشبكة تحظر خادم DNS عبر HTTPS، لذلك لن يتم تحميل أي شيء. اختر خادمًا آخر من التفضيلات › خوادم DNS، أو استخدم DNS الشبكة في الوقت الحالي: عندها سيرى المواقع التي تزورها.</string>
     <string name="home_blocking_dns_fallback">هذه الشبكة تحظر خادم DNS عبر HTTPS: يُستخدم DNS الشبكة في الوقت الحالي وهو يرى المواقع التي تزورها. يعود خادم DNS عبر HTTPS تلقائيًا بمجرد أن يستجيب.</string>
     <string name="home_use_network_dns">استخدام DNS الشبكة حاليًا</string>
+    <string name="home_blocking_app_network_blocked">لا يملك AdAway إمكانية الوصول إلى الشبكة لأنها معطّلة في إعدادات Android، لذا لا يتم تحميل أي شيء. اسمح بها من إعدادات التطبيق.</string>
+    <string name="home_open_app_settings">افتح إعدادات التطبيق</string>
     <string name="home_blocking_consent_required">إذن VPN مطلوب: فعّل حظر الإعلانات لمنحه.</string>
     <string name="home_toggle_blocking">إيقاف حظر الإعلانات مؤقتًا أو استئنافه</string>
     <string name="home_enable_blocking">تفعيل حظر الإعلانات</string>

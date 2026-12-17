@@ -91,6 +91,8 @@
     <string name="sync_error_storage">impossibile scrivere nella memoria del dispositivo</string>
     <string name="update_error_no_network_title">Nessuna connessione a Internet</string>
     <string name="update_error_no_network_text">Impossibile connettersi a Internet. Controlla la connettività del dispositivo.</string>
+    <string name="update_error_app_network_blocked_title">AdAway non ha accesso alla rete</string>
+    <string name="update_error_app_network_blocked_text">L’accesso alla rete di AdAway è disattivato nelle impostazioni Android. Consentirlo nelle impostazioni dell’app.</string>
     <string name="update_error_download_title">Download della fonte hosts non riuscito</string>
     <string name="update_error_download_text">Nessuna delle fonti hosts attive è raggiungibile. Controlla che il dispositivo sia connesso a Internet.</string>
     <string name="update_error_some_failed_text">Non è stato possibile aggiornare alcune delle tue fonti hosts. Le altre sono state applicate.</string>
@@ -125,6 +127,7 @@
     <string name="vpn_status_reconnecting">riconnessione in corso</string>
     <string name="vpn_status_dns_unreachable">attiva, server DNS non raggiungibile</string>
     <string name="vpn_status_dns_fallback">attiva, usa il DNS della rete</string>
+    <string name="vpn_status_app_network_blocked">attiva, senza accesso alla rete</string>
     <string name="vpn_status_stopped">arrestata</string>
     <string name="home_blocking_enabled">Blocco pubblicità: attivo</string>
     <string name="home_blocking_disabled">Blocco pubblicità: disattivato</string>
@@ -134,6 +137,8 @@
     <string name="home_blocking_dns_unreachable">Questa rete blocca il server DNS over HTTPS, quindi non si carica nulla. Scegli un altro server in Preferenze › Server DNS, oppure usa per ora il DNS della rete: vedrà così i siti che visiti.</string>
     <string name="home_blocking_dns_fallback">Questa rete blocca il server DNS over HTTPS: per ora viene usato il DNS della rete, che vede i siti che visiti. Il server DNS over HTTPS torna da solo non appena risponde.</string>
     <string name="home_use_network_dns">Usa per ora il DNS della rete</string>
+    <string name="home_blocking_app_network_blocked">AdAway non ha accesso alla rete perché è disattivato nelle sue impostazioni Android, quindi nulla viene caricato. Consentilo nelle impostazioni dell’app.</string>
+    <string name="home_open_app_settings">Apri le impostazioni dell’app</string>
     <string name="home_blocking_consent_required">Serve l’autorizzazione VPN: attiva il blocco pubblicità per concederla.</string>
     <string name="home_toggle_blocking">Metti in pausa o riprendi il blocco pubblicità</string>
     <string name="home_enable_blocking">Attiva il blocco pubblicità</string>

@@ -94,6 +94,8 @@
     <string name="sync_error_storage">기기 저장소에 쓸 수 없음</string>
     <string name="update_error_no_network_title">인터넷에 연결되어 있지 않음</string>
     <string name="update_error_no_network_text">인터넷에 연결할 수 없습니다. 기기의 연결 상태를 확인해 주세요.</string>
+    <string name="update_error_app_network_blocked_title">AdAway의 네트워크 접근 불가</string>
+    <string name="update_error_app_network_blocked_text">AdAway의 네트워크 접근이 Android 설정에서 꺼져 있습니다. 앱 설정에서 허용해 주세요.</string>
     <string name="update_error_download_title">hosts 소스를 다운로드하지 못했습니다</string>
     <string name="update_error_download_text">사용 설정한 hosts 소스에 모두 연결할 수 없습니다. 인터넷에 올바르게 연결되어 있는지 확인해 주세요.</string>
     <string name="update_error_some_failed_text">일부 hosts 소스를 업데이트하지 못했습니다. 나머지는 적용되었습니다.</string>
@@ -127,6 +129,7 @@
     <string name="vpn_status_reconnecting">다시 연결 중</string>
     <string name="vpn_status_dns_unreachable">실행 중, DNS 서버에 연결할 수 없음</string>
     <string name="vpn_status_dns_fallback">실행 중, 네트워크 DNS 사용 중</string>
+    <string name="vpn_status_app_network_blocked">실행 중, 네트워크 접근 불가</string>
     <string name="vpn_status_stopped">중지됨</string>
 
     <string name="home_blocking_enabled">광고 차단: 사용 중</string>
@@ -137,6 +140,8 @@
     <string name="home_blocking_dns_unreachable">이 네트워크에서 DNS over HTTPS 서버를 차단하여 아무것도 로드되지 않습니다. 설정 › DNS 서버에서 다른 서버를 선택하거나, 당분간 네트워크 DNS를 사용하세요. 그러면 방문하는 사이트가 네트워크 DNS에 노출됩니다.</string>
     <string name="home_blocking_dns_fallback">이 네트워크에서 DNS over HTTPS 서버를 차단합니다. 당분간 네트워크 DNS를 사용하며, 방문하는 사이트가 네트워크 DNS에 노출됩니다. DNS over HTTPS 서버는 응답하는 즉시 자동으로 다시 사용됩니다.</string>
     <string name="home_use_network_dns">당분간 네트워크 DNS 사용</string>
+    <string name="home_blocking_app_network_blocked">AdAway의 네트워크 접근이 Android 설정에서 꺼져 있어 아무것도 불러올 수 없습니다. 앱 설정에서 허용해 주세요.</string>
+    <string name="home_open_app_settings">앱 설정 열기</string>
     <string name="home_blocking_consent_required">VPN 권한이 필요합니다. 광고 차단을 켜서 권한을 허용하세요.</string>
     <string name="home_toggle_blocking">광고 차단 일시중지/재개</string>
     <string name="home_enable_blocking">광고 차단 사용</string>

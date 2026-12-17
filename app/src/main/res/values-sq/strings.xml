@@ -94,6 +94,8 @@
     <string name="sync_error_storage">në hapësirën ruajtëse të pajisjes nuk u arrit të shkruhej</string>
     <string name="update_error_no_network_title">Nuk ka lidhje me internetin</string>
     <string name="update_error_no_network_text">Nuk u arrit të krijohej lidhje me internetin. Kontrolloni lidhjen e pajisjes suaj.</string>
+    <string name="update_error_app_network_blocked_title">AdAway nuk ka qasje në rrjet</string>
+    <string name="update_error_app_network_blocked_text">Qasja në rrjet e AdAway është çaktivizuar në cilësimet e tij të Android. Lejojeni në cilësimet e aplikacionit.</string>
     <string name="update_error_download_title">Shkarkimi i burimit hosts dështoi</string>
     <string name="update_error_download_text">Asnjë nga burimet tuaja të aktivizuara hosts nuk është i arritshëm. Sigurohuni që jeni lidhur siç duhet me internetin.</string>
     <string name="update_error_some_failed_text">Disa nga burimet tuaja hosts nuk mund të përditësoheshin. Të tjerat u zbatuan.</string>
@@ -128,6 +130,7 @@
     <string name="vpn_status_reconnecting">duke u rilidhur</string>
     <string name="vpn_status_dns_unreachable">aktive, serveri DNS nuk arrihet</string>
     <string name="vpn_status_dns_fallback">aktive, përdoret DNS-ja e rrjetit</string>
+    <string name="vpn_status_app_network_blocked">aktive, pa qasje në rrjet</string>
     <string name="vpn_status_stopped">e ndaluar</string>
 
     <string name="home_blocking_enabled">Bllokimi i reklamave: aktiv</string>
@@ -138,6 +141,8 @@
     <string name="home_blocking_dns_unreachable">Ky rrjet bllokon serverin DNS over HTTPS, kështu që asgjë nuk ngarkohet. Zgjidhni një tjetër te Preferencat › Serverët DNS ose përdorni për momentin DNS-në e rrjetit: ajo do t’i shohë atëherë faqet që vizitoni.</string>
     <string name="home_blocking_dns_fallback">Ky rrjet bllokon serverin DNS over HTTPS: për momentin përdoret DNS-ja e rrjetit, e cila i sheh faqet që vizitoni. Serveri DNS over HTTPS kthehet vetë sapo të përgjigjet.</string>
     <string name="home_use_network_dns">Përdorni DNS-në e rrjetit për momentin</string>
+    <string name="home_blocking_app_network_blocked">Qasja në rrjet e AdAway është çaktivizuar në cilësimet e tij të Android.</string>
+    <string name="home_open_app_settings">Hapni cilësimet e aplikacionit</string>
     <string name="home_blocking_consent_required">Nevojitet leje për VPN: aktivizoni bllokimin e reklamave për ta dhënë.</string>
     <string name="home_toggle_blocking">Pusho/vazhdo bllokimin e reklamave</string>
     <string name="home_enable_blocking">Aktivizo bllokimin e reklamave</string>

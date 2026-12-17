@@ -94,6 +94,8 @@
     <string name="sync_error_storage">د وسیلې زېرمې ته لیکل ممکن نه وو</string>
     <string name="update_error_no_network_title">د انټرنیټ اړیکه نشته</string>
     <string name="update_error_no_network_text">له انټرنیټ سره اړیکه نشي جوړېدای. مهرباني وکړئ د خپلې وسیلې اړیکه وګورئ.</string>
+    <string name="update_error_app_network_blocked_title">AdAway ته د شبکې السرسی نشته</string>
+    <string name="update_error_app_network_blocked_text">د AdAway د شبکې السرسی د Android په تنظیماتو کې بند دی. د اپ په تنظیماتو کې یې اجازه ورکړئ.</string>
     <string name="update_error_download_title">د hosts سرچینې ډاونلوډ ناکام شو</string>
     <string name="update_error_download_text">ستاسو د فعالو hosts سرچینو هېڅ یوې ته رسېدل نشي. مهرباني وکړئ وګورئ چې انټرنیټ ته سم وصل یاست.</string>
     <string name="update_error_some_failed_text">ستاسو ځینې hosts سرچینې تازه نه شوې. نورې پلي شوې.</string>
@@ -128,6 +130,7 @@
     <string name="vpn_status_reconnecting">بیا نښلېږي</string>
     <string name="vpn_status_dns_unreachable">فعال، د DNS سرور ته لاسرسی نشته</string>
     <string name="vpn_status_dns_fallback">فعال، د شبکې DNS کارول کیږي</string>
+    <string name="vpn_status_app_network_blocked">فعال، د شبکې له السرسي پرته</string>
     <string name="vpn_status_stopped">ودرول شو</string>
 
     <string name="home_blocking_enabled">د اعلانونو بندول: فعال</string>
@@ -138,6 +141,8 @@
     <string name="home_blocking_dns_unreachable">دا شبکه د DNS over HTTPS سرور بندوي، نو هېڅ نه لوډیږي. په غوراوي › د DNS سرورونه کې بل سرور وټاکئ، یا اوس مهال د شبکې DNS وکاروئ: بیا به هغه هغه سایټونه وويني چې تاسو یې کتئ.</string>
     <string name="home_blocking_dns_fallback">دا شبکه د DNS over HTTPS سرور بندوي: اوس مهال د شبکې DNS کارول کیږي او هغه هغه سایټونه ویني چې تاسو یې کتئ. د DNS over HTTPS سرور هر کله چې ځواب ورکړي، پخپله بیرته راځي.</string>
     <string name="home_use_network_dns">اوس مهال د شبکې DNS وکاروئ</string>
+    <string name="home_blocking_app_network_blocked">AdAway ته د شبکې السرسی نشته، ځکه چې د Android په تنظیماتو کې بند دی، نو هیڅ نه لوډیږي. د اپ په تنظیماتو کې یې اجازه ورکړئ.</string>
+    <string name="home_open_app_settings">د اپ تنظیمات خلاص کړئ</string>
     <string name="home_blocking_consent_required">د VPN اجازه اړینه ده: د ورکولو لپاره د اعلانونو بندول چالان کړئ.</string>
     <string name="home_toggle_blocking">د اعلانونو بندول ودرول یا بیا پیلول</string>
     <string name="home_enable_blocking">د اعلانونو بندول فعالول</string>
