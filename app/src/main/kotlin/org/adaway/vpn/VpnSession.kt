@@ -298,7 +298,8 @@ class VpnSession(
 
     /**
      * Tells when the DNS over HTTPS server of the settings takes no connection, as on the networks
-     * that block the well-known ones, and checks it again until it does. While the DNS servers of
+     * that block the well-known ones, or when the app itself has no network access, and checks it
+     * again until it does. While the DNS servers of
      * the network stand in for it, as the user accepted, the tunnel goes back to it once it answers.
      */
     private fun checkDohServer(running: ActiveTunnel) {
@@ -317,9 +318,16 @@ class VpnSession(
                         return@launch
                     }
                 } else {
-                    if (!reachable) diagnosticLog.warn(VPN_LOG_TAG, "DNS over HTTPS server unreachable")
-                    setStatus(if (reachable) VpnStatus.RUNNING else VpnStatus.DNS_UNREACHABLE)
-                    if (reachable) return@launch
+                    if (reachable) {
+                        setStatus(VpnStatus.RUNNING)
+                        return@launch
+                    }
+                    // The network answers Android but not the app: its own access is cut, not the server.
+                    val appBlocked = networks.isValidated(running.network) &&
+                        !withContext(Dispatchers.IO) { builder.networkDnsAnswers(running.network, url) }
+                    if (running !== tunnel) return@launch
+                    diagnosticLog.warn(VPN_LOG_TAG, if (appBlocked) "No network access for the app" else "DNS over HTTPS server unreachable")
+                    setStatus(if (appBlocked) VpnStatus.APP_NETWORK_BLOCKED else VpnStatus.DNS_UNREACHABLE)
                 }
                 delay(DOH_CHECK_MILLIS)
             }

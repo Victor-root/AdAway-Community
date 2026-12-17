@@ -80,11 +80,13 @@ import org.adaway.ui.common.ruleTypeIcon
 import org.adaway.ui.common.ruleTypeLabel
 import org.adaway.ui.common.statusMessageText
 import org.adaway.ui.home.BlockingActions
+import org.adaway.ui.home.BlockingFix
 import org.adaway.ui.home.BumpBar
 import org.adaway.ui.home.HomeNavigation
 import org.adaway.ui.home.HomeState
 import org.adaway.ui.home.HomeViewModel
 import org.adaway.ui.home.blockingDetail
+import org.adaway.ui.home.blockingFix
 import org.adaway.ui.theme.AdAwayType
 import org.adaway.ui.theme.LocalAdAwayColors
 import org.adaway.ui.theme.Pastel
@@ -92,10 +94,9 @@ import org.adaway.ui.theme.controlHighlight
 import org.adaway.ui.theme.highlight
 import org.adaway.ui.theme.pastel
 import org.adaway.vpn.AlwaysOnMode
-import org.adaway.vpn.VpnStatus
 
 /** The controls of the TV home the remote moves between. */
-private enum class HomeControl { VERSION, TOGGLE, NETWORK_DNS, UPDATE, PERSISTENCE, THEME, BLOCKED, ALLOWED, REDIRECTED, SOURCES, SYNC, LOG, HELP, PREFERENCES }
+private enum class HomeControl { VERSION, TOGGLE, FIX, UPDATE, PERSISTENCE, THEME, BLOCKED, ALLOWED, REDIRECTED, SOURCES, SYNC, LOG, HELP, PREFERENCES }
 
 private enum class HomePart { HEADER, PROGRESS, STATUS, SHORTCUTS }
 
@@ -128,11 +129,12 @@ fun TvHomeScreen(state: HomeState, viewModel: HomeViewModel, navigation: HomeNav
     // The control focused last, focused again when the screen comes back, as Android does.
     var focused by rememberSaveable { mutableStateOf(HomeControl.TOGGLE) }
     val rowEntry = if (usesVpn) HomeControl.PERSISTENCE else HomeControl.THEME
-    val networkDnsOffered = state.blocking.vpnStatus == VpnStatus.DNS_UNREACHABLE
-    val belowNetworkDns = if (appUpdate != null) HomeControl.UPDATE else rowEntry
+    val offeredFix = blockingFix(state.blocking.vpnStatus)
+    val fixOffered = offeredFix != null
+    val belowFix = if (appUpdate != null) HomeControl.UPDATE else rowEntry
     val aboveRow = when {
         appUpdate != null -> HomeControl.UPDATE
-        networkDnsOffered -> HomeControl.NETWORK_DNS
+        fixOffered -> HomeControl.FIX
         else -> HomeControl.TOGGLE
     }
     val links: FocusProperties.(HomeControl) -> Unit = { control ->
@@ -141,14 +143,14 @@ fun TvHomeScreen(state: HomeState, viewModel: HomeViewModel, navigation: HomeNav
             HomeControl.VERSION -> down = to(HomeControl.REDIRECTED)
             HomeControl.TOGGLE -> {
                 right = to(HomeControl.BLOCKED)
-                down = to(if (networkDnsOffered) HomeControl.NETWORK_DNS else belowNetworkDns)
+                down = to(if (fixOffered) HomeControl.FIX else belowFix)
             }
-            HomeControl.NETWORK_DNS -> {
+            HomeControl.FIX -> {
                 up = to(HomeControl.TOGGLE)
-                down = to(belowNetworkDns)
+                down = to(belowFix)
             }
             HomeControl.UPDATE -> {
-                up = to(if (networkDnsOffered) HomeControl.NETWORK_DNS else HomeControl.TOGGLE)
+                up = to(if (fixOffered) HomeControl.FIX else HomeControl.TOGGLE)
                 down = to(rowEntry)
             }
             HomeControl.PERSISTENCE -> {
@@ -245,18 +247,18 @@ fun TvHomeScreen(state: HomeState, viewModel: HomeViewModel, navigation: HomeNav
                         onClick = { if (!busy) blocking.toggle() },
                         modifier = control(HomeControl.TOGGLE).padding(top = 10.dp),
                     )
-                    if (networkDnsOffered) {
+                    offeredFix?.let { fix ->
                         PillButton(
-                            text = stringResource(R.string.home_use_network_dns),
-                            icon = R.drawable.ic_network_check_24dp,
+                            text = stringResource(fix.label),
+                            icon = if (fix == BlockingFix.APP_SETTINGS) R.drawable.ic_settings_24dp else R.drawable.ic_network_check_24dp,
                             color = colors.pastelGrey.foreground,
                             fontSize = 13.sp,
                             onClick = {
-                                blocking.useNetworkDns()
-                                // The button goes away: the remote stays next to where it was.
+                                // The button goes away once fixed: the remote stays next to where it was.
                                 focus.getValue(HomeControl.TOGGLE).requestFocus()
+                                blocking.fix(fix)
                             },
-                            modifier = control(HomeControl.NETWORK_DNS).padding(top = 6.dp),
+                            modifier = control(HomeControl.FIX).padding(top = 6.dp),
                         )
                     }
                     appUpdate?.let { release ->

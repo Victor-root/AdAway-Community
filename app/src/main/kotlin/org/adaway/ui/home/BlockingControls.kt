@@ -15,15 +15,31 @@ import org.adaway.vpn.AlwaysOnMode
 import org.adaway.vpn.VpnStatus
 
 /** The blocking actions of the home screens. [toggle] asks for the VPN consent when needed. */
-class BlockingActions(val toggle: () -> Unit, val openPersistence: () -> Unit, val useNetworkDns: () -> Unit)
+class BlockingActions(val toggle: () -> Unit, val openPersistence: () -> Unit, val fix: (BlockingFix) -> Unit)
 
-/** What goes on between on and off: starting, waiting for a network, reconnecting, consent missing, DNS server blocked. */
+/** What the user can do about a status, offered by a button under it. */
+enum class BlockingFix(@StringRes val label: Int) {
+    /** Accept that the network sees the sites visited, while the DNS over HTTPS server is blocked. */
+    NETWORK_DNS(R.string.home_use_network_dns),
+
+    /** Give the app back its network access, in its Android settings. */
+    APP_SETTINGS(R.string.home_open_app_settings),
+}
+
+fun blockingFix(status: VpnStatus): BlockingFix? = when (status) {
+    VpnStatus.DNS_UNREACHABLE -> BlockingFix.NETWORK_DNS
+    VpnStatus.APP_NETWORK_BLOCKED -> BlockingFix.APP_SETTINGS
+    else -> null
+}
+
+/** What goes on between on and off: starting, waiting for a network, reconnecting, consent missing, DNS server or network access blocked. */
 @StringRes
 fun blockingDetail(status: VpnStatus): Int? = when (status) {
     VpnStatus.STARTING -> R.string.home_blocking_starting
     VpnStatus.WAITING_FOR_NETWORK -> R.string.home_blocking_waiting_for_network
     VpnStatus.RECONNECTING -> R.string.home_blocking_reconnecting
     VpnStatus.DNS_UNREACHABLE -> R.string.home_blocking_dns_unreachable
+    VpnStatus.APP_NETWORK_BLOCKED -> R.string.home_blocking_app_network_blocked
     VpnStatus.DNS_FALLBACK -> R.string.home_blocking_dns_fallback
     VpnStatus.CONSENT_REQUIRED -> R.string.home_blocking_consent_required
     VpnStatus.RUNNING, VpnStatus.STOPPED -> null

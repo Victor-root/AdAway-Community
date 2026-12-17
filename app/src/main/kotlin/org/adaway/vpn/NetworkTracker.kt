@@ -75,6 +75,10 @@ class NetworkTracker(
         return preferred?.takeIf { ranked[it] == best } ?: ranked.entries.first { it.value == best }.key
     }
 
+    /** Whether Android checked that [network] reaches the Internet, for itself and not for the app. */
+    fun isValidated(network: Network): Boolean =
+        networks[network]?.capabilities?.hasCapability(NetworkCapabilities.NET_CAPABILITY_VALIDATED) == true
+
     fun dnsServers(network: Network): List<InetAddress> = networks[network]?.links?.dnsServers.orEmpty()
 
     /** The prefixes used on [network], which the virtual addresses must not hide. */

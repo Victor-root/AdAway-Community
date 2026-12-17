@@ -81,7 +81,7 @@ private class HomeScreenActions(
     val sync: () -> Unit,
     val toggleBlocking: () -> Unit,
     val openPersistence: () -> Unit,
-    val useNetworkDns: () -> Unit,
+    val fix: (BlockingFix) -> Unit,
     val dismissLegacyImportFailure: () -> Unit,
 )
 
@@ -121,7 +121,7 @@ fun HomeScreen(state: HomeState, viewModel: HomeViewModel, navigation: HomeNavig
             sync = viewModel::sync,
             toggleBlocking = blocking.toggle,
             openPersistence = blocking.openPersistence,
-            useNetworkDns = blocking.useNetworkDns,
+            fix = blocking.fix,
             dismissLegacyImportFailure = viewModel::dismissLegacyImportFailure,
         ),
     )
@@ -170,7 +170,7 @@ private fun HomeLayout(state: HomeState, progress: UpdateProgress?, statusMessag
                 SourcesCard(state.sources, busy, statusMessage?.let { statusMessageText(it, usesVpn) }, actions, modifier = Modifier.padding(bottom = 20.dp))
                 if (usesVpn) {
                     blockingDetail(state.blocking.vpnStatus)?.let { detail ->
-                        BlockingStatusCard(state.blocking, detail, actions.toggleBlocking, actions.useNetworkDns, modifier = Modifier.padding(bottom = 20.dp))
+                        BlockingStatusCard(state.blocking, detail, actions.toggleBlocking, actions.fix, modifier = Modifier.padding(bottom = 20.dp))
                     }
                 }
                 Tiles(actions)
@@ -399,11 +399,11 @@ private fun RowScope.Tile(
 }
 
 /**
- * Shown only while the VPN is between on and off. Without the consent, a tap asks for it. While
- * the DNS over HTTPS server is blocked, a button lets the user accept the DNS of the network.
+ * Shown only while the VPN is between on and off. Without the consent, a tap asks for it. A button
+ * offers what the user can do about the status, if anything.
  */
 @Composable
-private fun BlockingStatusCard(blocking: BlockingState, @StringRes detail: Int, toggleBlocking: () -> Unit, useNetworkDns: () -> Unit, modifier: Modifier) {
+private fun BlockingStatusCard(blocking: BlockingState, @StringRes detail: Int, toggleBlocking: () -> Unit, fix: (BlockingFix) -> Unit, modifier: Modifier) {
     val colors = LocalAdAwayColors.current
     val needsConsent = blocking.vpnStatus == VpnStatus.CONSENT_REQUIRED
     HomeCard(onClick = if (needsConsent) toggleBlocking else null, modifier = modifier.fillMaxWidth()) {
@@ -420,16 +420,16 @@ private fun BlockingStatusCard(blocking: BlockingState, @StringRes detail: Int, 
                     Text(stringResource(detail), style = AdAwayType.body2, color = colors.homeCardSubtitle)
                 }
             }
-            if (blocking.vpnStatus == VpnStatus.DNS_UNREACHABLE) {
+            blockingFix(blocking.vpnStatus)?.let { offered ->
                 Text(
-                    stringResource(R.string.home_use_network_dns).uppercase(),
+                    stringResource(offered.label).uppercase(),
                     style = AdAwayType.button,
                     color = colors.primary,
                     modifier = Modifier
                         .align(Alignment.End)
                         .padding(top = 8.dp)
                         .clip(RoundedCornerShape(4.dp))
-                        .clickable(onClick = useNetworkDns)
+                        .clickable { fix(offered) }
                         .padding(8.dp),
                 )
             }

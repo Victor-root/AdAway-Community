@@ -104,6 +104,18 @@ class TunnelBuilder(private val service: VpnService, private val finalDirectory:
         false
     }
 
+    /**
+     * Whether the DNS of [network] gives the app the addresses of the DNS over HTTPS server at
+     * [url]. Android refuses it when the network access of the app is turned off in its settings.
+     * Blocks for the time of the answer.
+     */
+    fun networkDnsAnswers(network: Network, url: String): Boolean = try {
+        val host = Engine.dohHost(url) ?: return false
+        network.getAllByName(host).isNotEmpty()
+    } catch (_: IOException) {
+        false
+    }
+
     /** The fixed addresses of a well-known server, or else those the network gives for its name. */
     private fun dohAddresses(network: Network, url: String): List<InetAddress> {
         DohServer.entries.firstOrNull { it.url == url }?.let { server -> return server.addresses.map(InetAddress::getByName) }

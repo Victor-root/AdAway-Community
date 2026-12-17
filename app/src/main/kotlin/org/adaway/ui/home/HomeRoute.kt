@@ -16,6 +16,7 @@ import org.adaway.blocklist.UpdateError
 import org.adaway.data.db.RuleType
 import org.adaway.data.db.SourceEntity
 import org.adaway.data.settings.BlockingMethod
+import org.adaway.system.openAppDetails
 import org.adaway.ui.common.AdAwayAlertDialog
 import org.adaway.ui.common.DialogButton
 import org.adaway.ui.common.VpnRefusal
@@ -82,7 +83,12 @@ fun HomeRoute(navigation: HomeNavigation, screen: @Composable (HomeState, HomeVi
                 }
             },
             openPersistence = { persistenceMode = viewModel.alwaysOnMode() },
-            useNetworkDns = viewModel::useNetworkDns,
+            fix = { fix ->
+                when (fix) {
+                    BlockingFix.NETWORK_DNS -> viewModel.useNetworkDns()
+                    BlockingFix.APP_SETTINGS -> context.openAppDetails()
+                }
+            },
         ),
     )
     error?.let { UpdateErrorDialog(it, failedSources, onRetry = viewModel::sync, onHelp = navigation.openHelp, onDismiss = viewModel::dismissError) }

@@ -4,6 +4,8 @@ import android.content.ActivityNotFoundException
 import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
+import android.net.Uri
+import android.provider.Settings
 import android.widget.Toast
 import androidx.activity.result.ActivityResultLauncher
 import androidx.annotation.StringRes
@@ -26,6 +28,10 @@ fun Context.startActivityOrTell(intent: Intent, @StringRes unavailable: Int = R.
 
 /** Opens [url] in a browser, telling the user when the device has none, as most TVs. */
 fun Context.openWebPage(url: String) = startActivityOrTell(Intent(Intent.ACTION_VIEW, url.toUri()), R.string.no_browser)
+
+/** Opens the Android page of the app, where its permissions and network access are set. */
+fun Context.openAppDetails() =
+    startActivityOrTell(Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.fromParts("package", packageName, null)))
 
 /** As [startActivityOrTell], through a launcher of the screen. */
 fun <I> ActivityResultLauncher<I>.launchOrTell(input: I, context: Context) =
