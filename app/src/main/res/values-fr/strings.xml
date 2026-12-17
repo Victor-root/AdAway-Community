@@ -94,6 +94,8 @@
     <string name="sync_error_storage">l\'espace de stockage de l\'appareil n\'a pas pu être écrit</string>
     <string name="update_error_no_network_title">Aucune connexion à Internet</string>
     <string name="update_error_no_network_text">Impossible d’établir une connexion vers Internet. Vérifiez la connectivité de votre appareil.</string>
+    <string name="update_error_app_network_blocked_title">AdAway n’a pas accès au réseau</string>
+    <string name="update_error_app_network_blocked_text">L’accès au réseau d’AdAway est désactivé dans ses réglages Android. Autorisez-le dans les paramètres de l’application.</string>
     <string name="update_error_download_title">Échec de téléchargement de la source du fichier hosts</string>
     <string name="update_error_download_text">Aucune de vos sources de fichiers hosts activées n’est accessible. Assurez-vous que votre appareil est bien connecté à Internet.</string>
     <string name="update_error_some_failed_text">Certaines de vos sources de fichiers hosts n’ont pas pu être mises à jour. Les autres ont été appliquées.</string>

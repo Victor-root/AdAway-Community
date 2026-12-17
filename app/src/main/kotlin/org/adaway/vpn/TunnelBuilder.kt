@@ -105,13 +105,13 @@ class TunnelBuilder(private val service: VpnService, private val finalDirectory:
     }
 
     /**
-     * Whether the DNS of [network] gives the app the addresses of the DNS over HTTPS server at
-     * [url]. Android refuses it when the network access of the app is turned off in its settings.
-     * Blocks for the time of the answer.
+     * Whether the DNS of [network] answers the app. Android refuses it when the network access of the
+     * app is turned off in its settings. The name asked is the one Android checks the Internet with,
+     * which a network that blocks DNS over HTTPS servers by name still answers. Blocks for the time of
+     * the answer.
      */
-    fun networkDnsAnswers(network: Network, url: String): Boolean = try {
-        val host = Engine.dohHost(url) ?: return false
-        network.getAllByName(host).isNotEmpty()
+    fun networkDnsAnswers(network: Network): Boolean = try {
+        network.getAllByName(CONNECTIVITY_CHECK_HOST).isNotEmpty()
     } catch (_: IOException) {
         false
     }
@@ -162,5 +162,8 @@ class TunnelBuilder(private val service: VpnService, private val finalDirectory:
         const val DNS_PORT = 53
         /** Large enough for the biggest DNS answers relayed (4096 bytes) to fit in one packet. */
         const val MTU = 8192
+
+        /** The host of the default Internet check of Android. */
+        const val CONNECTIVITY_CHECK_HOST = "connectivitycheck.gstatic.com"
     }
 }

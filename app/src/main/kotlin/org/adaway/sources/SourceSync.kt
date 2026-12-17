@@ -22,7 +22,8 @@ sealed interface UpdateProgress {
     data object Applying : UpdateProgress
 }
 
-class SyncReport(val attempted: Int, val failed: Int, val noNetwork: Boolean) {
+/** [appBlocked]: Android keeps the network from the app, so that no download could work. */
+class SyncReport(val attempted: Int, val failed: Int, val noNetwork: Boolean, val appBlocked: Boolean) {
     val allFailed get() = attempted > 0 && failed == attempted
 }
 
@@ -46,7 +47,7 @@ class SourceSync(
                 failed++
                 noNetwork = noNetwork || error == SyncError.NO_NETWORK
             }
-            SyncReport(attempted = sources.size, failed = failed, noNetwork = noNetwork)
+            SyncReport(attempted = sources.size, failed = failed, noNetwork = noNetwork, appBlocked = failed > 0 && downloader.isAppBlocked())
         }
 
     /** Whether an enabled source was never read since it was added or edited. */

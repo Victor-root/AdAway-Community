@@ -14,6 +14,9 @@ import java.util.concurrent.atomic.AtomicBoolean
 
 enum class UpdateError {
     NO_NETWORK,
+
+    /** No network for the app, its access being turned off in its Android settings. */
+    APP_NETWORK_BLOCKED,
     DOWNLOAD_FAILED,
 
     /** Some sources could not be downloaded, the others were applied. */
@@ -107,6 +110,7 @@ class BlockListUpdater(
         }
         diagnosticLog.info(TAG, "Sources synchronized: ${report.attempted - report.failed} of ${report.attempted}")
         val syncError = when {
+            report.allFailed && report.appBlocked -> UpdateError.APP_NETWORK_BLOCKED
             report.allFailed && report.noNetwork -> UpdateError.NO_NETWORK
             report.allFailed -> UpdateError.DOWNLOAD_FAILED
             report.failed > 0 -> UpdateError.SOME_FAILED

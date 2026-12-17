@@ -324,7 +324,7 @@ class VpnSession(
                     }
                     // The network answers Android but not the app: its own access is cut, not the server.
                     val appBlocked = networks.isValidated(running.network) &&
-                        !withContext(Dispatchers.IO) { builder.networkDnsAnswers(running.network, url) }
+                        !withContext(Dispatchers.IO) { builder.networkDnsAnswers(running.network) }
                     if (running !== tunnel) return@launch
                     diagnosticLog.warn(VPN_LOG_TAG, if (appBlocked) "No network access for the app" else "DNS over HTTPS server unreachable")
                     setStatus(if (appBlocked) VpnStatus.APP_NETWORK_BLOCKED else VpnStatus.DNS_UNREACHABLE)

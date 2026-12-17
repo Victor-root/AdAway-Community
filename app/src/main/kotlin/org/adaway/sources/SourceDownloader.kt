@@ -3,6 +3,7 @@ package org.adaway.sources
 import android.content.Context
 import android.net.ConnectivityManager
 import android.net.NetworkCapabilities
+import android.net.NetworkInfo
 import androidx.core.net.toUri
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
@@ -36,6 +37,13 @@ class SourceDownloader(private val context: Context) {
         val connectivity = context.getSystemService(ConnectivityManager::class.java) ?: return false
         val capabilities = connectivity.getNetworkCapabilities(connectivity.activeNetwork) ?: return false
         return capabilities.hasCapability(NetworkCapabilities.NET_CAPABILITY_INTERNET)
+    }
+
+    /** Whether Android keeps the network from the app, its access being turned off in its settings. */
+    @Suppress("DEPRECATION") // The network information tells it without following the networks.
+    fun isAppBlocked(): Boolean {
+        val connectivity = context.getSystemService(ConnectivityManager::class.java) ?: return false
+        return connectivity.activeNetworkInfo?.detailedState == NetworkInfo.DetailedState.BLOCKED
     }
 
     /**
