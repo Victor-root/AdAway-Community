@@ -132,6 +132,7 @@
     <string name="vpn_status_reconnecting">ponovno povezovanje</string>
     <string name="vpn_status_dns_unreachable">aktiven, strežnik DNS ni dosegljiv</string>
     <string name="vpn_status_dns_fallback">aktiven, uporablja se DNS omrežja</string>
+    <string name="vpn_status_dns_fallback_custom">aktiven, uporabljajo se strežniki DNS po meri</string>
     <string name="vpn_status_app_network_blocked">aktiven, brez dostopa do omrežja</string>
     <string name="vpn_status_stopped">ustavljen</string>
 
@@ -141,8 +142,11 @@
     <string name="home_blocking_waiting_for_network">Čakanje na omrežno povezavo</string>
     <string name="home_blocking_reconnecting">Ponovno povezovanje…</string>
     <string name="home_blocking_dns_unreachable">To omrežje blokira strežnik DNS over HTTPS, zato se nič ne naloži. Izberite drugega v Nastavitve › Strežniki DNS ali zaenkrat uporabite DNS omrežja: ta bo nato videl spletna mesta, ki jih obiščete.</string>
+    <string name="home_blocking_dns_unreachable_custom">To omrežje blokira strežnik DNS over HTTPS, zato se nič ne naloži. Izberite drugega v Nastavitve › Strežniki DNS ali zaenkrat uporabite strežnike DNS po meri: brez šifriranja omogočajo omrežju, da vidi spletna mesta, ki jih obiščete.</string>
     <string name="home_blocking_dns_fallback">To omrežje blokira strežnik DNS over HTTPS: zaenkrat se uporablja DNS omrežja, ki vidi spletna mesta, ki jih obiščete. Strežnik DNS over HTTPS se vrne sam, ko odgovori.</string>
+    <string name="home_blocking_dns_fallback_custom">To omrežje blokira strežnik DNS over HTTPS: zaenkrat se uporabljajo strežniki DNS po meri, ki brez šifriranja omogočajo omrežju, da vidi spletna mesta, ki jih obiščete. Strežnik DNS over HTTPS se vrne sam, ko odgovori.</string>
     <string name="home_use_network_dns">Uporabite DNS omrežja zaenkrat</string>
+    <string name="home_use_custom_dns">Uporabite DNS po meri zaenkrat</string>
     <string name="home_blocking_app_network_blocked">AdAway nima dostopa do omrežja, ker je izklopljen v njegovih nastavitvah Androida.</string>
     <string name="home_open_app_settings">Odprite nastavitve aplikacije</string>
     <string name="home_blocking_consent_required">Potrebno je dovoljenje za VPN: vklopite blokiranje oglasov, da ga podelite.</string>

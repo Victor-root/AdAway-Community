@@ -130,6 +130,7 @@
     <string name="vpn_status_reconnecting">আবার সংযুক্ত হচ্ছে</string>
     <string name="vpn_status_dns_unreachable">সক্রিয়, DNS সার্ভারে পৌঁছানো যাচ্ছে না</string>
     <string name="vpn_status_dns_fallback">সক্রিয়, নেটওয়ার্কের DNS ব্যবহার করা হচ্ছে</string>
+    <string name="vpn_status_dns_fallback_custom">সক্রিয়, কাস্টম DNS ব্যবহার করা হচ্ছে</string>
     <string name="vpn_status_app_network_blocked">সক্রিয়, নেটওয়ার্ক অ্যাক্সেস ছাড়া</string>
     <string name="vpn_status_stopped">বন্ধ</string>
 
@@ -139,8 +140,11 @@
     <string name="home_blocking_waiting_for_network">নেটওয়ার্ক সংযোগের অপেক্ষায়</string>
     <string name="home_blocking_reconnecting">আবার সংযুক্ত হচ্ছে…</string>
     <string name="home_blocking_dns_unreachable">এই নেটওয়ার্ক DNS over HTTPS সার্ভার ব্লক করে, তাই কিছুই লোড হচ্ছে না। পছন্দসমূহ › DNS সার্ভার থেকে অন্য একটি সার্ভার বেছে নিন, অথবা আপাতত নেটওয়ার্কের DNS ব্যবহার করুন: তখন আপনি যেসব সাইট দেখেন সেগুলো সেটি দেখতে পাবে।</string>
+    <string name="home_blocking_dns_unreachable_custom">এই নেটওয়ার্ক DNS over HTTPS সার্ভার ব্লক করে, তাই কিছুই লোড হচ্ছে না। পছন্দসমূহ › DNS সার্ভার থেকে অন্য একটি সার্ভার বেছে নিন, অথবা আপাতত কাস্টম DNS সার্ভার ব্যবহার করুন: এনক্রিপ্ট করা না থাকায় সেগুলো নেটওয়ার্ককে আপনার দেখা সাইটগুলো দেখতে দেয়।</string>
     <string name="home_blocking_dns_fallback">এই নেটওয়ার্ক DNS over HTTPS সার্ভার ব্লক করে: আপাতত নেটওয়ার্কের DNS ব্যবহার করা হচ্ছে এবং আপনি যেসব সাইট দেখেন সেগুলো সেটি দেখতে পায়। DNS over HTTPS সার্ভার সাড়া দেওয়া মাত্র নিজে থেকেই ফিরে আসে।</string>
+    <string name="home_blocking_dns_fallback_custom">এই নেটওয়ার্ক DNS over HTTPS সার্ভার ব্লক করে: আপাতত কাস্টম DNS সার্ভার ব্যবহার করা হচ্ছে এবং এনক্রিপ্ট করা না থাকায় সেগুলো নেটওয়ার্ককে আপনার দেখা সাইটগুলো দেখতে দেয়। DNS over HTTPS সার্ভার সাড়া দেওয়া মাত্র নিজে থেকেই ফিরে আসে।</string>
     <string name="home_use_network_dns">আপাতত নেটওয়ার্কের DNS ব্যবহার করুন</string>
+    <string name="home_use_custom_dns">আপাতত কাস্টম DNS ব্যবহার করুন</string>
     <string name="home_blocking_app_network_blocked">AdAway-এর নেটওয়ার্ক অ্যাক্সেস নেই, কারণ Android সেটিংসে তা বন্ধ করা আছে, তাই কিছুই লোড হচ্ছে না। অ্যাপের সেটিংসে এটি অনুমোদন করুন।</string>
     <string name="home_open_app_settings">অ্যাপের সেটিংস খুলুন</string>
     <string name="home_blocking_consent_required">VPN-এর অনুমতি প্রয়োজন: তা দিতে বিজ্ঞাপন ব্লক করা চালু করুন।</string>

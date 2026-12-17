@@ -64,6 +64,9 @@
     </string-array>
     <string name="pref_vpn_dns_custom">Server DNS khusus</string>
     <string name="pref_vpn_dns_custom_summary">Alamat IP, dipisahkan dengan koma</string>
+    <string name="pref_vpn_dns_custom_doh_summary">Opsional: ditawarkan sebagai pengganti server DNS over HTTPS saat jaringan memblokirnya</string>
+    <string name="pref_vpn_dns_doh_replaced_network">DNS over HTTPS, diblokir di sini: DNS jaringan dipakai untuk sementara</string>
+    <string name="pref_vpn_dns_doh_replaced_custom">DNS over HTTPS, diblokir di sini: server DNS khusus dipakai untuk sementara</string>
     <string name="pref_vpn_dns_custom_invalid">Alamat server DNS tidak valid</string>
     <string name="pref_vpn_doh">Server DNS over HTTPS</string>
     <string name="pref_vpn_doh_custom">Alamat khusus</string>

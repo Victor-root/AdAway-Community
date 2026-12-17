@@ -64,6 +64,9 @@
     </string-array>
     <string name="pref_vpn_dns_custom">Pelayan DNS tersuai</string>
     <string name="pref_vpn_dns_custom_summary">Alamat IP, dipisahkan dengan koma</string>
+    <string name="pref_vpn_dns_custom_doh_summary">Pilihan: ditawarkan sebagai ganti pelayan DNS over HTTPS apabila rangkaian menyekatnya</string>
+    <string name="pref_vpn_dns_doh_replaced_network">DNS over HTTPS, disekat di sini: DNS rangkaian digunakan buat sementara</string>
+    <string name="pref_vpn_dns_doh_replaced_custom">DNS over HTTPS, disekat di sini: pelayan DNS tersuai anda digunakan buat sementara</string>
     <string name="pref_vpn_dns_custom_invalid">Alamat pelayan DNS tidak sah</string>
     <string name="pref_vpn_doh">Pelayan DNS over HTTPS</string>
     <string name="pref_vpn_doh_custom">Alamat tersuai</string>

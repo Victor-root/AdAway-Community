@@ -130,6 +130,7 @@
     <string name="vpn_status_reconnecting">kobler til på nytt</string>
     <string name="vpn_status_dns_unreachable">aktiv, DNS-serveren kan ikke nås</string>
     <string name="vpn_status_dns_fallback">aktiv, bruker nettverkets DNS</string>
+    <string name="vpn_status_dns_fallback_custom">aktiv, bruker egendefinert DNS</string>
     <string name="vpn_status_app_network_blocked">aktiv, uten nettverkstilgang</string>
     <string name="vpn_status_stopped">stoppet</string>
 
@@ -139,8 +140,11 @@
     <string name="home_blocking_waiting_for_network">Venter på nettverkstilkobling</string>
     <string name="home_blocking_reconnecting">Kobler til på nytt …</string>
     <string name="home_blocking_dns_unreachable">Dette nettverket blokkerer DNS over HTTPS-serveren, så ingenting lastes. Velg en annen server i Innstillinger › DNS-servere, eller bruk nettverkets DNS inntil videre: da ser den nettstedene du besøker.</string>
+    <string name="home_blocking_dns_unreachable_custom">Dette nettverket blokkerer DNS over HTTPS-serveren, så ingenting lastes. Velg en annen server i Innstillinger › DNS-servere, eller bruk de egendefinerte DNS-serverne dine inntil videre: ukrypterte lar de nettverket se nettstedene du besøker.</string>
     <string name="home_blocking_dns_fallback">Dette nettverket blokkerer DNS over HTTPS-serveren: nettverkets DNS brukes inntil videre og ser nettstedene du besøker. DNS over HTTPS-serveren kommer tilbake av seg selv så snart den svarer.</string>
+    <string name="home_blocking_dns_fallback_custom">Dette nettverket blokkerer DNS over HTTPS-serveren: de egendefinerte DNS-serverne dine brukes inntil videre og lar, ukrypterte, nettverket se nettstedene du besøker. DNS over HTTPS-serveren kommer tilbake av seg selv så snart den svarer.</string>
     <string name="home_use_network_dns">Bruk nettverkets DNS inntil videre</string>
+    <string name="home_use_custom_dns">Bruk egendefinert DNS inntil videre</string>
     <string name="home_blocking_app_network_blocked">AdAway har ikke nettverkstilgang fordi den er slått av i Android-innstillingene, så ingenting lastes. Tillat det i appens innstillinger.</string>
     <string name="home_open_app_settings">Åpne appinnstillingene</string>
     <string name="home_blocking_consent_required">VPN-tillatelse trengs: slå på annonseblokkering for å gi den.</string>

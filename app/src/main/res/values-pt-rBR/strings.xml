@@ -130,6 +130,7 @@
     <string name="vpn_status_reconnecting">reconectando</string>
     <string name="vpn_status_dns_unreachable">ativa, servidor DNS inacessível</string>
     <string name="vpn_status_dns_fallback">ativa, usando o DNS da rede</string>
+    <string name="vpn_status_dns_fallback_custom">ativa, usando o DNS personalizado</string>
     <string name="vpn_status_app_network_blocked">ativa, sem acesso à rede</string>
     <string name="vpn_status_stopped">parada</string>
 
@@ -139,8 +140,11 @@
     <string name="home_blocking_waiting_for_network">Aguardando uma conexão de rede</string>
     <string name="home_blocking_reconnecting">Reconectando…</string>
     <string name="home_blocking_dns_unreachable">Esta rede bloqueia o servidor DNS over HTTPS, por isso nada carrega. Escolha outro servidor em Preferências › Servidores DNS ou use o DNS da rede por enquanto: ele passará a ver os sites que você visita.</string>
+    <string name="home_blocking_dns_unreachable_custom">Esta rede bloqueia o servidor DNS over HTTPS, por isso nada carrega. Escolha outro servidor em Preferências › Servidores DNS ou use por enquanto seus servidores DNS personalizados: sem criptografia, eles deixam a rede ver os sites que você visita.</string>
     <string name="home_blocking_dns_fallback">Esta rede bloqueia o servidor DNS over HTTPS: o DNS da rede é usado por enquanto e vê os sites que você visita. O servidor DNS over HTTPS volta sozinho assim que responder.</string>
+    <string name="home_blocking_dns_fallback_custom">Esta rede bloqueia o servidor DNS over HTTPS: seus servidores DNS personalizados são usados por enquanto e, sem criptografia, deixam a rede ver os sites que você visita. O servidor DNS over HTTPS volta sozinho assim que responder.</string>
     <string name="home_use_network_dns">Usar o DNS da rede por enquanto</string>
+    <string name="home_use_custom_dns">Usar o DNS personalizado por enquanto</string>
     <string name="home_blocking_app_network_blocked">O AdAway não tem acesso à rede porque está desativado nas configurações do Android, então nada carrega. Permita o acesso nas configurações do app.</string>
     <string name="home_open_app_settings">Abrir as configurações do app</string>
     <string name="home_blocking_consent_required">Permissão de VPN necessária: ative o bloqueio de anúncios para concedê-la.</string>

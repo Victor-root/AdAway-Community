@@ -64,6 +64,9 @@
     </string-array>
     <string name="pref_vpn_dns_custom">Własne serwery DNS</string>
     <string name="pref_vpn_dns_custom_summary">Adresy IP oddzielone przecinkami</string>
+    <string name="pref_vpn_dns_custom_doh_summary">Opcjonalnie: oferowane zamiast serwera DNS over HTTPS, gdy sieć go blokuje</string>
+    <string name="pref_vpn_dns_doh_replaced_network">DNS over HTTPS, zablokowany tutaj: na razie używany jest DNS sieci</string>
+    <string name="pref_vpn_dns_doh_replaced_custom">DNS over HTTPS, zablokowany tutaj: na razie używane są własne serwery DNS</string>
     <string name="pref_vpn_dns_custom_invalid">Nieprawidłowy adres serwera DNS</string>
     <string name="pref_vpn_doh">Serwer DNS over HTTPS</string>
     <string name="pref_vpn_doh_custom">Własny adres</string>

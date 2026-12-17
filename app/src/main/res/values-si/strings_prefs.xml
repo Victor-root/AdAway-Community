@@ -64,6 +64,9 @@
     </string-array>
     <string name="pref_vpn_dns_custom">අභිරුචි DNS සේවාදායක</string>
     <string name="pref_vpn_dns_custom_summary">IP ලිපින, කොමාවලින් වෙන් කර</string>
+    <string name="pref_vpn_dns_custom_doh_summary">අත්‍යවශ්‍ය නොවේ: ජාලයක් DNS over HTTPS සේවාදායකය අවහිර කළ විට එහි වෙනුවට යෝජනා කෙරේ</string>
+    <string name="pref_vpn_dns_doh_replaced_network">DNS over HTTPS, මෙහි අවහිරයි: දැනට ජාලයේ DNS භාවිත කෙරේ</string>
+    <string name="pref_vpn_dns_doh_replaced_custom">DNS over HTTPS, මෙහි අවහිරයි: දැනට අභිරුචි DNS සේවාදායක භාවිත කෙරේ</string>
     <string name="pref_vpn_dns_custom_invalid">DNS සේවාදායක ලිපිනය වලංගු නොවේ</string>
     <string name="pref_vpn_doh">DNS over HTTPS සේවාදායකය</string>
     <string name="pref_vpn_doh_custom">අභිරුචි ලිපිනය</string>

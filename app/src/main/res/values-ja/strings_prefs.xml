@@ -64,6 +64,9 @@
     </string-array>
     <string name="pref_vpn_dns_custom">カスタムDNSサーバー</string>
     <string name="pref_vpn_dns_custom_summary">IPアドレスをカンマで区切って入力</string>
+    <string name="pref_vpn_dns_custom_doh_summary">任意：ネットワークがDNS over HTTPSサーバーをブロックした場合に、その代わりとして提案されます</string>
+    <string name="pref_vpn_dns_doh_replaced_network">DNS over HTTPS、ここではブロック中：当面はネットワークのDNSを使用中</string>
+    <string name="pref_vpn_dns_doh_replaced_custom">DNS over HTTPS、ここではブロック中：当面はカスタムDNSサーバーを使用中</string>
     <string name="pref_vpn_dns_custom_invalid">DNSサーバーのアドレスが正しくありません</string>
     <string name="pref_vpn_doh">DNS over HTTPSサーバー</string>
     <string name="pref_vpn_doh_custom">カスタムアドレス</string>

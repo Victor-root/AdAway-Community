@@ -131,6 +131,7 @@
     <string name="vpn_status_reconnecting">es torna a connectar</string>
     <string name="vpn_status_dns_unreachable">activa, servidor DNS inaccessible</string>
     <string name="vpn_status_dns_fallback">activa, s’utilitza el DNS de la xarxa</string>
+    <string name="vpn_status_dns_fallback_custom">activa, s’utilitzen els DNS personalitzats</string>
     <string name="vpn_status_app_network_blocked">activa, sense accés a la xarxa</string>
     <string name="vpn_status_stopped">aturada</string>
 
@@ -140,8 +141,11 @@
     <string name="home_blocking_waiting_for_network">S’està esperant una connexió de xarxa</string>
     <string name="home_blocking_reconnecting">Es torna a connectar…</string>
     <string name="home_blocking_dns_unreachable">Aquesta xarxa bloqueja el servidor DNS over HTTPS, així que no es carrega res. Tria’n un altre a Preferències › Servidors DNS, o utilitza el DNS de la xarxa de moment: llavors veurà els llocs que visites.</string>
+    <string name="home_blocking_dns_unreachable_custom">Aquesta xarxa bloqueja el servidor DNS over HTTPS, així que no es carrega res. Es pot triar un altre servidor a Preferències › Servidors DNS, o utilitzar de moment els servidors DNS personalitzats: sense xifrar, deixen que la xarxa vegi els llocs que es visiten.</string>
     <string name="home_blocking_dns_fallback">Aquesta xarxa bloqueja el servidor DNS over HTTPS: de moment s’utilitza el DNS de la xarxa, que veu els llocs que visites. El servidor DNS over HTTPS torna tot sol tan bon punt respon.</string>
+    <string name="home_blocking_dns_fallback_custom">Aquesta xarxa bloqueja el servidor DNS over HTTPS: de moment s’utilitzen els servidors DNS personalitzats i, sense xifrar, deixen que la xarxa vegi els llocs que es visiten. El servidor DNS over HTTPS torna tot sol tan bon punt respon.</string>
     <string name="home_use_network_dns">Utilitza el DNS de la xarxa de moment</string>
+    <string name="home_use_custom_dns">Utilitzar els DNS personalitzats de moment</string>
     <string name="home_blocking_app_network_blocked">AdAway no té accés a la xarxa perquè està desactivat als paràmetres d’Android, de manera que no es carrega res. Permeteu-lo als paràmetres de l’aplicació.</string>
     <string name="home_open_app_settings">Obre els paràmetres de l’aplicació</string>
     <string name="home_blocking_consent_required">Cal el permís de VPN: activa el bloqueig d’anuncis per concedir-lo.</string>

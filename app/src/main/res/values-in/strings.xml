@@ -129,6 +129,7 @@
     <string name="vpn_status_reconnecting">menyambung ulang</string>
     <string name="vpn_status_dns_unreachable">aktif, server DNS tidak dapat dijangkau</string>
     <string name="vpn_status_dns_fallback">aktif, memakai DNS jaringan</string>
+    <string name="vpn_status_dns_fallback_custom">aktif, memakai DNS khusus</string>
     <string name="vpn_status_app_network_blocked">aktif, tanpa akses jaringan</string>
     <string name="vpn_status_stopped">berhenti</string>
 
@@ -138,8 +139,11 @@
     <string name="home_blocking_waiting_for_network">Menunggu koneksi jaringan</string>
     <string name="home_blocking_reconnecting">Menyambung ulang…</string>
     <string name="home_blocking_dns_unreachable">Jaringan ini memblokir server DNS over HTTPS, sehingga tidak ada yang termuat. Pilih server lain di Preferensi › Server DNS, atau gunakan DNS jaringan untuk sementara: DNS tersebut akan melihat situs yang dikunjungi.</string>
+    <string name="home_blocking_dns_unreachable_custom">Jaringan ini memblokir server DNS over HTTPS, sehingga tidak ada yang termuat. Pilih server lain di Preferensi › Server DNS, atau gunakan server DNS khusus untuk sementara: karena tidak terenkripsi, jaringan dapat melihat situs yang dikunjungi.</string>
     <string name="home_blocking_dns_fallback">Jaringan ini memblokir server DNS over HTTPS: DNS jaringan dipakai untuk sementara dan dapat melihat situs yang dikunjungi. Server DNS over HTTPS akan kembali sendiri begitu merespons.</string>
+    <string name="home_blocking_dns_fallback_custom">Jaringan ini memblokir server DNS over HTTPS: server DNS khusus dipakai untuk sementara dan, karena tidak terenkripsi, jaringan dapat melihat situs yang dikunjungi. Server DNS over HTTPS akan kembali sendiri begitu merespons.</string>
     <string name="home_use_network_dns">Gunakan DNS jaringan untuk sementara</string>
+    <string name="home_use_custom_dns">Gunakan DNS khusus untuk sementara</string>
     <string name="home_blocking_app_network_blocked">AdAway tidak memiliki akses jaringan karena dinonaktifkan di pengaturan Android-nya, sehingga tidak ada yang dimuat. Izinkan di pengaturan aplikasi.</string>
     <string name="home_open_app_settings">Buka pengaturan aplikasi</string>
     <string name="home_blocking_consent_required">Izin VPN diperlukan: aktifkan pemblokiran iklan untuk memberikannya.</string>

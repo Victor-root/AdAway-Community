@@ -130,6 +130,7 @@
     <string name="vpn_status_reconnecting">qayta ulanmoqda</string>
     <string name="vpn_status_dns_unreachable">faol, DNS serverga ulanib boʻlmayapti</string>
     <string name="vpn_status_dns_fallback">faol, tarmoqning DNS serveri ishlatilmoqda</string>
+    <string name="vpn_status_dns_fallback_custom">faol, maxsus DNS serverlar ishlatilmoqda</string>
     <string name="vpn_status_app_network_blocked">faol, tarmoqqa kirishsiz</string>
     <string name="vpn_status_stopped">toʻxtatilgan</string>
 
@@ -139,8 +140,11 @@
     <string name="home_blocking_waiting_for_network">Tarmoq ulanishi kutilmoqda</string>
     <string name="home_blocking_reconnecting">Qayta ulanmoqda…</string>
     <string name="home_blocking_dns_unreachable">Bu tarmoq DNS over HTTPS serverini bloklaydi, shuning uchun hech narsa yuklanmaydi. Sozlamalar › DNS serverlar boʻlimida boshqasini tanlang yoki hozircha tarmoqning DNS serveridan foydalaning: u siz kirgan saytlarni koʻradi.</string>
+    <string name="home_blocking_dns_unreachable_custom">Bu tarmoq DNS over HTTPS serverini bloklaydi, shuning uchun hech narsa yuklanmaydi. Sozlamalar › DNS serverlar boʻlimida boshqasini tanlang yoki hozircha maxsus DNS serverlardan foydalaning: shifrlanmagani uchun ular tarmoqqa siz kirgan saytlarni koʻrishga imkon beradi.</string>
     <string name="home_blocking_dns_fallback">Bu tarmoq DNS over HTTPS serverini bloklaydi: hozircha tarmoqning DNS serveri ishlatilmoqda va u siz kirgan saytlarni koʻradi. DNS over HTTPS serveri javob bergan zahoti oʻzi qaytadi.</string>
+    <string name="home_blocking_dns_fallback_custom">Bu tarmoq DNS over HTTPS serverini bloklaydi: hozircha maxsus DNS serverlar ishlatilmoqda va shifrlanmagani uchun ular tarmoqqa siz kirgan saytlarni koʻrishga imkon beradi. DNS over HTTPS serveri javob bergan zahoti oʻzi qaytadi.</string>
     <string name="home_use_network_dns">Hozircha tarmoqning DNS serveridan foydalanish</string>
+    <string name="home_use_custom_dns">Hozircha maxsus DNS serverlardan foydalanish</string>
     <string name="home_blocking_app_network_blocked">AdAway uchun tarmoqqa kirish uning Android sozlamalarida oʻchirilgan.</string>
     <string name="home_open_app_settings">Ilova sozlamalarini ochish</string>
     <string name="home_blocking_consent_required">VPN uchun ruxsat kerak: uni berish uchun reklama bloklashni yoqing.</string>

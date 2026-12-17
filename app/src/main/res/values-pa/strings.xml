@@ -130,6 +130,7 @@
     <string name="vpn_status_reconnecting">ਮੁੜ ਕਨੈਕਟ ਹੋ ਰਿਹਾ ਹੈ</string>
     <string name="vpn_status_dns_unreachable">ਸਰਗਰਮ, DNS ਸਰਵਰ ਤੱਕ ਪਹੁੰਚ ਨਹੀਂ ਹੋ ਰਹੀ</string>
     <string name="vpn_status_dns_fallback">ਸਰਗਰਮ, ਨੈੱਟਵਰਕ ਦਾ DNS ਵਰਤਿਆ ਜਾ ਰਿਹਾ ਹੈ</string>
+    <string name="vpn_status_dns_fallback_custom">ਸਰਗਰਮ, ਕਸਟਮ DNS ਵਰਤਿਆ ਜਾ ਰਿਹਾ ਹੈ</string>
     <string name="vpn_status_app_network_blocked">ਸਰਗਰਮ, ਨੈੱਟਵਰਕ ਪਹੁੰਚ ਤੋਂ ਬਿਨਾਂ</string>
     <string name="vpn_status_stopped">ਰੁਕਿਆ ਹੋਇਆ</string>
 
@@ -139,8 +140,11 @@
     <string name="home_blocking_waiting_for_network">ਨੈੱਟਵਰਕ ਕਨੈਕਸ਼ਨ ਦੀ ਉਡੀਕ ਹੈ</string>
     <string name="home_blocking_reconnecting">ਮੁੜ ਕਨੈਕਟ ਹੋ ਰਿਹਾ ਹੈ…</string>
     <string name="home_blocking_dns_unreachable">ਇਹ ਨੈੱਟਵਰਕ DNS over HTTPS ਸਰਵਰ ਨੂੰ ਬਲਾਕ ਕਰਦਾ ਹੈ, ਇਸ ਲਈ ਕੁਝ ਵੀ ਲੋਡ ਨਹੀਂ ਹੁੰਦਾ: ਤਰਜੀਹਾਂ › DNS ਸਰਵਰ ਵਿੱਚ ਕੋਈ ਹੋਰ ਚੁਣੋ, ਜਾਂ ਹਾਲ ਦੀ ਘੜੀ ਨੈੱਟਵਰਕ ਦਾ DNS ਵਰਤੋ। ਫਿਰ ਉਹ ਤੁਹਾਡੀਆਂ ਵੇਖੀਆਂ ਸਾਈਟਾਂ ਵੇਖ ਸਕੇਗਾ।</string>
+    <string name="home_blocking_dns_unreachable_custom">ਇਹ ਨੈੱਟਵਰਕ DNS over HTTPS ਸਰਵਰ ਨੂੰ ਬਲਾਕ ਕਰਦਾ ਹੈ, ਇਸ ਲਈ ਕੁਝ ਵੀ ਲੋਡ ਨਹੀਂ ਹੁੰਦਾ: ਤਰਜੀਹਾਂ › DNS ਸਰਵਰ ਵਿੱਚ ਕੋਈ ਹੋਰ ਚੁਣੋ, ਜਾਂ ਹਾਲ ਦੀ ਘੜੀ ਆਪਣੇ ਕਸਟਮ DNS ਸਰਵਰ ਵਰਤੋ। ਇਨਕ੍ਰਿਪਟ ਨਾ ਹੋਣ ਕਰਕੇ ਉਹ ਨੈੱਟਵਰਕ ਨੂੰ ਤੁਹਾਡੀਆਂ ਵੇਖੀਆਂ ਸਾਈਟਾਂ ਵੇਖਣ ਦਿੰਦੇ ਹਨ।</string>
     <string name="home_blocking_dns_fallback">ਇਹ ਨੈੱਟਵਰਕ DNS over HTTPS ਸਰਵਰ ਨੂੰ ਬਲਾਕ ਕਰਦਾ ਹੈ: ਹਾਲ ਦੀ ਘੜੀ ਨੈੱਟਵਰਕ ਦਾ DNS ਵਰਤਿਆ ਜਾ ਰਿਹਾ ਹੈ ਅਤੇ ਉਹ ਤੁਹਾਡੀਆਂ ਵੇਖੀਆਂ ਸਾਈਟਾਂ ਵੇਖ ਸਕਦਾ ਹੈ। DNS over HTTPS ਸਰਵਰ ਦੇ ਜਵਾਬ ਦਿੰਦੇ ਹੀ ਉਹ ਆਪਣੇ ਆਪ ਵਾਪਸ ਆ ਜਾਂਦਾ ਹੈ।</string>
+    <string name="home_blocking_dns_fallback_custom">ਇਹ ਨੈੱਟਵਰਕ DNS over HTTPS ਸਰਵਰ ਨੂੰ ਬਲਾਕ ਕਰਦਾ ਹੈ: ਹਾਲ ਦੀ ਘੜੀ ਤੁਹਾਡੇ ਕਸਟਮ DNS ਸਰਵਰ ਵਰਤੇ ਜਾ ਰਹੇ ਹਨ ਅਤੇ ਇਨਕ੍ਰਿਪਟ ਨਾ ਹੋਣ ਕਰਕੇ ਉਹ ਨੈੱਟਵਰਕ ਨੂੰ ਤੁਹਾਡੀਆਂ ਵੇਖੀਆਂ ਸਾਈਟਾਂ ਵੇਖਣ ਦਿੰਦੇ ਹਨ। DNS over HTTPS ਸਰਵਰ ਦੇ ਜਵਾਬ ਦਿੰਦੇ ਹੀ ਉਹ ਆਪਣੇ ਆਪ ਵਾਪਸ ਆ ਜਾਂਦਾ ਹੈ।</string>
     <string name="home_use_network_dns">ਹਾਲ ਦੀ ਘੜੀ ਨੈੱਟਵਰਕ ਦਾ DNS ਵਰਤੋ</string>
+    <string name="home_use_custom_dns">ਹਾਲ ਦੀ ਘੜੀ ਕਸਟਮ DNS ਵਰਤੋ</string>
     <string name="home_blocking_app_network_blocked">AdAway ਕੋਲ ਨੈੱਟਵਰਕ ਪਹੁੰਚ ਨਹੀਂ ਹੈ, ਕਿਉਂਕਿ ਇਹ ਇਸ ਦੀਆਂ Android ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਬੰਦ ਹੈ, ਇਸ ਲਈ ਕੁਝ ਵੀ ਲੋਡ ਨਹੀਂ ਹੁੰਦਾ। ਐਪ ਦੀਆਂ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਇਸ ਨੂੰ ਇਜਾਜ਼ਤ ਦਿਓ।</string>
     <string name="home_open_app_settings">ਐਪ ਦੀਆਂ ਸੈਟਿੰਗਾਂ ਖੋਲ੍ਹੋ</string>
     <string name="home_blocking_consent_required">VPN ਦੀ ਇਜਾਜ਼ਤ ਲੋੜੀਂਦੀ ਹੈ: ਇਹ ਦੇਣ ਲਈ ਇਸ਼ਤਿਹਾਰ ਬਲਾਕ ਕਰਨਾ ਚਾਲੂ ਕਰੋ।</string>

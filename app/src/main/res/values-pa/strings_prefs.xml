@@ -64,6 +64,9 @@
     </string-array>
     <string name="pref_vpn_dns_custom">ਕਸਟਮ DNS ਸਰਵਰ</string>
     <string name="pref_vpn_dns_custom_summary">ਕੌਮਿਆਂ ਨਾਲ ਵੱਖ ਕੀਤੇ IP ਪਤੇ</string>
+    <string name="pref_vpn_dns_custom_doh_summary">ਵਿਕਲਪਿਕ: ਨੈੱਟਵਰਕ ਵੱਲੋਂ DNS over HTTPS ਸਰਵਰ ਬਲਾਕ ਕਰਨ ਉੱਤੇ ਉਸ ਦੀ ਥਾਂ ਪੇਸ਼ ਕੀਤੇ ਜਾਂਦੇ ਹਨ</string>
+    <string name="pref_vpn_dns_doh_replaced_network">DNS over HTTPS, ਇੱਥੇ ਬਲਾਕ ਹੈ: ਹਾਲ ਦੀ ਘੜੀ ਨੈੱਟਵਰਕ ਦਾ DNS ਵਰਤਿਆ ਜਾ ਰਿਹਾ ਹੈ</string>
+    <string name="pref_vpn_dns_doh_replaced_custom">DNS over HTTPS, ਇੱਥੇ ਬਲਾਕ ਹੈ: ਹਾਲ ਦੀ ਘੜੀ ਤੁਹਾਡੇ ਕਸਟਮ DNS ਸਰਵਰ ਵਰਤੇ ਜਾ ਰਹੇ ਹਨ</string>
     <string name="pref_vpn_dns_custom_invalid">DNS ਸਰਵਰ ਦਾ ਪਤਾ ਅਵੈਧ ਹੈ</string>
     <string name="pref_vpn_doh">DNS over HTTPS ਸਰਵਰ</string>
     <string name="pref_vpn_doh_custom">ਕਸਟਮ ਪਤਾ</string>

@@ -64,6 +64,9 @@
     </string-array>
     <string name="pref_vpn_dns_custom">Omat DNS-palvelimet</string>
     <string name="pref_vpn_dns_custom_summary">IP-osoitteet pilkuilla erotettuina</string>
+    <string name="pref_vpn_dns_custom_doh_summary">Valinnainen: tarjotaan DNS over HTTPS -palvelimen tilalle, kun verkko estää sen</string>
+    <string name="pref_vpn_dns_doh_replaced_network">DNS over HTTPS, estetty täällä: toistaiseksi käytetään verkon DNS:ää</string>
+    <string name="pref_vpn_dns_doh_replaced_custom">DNS over HTTPS, estetty täällä: toistaiseksi käytetään omia DNS-palvelimia</string>
     <string name="pref_vpn_dns_custom_invalid">Virheellinen DNS-palvelimen osoite</string>
     <string name="pref_vpn_doh">DNS over HTTPS -palvelin</string>
     <string name="pref_vpn_doh_custom">Oma osoite</string>

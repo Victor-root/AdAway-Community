@@ -64,6 +64,9 @@
     </string-array>
     <string name="pref_vpn_dns_custom">خوادم DNS مخصّصة</string>
     <string name="pref_vpn_dns_custom_summary">عناوين IP مفصولة بفواصل</string>
+    <string name="pref_vpn_dns_custom_doh_summary">اختياري: يُعرض بدلًا من خادم DNS عبر HTTPS عندما تحظره الشبكة</string>
+    <string name="pref_vpn_dns_doh_replaced_network">DNS عبر HTTPS، محظور هنا: يُستخدم DNS الشبكة في الوقت الحالي</string>
+    <string name="pref_vpn_dns_doh_replaced_custom">DNS عبر HTTPS، محظور هنا: تُستخدم خوادم DNS المخصّصة في الوقت الحالي</string>
     <string name="pref_vpn_dns_custom_invalid">عنوان خادم DNS غير صالح</string>
     <string name="pref_vpn_doh">خادم DNS عبر HTTPS</string>
     <string name="pref_vpn_doh_custom">عنوان مخصّص</string>

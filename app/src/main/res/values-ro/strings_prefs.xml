@@ -64,6 +64,9 @@
     </string-array>
     <string name="pref_vpn_dns_custom">Servere DNS personalizate</string>
     <string name="pref_vpn_dns_custom_summary">Adrese IP, separate prin virgule</string>
+    <string name="pref_vpn_dns_custom_doh_summary">Opțional: propuse în locul serverului DNS over HTTPS când o rețea îl blochează</string>
+    <string name="pref_vpn_dns_doh_replaced_network">DNS over HTTPS, blocat aici: deocamdată se folosește DNS-ul rețelei</string>
+    <string name="pref_vpn_dns_doh_replaced_custom">DNS over HTTPS, blocat aici: deocamdată se folosesc serverele DNS personalizate</string>
     <string name="pref_vpn_dns_custom_invalid">Adresă de server DNS nevalidă</string>
     <string name="pref_vpn_doh">Server DNS over HTTPS</string>
     <string name="pref_vpn_doh_custom">Adresă personalizată</string>

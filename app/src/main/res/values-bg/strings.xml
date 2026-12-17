@@ -130,6 +130,7 @@
     <string name="vpn_status_reconnecting">свързва се отново</string>
     <string name="vpn_status_dns_unreachable">активен, DNS сървърът е недостъпен</string>
     <string name="vpn_status_dns_fallback">активен, използва се DNS на мрежата</string>
+    <string name="vpn_status_dns_fallback_custom">активен, използва се собственият DNS</string>
     <string name="vpn_status_app_network_blocked">активен, без достъп до мрежата</string>
     <string name="vpn_status_stopped">спрян</string>
 
@@ -139,8 +140,11 @@
     <string name="home_blocking_waiting_for_network">Изчакване на мрежова връзка</string>
     <string name="home_blocking_reconnecting">Повторно свързване…</string>
     <string name="home_blocking_dns_unreachable">Тази мрежа блокира сървъра за DNS over HTTPS, затова нищо не се зарежда. Изберете друг сървър от Настройки › DNS сървъри или засега използвайте DNS на мрежата: тогава той ще вижда сайтовете, които посещавате.</string>
+    <string name="home_blocking_dns_unreachable_custom">Тази мрежа блокира сървъра за DNS over HTTPS, затова нищо не се зарежда. Изберете друг сървър от Настройки › DNS сървъри или засега използвайте собствените DNS сървъри: некриптирани, те позволяват на мрежата да вижда сайтовете, които посещавате.</string>
     <string name="home_blocking_dns_fallback">Тази мрежа блокира сървъра за DNS over HTTPS: засега се използва DNS на мрежата, който вижда сайтовете, които посещавате. Сървърът за DNS over HTTPS се връща сам, щом отговори.</string>
+    <string name="home_blocking_dns_fallback_custom">Тази мрежа блокира сървъра за DNS over HTTPS: засега се използват собствените DNS сървъри и, некриптирани, те позволяват на мрежата да вижда сайтовете, които посещавате. Сървърът за DNS over HTTPS се връща сам, щом отговори.</string>
     <string name="home_use_network_dns">Използване на DNS на мрежата засега</string>
+    <string name="home_use_custom_dns">Използване на собствен DNS засега</string>
     <string name="home_blocking_app_network_blocked">AdAway няма достъп до мрежата, защото той е изключен в настройките на Android, затова нищо не се зарежда. Разрешете го в настройките на приложението.</string>
     <string name="home_open_app_settings">Отваряне на настройките на приложението</string>
     <string name="home_blocking_consent_required">Нужно е разрешение за VPN: включете блокирането на реклами, за да го дадете.</string>

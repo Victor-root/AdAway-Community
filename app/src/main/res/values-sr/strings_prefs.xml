@@ -64,6 +64,9 @@
     </string-array>
     <string name="pref_vpn_dns_custom">Прилагођени DNS сервери</string>
     <string name="pref_vpn_dns_custom_summary">IP адресе, раздвојене зарезима</string>
+    <string name="pref_vpn_dns_custom_doh_summary">Опционо: нуде се уместо DNS over HTTPS сервера када га мрежа блокира</string>
+    <string name="pref_vpn_dns_doh_replaced_network">DNS over HTTPS, овде блокиран: за сада се користи DNS мреже</string>
+    <string name="pref_vpn_dns_doh_replaced_custom">DNS over HTTPS, овде блокиран: за сада се користе прилагођени DNS сервери</string>
     <string name="pref_vpn_dns_custom_invalid">Неисправна адреса DNS сервера</string>
     <string name="pref_vpn_doh">DNS over HTTPS сервер</string>
     <string name="pref_vpn_doh_custom">Прилагођена адреса</string>

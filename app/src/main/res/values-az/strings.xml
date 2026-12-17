@@ -130,6 +130,7 @@
     <string name="vpn_status_reconnecting">yenidən qoşulur</string>
     <string name="vpn_status_dns_unreachable">aktiv, DNS serveri əlçatan deyil</string>
     <string name="vpn_status_dns_fallback">aktiv, şəbəkənin DNS-i istifadə olunur</string>
+    <string name="vpn_status_dns_fallback_custom">aktiv, fərdi DNS istifadə olunur</string>
     <string name="vpn_status_app_network_blocked">aktiv, şəbəkə girişi olmadan</string>
     <string name="vpn_status_stopped">dayandırılıb</string>
 
@@ -139,8 +140,11 @@
     <string name="home_blocking_waiting_for_network">Şəbəkə bağlantısı gözlənilir</string>
     <string name="home_blocking_reconnecting">Yenidən qoşulur…</string>
     <string name="home_blocking_dns_unreachable">Bu şəbəkə DNS over HTTPS serverini bloklayır, ona görə heç nə yüklənmir. Tənzimləmələr › DNS serverləri bölməsində başqa server seçin və ya hələlik şəbəkənin DNS-indən istifadə edin: bu halda o, ziyarət etdiyiniz saytları görəcək.</string>
+    <string name="home_blocking_dns_unreachable_custom">Bu şəbəkə DNS over HTTPS serverini bloklayır, ona görə heç nə yüklənmir. Tənzimləmələr › DNS serverləri bölməsində başqa server seçin və ya hələlik fərdi DNS serverlərindən istifadə edin: şifrələnmədiyi üçün onlar şəbəkəyə ziyarət etdiyiniz saytları göstərir.</string>
     <string name="home_blocking_dns_fallback">Bu şəbəkə DNS over HTTPS serverini bloklayır: hələlik şəbəkənin DNS-i istifadə olunur və o, ziyarət etdiyiniz saytları görür. DNS over HTTPS serveri cavab verən kimi özü geri qayıdır.</string>
+    <string name="home_blocking_dns_fallback_custom">Bu şəbəkə DNS over HTTPS serverini bloklayır: hələlik fərdi DNS serverləri istifadə olunur və onlar şifrələnmədiyi üçün şəbəkəyə ziyarət etdiyiniz saytları göstərir. DNS over HTTPS serveri cavab verən kimi özü geri qayıdır.</string>
     <string name="home_use_network_dns">Hələlik şəbəkənin DNS-indən istifadə edin</string>
+    <string name="home_use_custom_dns">Hələlik fərdi DNS-dən istifadə edin</string>
     <string name="home_blocking_app_network_blocked">AdAway-in şəbəkəyə girişi yoxdur, çünki Android ayarlarında söndürülüb və heç nə yüklənmir. Tətbiqin ayarlarında icazə verin.</string>
     <string name="home_open_app_settings">Tətbiq ayarlarını açın</string>
     <string name="home_blocking_consent_required">VPN icazəsi lazımdır: onu vermək üçün reklam bloklamanı aktiv edin.</string>

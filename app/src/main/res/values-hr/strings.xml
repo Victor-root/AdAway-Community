@@ -131,6 +131,7 @@
     <string name="vpn_status_reconnecting">ponovno povezivanje</string>
     <string name="vpn_status_dns_unreachable">aktivan, DNS poslužitelj nije dostupan</string>
     <string name="vpn_status_dns_fallback">aktivan, koristi se DNS mreže</string>
+    <string name="vpn_status_dns_fallback_custom">aktivan, koristi se prilagođeni DNS</string>
     <string name="vpn_status_app_network_blocked">aktivan, bez pristupa mreži</string>
     <string name="vpn_status_stopped">zaustavljen</string>
 
@@ -140,8 +141,11 @@
     <string name="home_blocking_waiting_for_network">Čekanje mrežne veze</string>
     <string name="home_blocking_reconnecting">Ponovno povezivanje…</string>
     <string name="home_blocking_dns_unreachable">Ova mreža blokira poslužitelj za DNS over HTTPS pa se ništa ne učitava. Odaberite drugi poslužitelj u odjeljku Postavke › DNS poslužitelji ili za sada koristite DNS mreže: tada će on vidjeti web-stranice koje posjećujete.</string>
+    <string name="home_blocking_dns_unreachable_custom">Ova mreža blokira poslužitelj za DNS over HTTPS pa se ništa ne učitava. Odaberite drugi poslužitelj u odjeljku Postavke › DNS poslužitelji ili za sada koristite prilagođene DNS poslužitelje: budući da nisu šifrirani, mreža će vidjeti web-stranice koje posjećujete.</string>
     <string name="home_blocking_dns_fallback">Ova mreža blokira poslužitelj za DNS over HTTPS: za sada se koristi DNS mreže koji vidi web-stranice koje posjećujete. Poslužitelj za DNS over HTTPS vraća se sam čim odgovori.</string>
+    <string name="home_blocking_dns_fallback_custom">Ova mreža blokira poslužitelj za DNS over HTTPS: za sada se koriste prilagođeni DNS poslužitelji koji, budući da nisu šifrirani, mreži omogućuju da vidi web-stranice koje posjećujete. Poslužitelj za DNS over HTTPS vraća se sam čim odgovori.</string>
     <string name="home_use_network_dns">Za sada koristite DNS mreže</string>
+    <string name="home_use_custom_dns">Za sada koristite prilagođeni DNS</string>
     <string name="home_blocking_app_network_blocked">AdAway nema pristup mreži jer je isključen u svojim Android postavkama, pa se ništa ne učitava. Dopustite mu to u postavkama aplikacije.</string>
     <string name="home_open_app_settings">Otvorite postavke aplikacije</string>
     <string name="home_blocking_consent_required">Potrebno je dopuštenje za VPN: uključite blokiranje oglasa da biste ga odobrili.</string>

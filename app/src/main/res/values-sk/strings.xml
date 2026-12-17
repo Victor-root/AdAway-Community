@@ -132,6 +132,7 @@
     <string name="vpn_status_reconnecting">pripája sa znova</string>
     <string name="vpn_status_dns_unreachable">aktívna, server DNS je nedostupný</string>
     <string name="vpn_status_dns_fallback">aktívna, používa sa DNS siete</string>
+    <string name="vpn_status_dns_fallback_custom">aktívna, používajú sa vlastné servery DNS</string>
     <string name="vpn_status_app_network_blocked">aktívna, bez prístupu k sieti</string>
     <string name="vpn_status_stopped">zastavená</string>
 
@@ -141,8 +142,11 @@
     <string name="home_blocking_waiting_for_network">Čaká sa na pripojenie k sieti</string>
     <string name="home_blocking_reconnecting">Pripája sa znova…</string>
     <string name="home_blocking_dns_unreachable">Táto sieť blokuje server DNS over HTTPS, takže sa nič nenačíta. Vyberte iný server v časti Nastavenia › Servery DNS alebo zatiaľ použite DNS siete: ten potom uvidí stránky, ktoré navštevujete.</string>
+    <string name="home_blocking_dns_unreachable_custom">Táto sieť blokuje server DNS over HTTPS, takže sa nič nenačíta. Vyberte iný server v časti Nastavenia › Servery DNS alebo zatiaľ použite vlastné servery DNS: bez šifrovania umožnia sieti vidieť stránky, ktoré navštevujete.</string>
     <string name="home_blocking_dns_fallback">Táto sieť blokuje server DNS over HTTPS: zatiaľ sa používa DNS siete, ktorý vidí stránky, ktoré navštevujete. Server DNS over HTTPS sa vráti sám, hneď ako odpovie.</string>
+    <string name="home_blocking_dns_fallback_custom">Táto sieť blokuje server DNS over HTTPS: zatiaľ sa používajú vaše vlastné servery DNS, ktoré bez šifrovania umožňujú sieti vidieť stránky, ktoré navštevujete. Server DNS over HTTPS sa vráti sám, hneď ako odpovie.</string>
     <string name="home_use_network_dns">Použiť zatiaľ DNS siete</string>
+    <string name="home_use_custom_dns">Použiť zatiaľ vlastné DNS</string>
     <string name="home_blocking_app_network_blocked">Prístup AdAway k sieti je vypnutý v jeho nastaveniach systému Android.</string>
     <string name="home_open_app_settings">Otvoriť nastavenia aplikácie</string>
     <string name="home_blocking_consent_required">Vyžaduje sa povolenie VPN: udelíte ho zapnutím blokovania reklám.</string>

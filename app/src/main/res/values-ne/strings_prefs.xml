@@ -64,6 +64,9 @@
     </string-array>
     <string name="pref_vpn_dns_custom">आफ्नै DNS सर्भरहरू</string>
     <string name="pref_vpn_dns_custom_summary">IP ठेगानाहरू, अल्पविरामले छुट्याइएका</string>
+    <string name="pref_vpn_dns_custom_doh_summary">ऐच्छिक: नेटवर्कले DNS over HTTPS सर्भर रोक्दा त्यसको सट्टामा प्रस्ताव गरिन्छ</string>
+    <string name="pref_vpn_dns_doh_replaced_network">DNS over HTTPS, यहाँ रोकिएको छ: अहिलेका लागि नेटवर्कको DNS प्रयोग भइरहेको छ</string>
+    <string name="pref_vpn_dns_doh_replaced_custom">DNS over HTTPS, यहाँ रोकिएको छ: अहिलेका लागि तपाईंका आफ्नै DNS सर्भरहरू प्रयोग भइरहेका छन्</string>
     <string name="pref_vpn_dns_custom_invalid">DNS सर्भरको ठेगाना अमान्य छ</string>
     <string name="pref_vpn_doh">DNS over HTTPS सर्भर</string>
     <string name="pref_vpn_doh_custom">आफ्नै ठेगाना</string>

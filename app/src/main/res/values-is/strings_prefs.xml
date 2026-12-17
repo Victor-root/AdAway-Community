@@ -64,6 +64,9 @@
     </string-array>
     <string name="pref_vpn_dns_custom">Sérsniðnir DNS-þjónar</string>
     <string name="pref_vpn_dns_custom_summary">IP-tölur, aðgreindar með kommum</string>
+    <string name="pref_vpn_dns_custom_doh_summary">Valfrjálst: boðið í stað DNS over HTTPS-þjónsins þegar net lokar á hann</string>
+    <string name="pref_vpn_dns_doh_replaced_network">DNS over HTTPS, lokað hér: DNS netsins er notað í bili</string>
+    <string name="pref_vpn_dns_doh_replaced_custom">DNS over HTTPS, lokað hér: sérsniðnir DNS-þjónar eru notaðir í bili</string>
     <string name="pref_vpn_dns_custom_invalid">Ógilt vistfang DNS-þjóns</string>
     <string name="pref_vpn_doh">DNS over HTTPS-þjónn</string>
     <string name="pref_vpn_doh_custom">Sérsniðið vistfang</string>

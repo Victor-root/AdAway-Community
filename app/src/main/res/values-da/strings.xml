@@ -130,6 +130,7 @@
     <string name="vpn_status_reconnecting">genopretter forbindelsen</string>
     <string name="vpn_status_dns_unreachable">aktiv, DNS-serveren kan ikke nås</string>
     <string name="vpn_status_dns_fallback">aktiv, netværkets DNS bruges</string>
+    <string name="vpn_status_dns_fallback_custom">aktiv, egne DNS bruges</string>
     <string name="vpn_status_app_network_blocked">aktiv, uden netværksadgang</string>
     <string name="vpn_status_stopped">stoppet</string>
 
@@ -139,8 +140,11 @@
     <string name="home_blocking_waiting_for_network">Venter på en netværksforbindelse</string>
     <string name="home_blocking_reconnecting">Genopretter forbindelsen…</string>
     <string name="home_blocking_dns_unreachable">Dette netværk blokerer DNS over HTTPS-serveren, så intet indlæses. Vælg en anden server under Indstillinger › DNS-servere, eller brug netværkets DNS indtil videre: det vil så kunne se de websteder, du besøger.</string>
+    <string name="home_blocking_dns_unreachable_custom">Dette netværk blokerer DNS over HTTPS-serveren, så intet indlæses. Vælg en anden server under Indstillinger › DNS-servere, eller brug egne DNS-servere indtil videre: uden kryptering lader de netværket se de websteder, der besøges.</string>
     <string name="home_blocking_dns_fallback">Dette netværk blokerer DNS over HTTPS-serveren: netværkets DNS bruges indtil videre og kan se de websteder, du besøger. DNS over HTTPS-serveren vender tilbage af sig selv, så snart den svarer.</string>
+    <string name="home_blocking_dns_fallback_custom">Dette netværk blokerer DNS over HTTPS-serveren: egne DNS-servere bruges indtil videre og lader, uden kryptering, netværket se de websteder, der besøges. DNS over HTTPS-serveren vender tilbage af sig selv, så snart den svarer.</string>
     <string name="home_use_network_dns">Brug netværkets DNS indtil videre</string>
+    <string name="home_use_custom_dns">Brug egne DNS indtil videre</string>
     <string name="home_blocking_app_network_blocked">AdAway har ikke netværksadgang, fordi den er slået fra i Androids indstillinger, så intet indlæses. Tillad den i appens indstillinger.</string>
     <string name="home_open_app_settings">Åbn appens indstillinger</string>
     <string name="home_blocking_consent_required">VPN-tilladelse påkrævet: slå annonceblokeringen til for at give den.</string>

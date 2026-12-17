@@ -64,6 +64,9 @@
     </string-array>
     <string name="pref_vpn_dns_custom">Serverë DNS të personalizuar</string>
     <string name="pref_vpn_dns_custom_summary">Adresa IP, të ndara me presje</string>
+    <string name="pref_vpn_dns_custom_doh_summary">Opsionale: ofrohen në vend të serverit DNS over HTTPS kur një rrjet e bllokon</string>
+    <string name="pref_vpn_dns_doh_replaced_network">DNS over HTTPS, i bllokuar këtu: për momentin përdoret DNS-ja e rrjetit</string>
+    <string name="pref_vpn_dns_doh_replaced_custom">DNS over HTTPS, i bllokuar këtu: për momentin përdoren serverët DNS të personalizuar</string>
     <string name="pref_vpn_dns_custom_invalid">Adresë e pavlefshme e serverit DNS</string>
     <string name="pref_vpn_doh">Serveri DNS over HTTPS</string>
     <string name="pref_vpn_doh_custom">Adresë e personalizuar</string>

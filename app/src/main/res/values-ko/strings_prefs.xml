@@ -64,6 +64,9 @@
     </string-array>
     <string name="pref_vpn_dns_custom">사용자 지정 DNS 서버</string>
     <string name="pref_vpn_dns_custom_summary">IP 주소를 쉼표로 구분하여 입력하세요</string>
+    <string name="pref_vpn_dns_custom_doh_summary">선택 사항: 네트워크가 DNS over HTTPS 서버를 차단할 때 그 대신 제안됩니다</string>
+    <string name="pref_vpn_dns_doh_replaced_network">DNS over HTTPS, 여기서는 차단됨: 당분간 네트워크 DNS 사용 중</string>
+    <string name="pref_vpn_dns_doh_replaced_custom">DNS over HTTPS, 여기서는 차단됨: 당분간 사용자 지정 DNS 서버 사용 중</string>
     <string name="pref_vpn_dns_custom_invalid">DNS 서버 주소가 올바르지 않습니다</string>
     <string name="pref_vpn_doh">DNS over HTTPS 서버</string>
     <string name="pref_vpn_doh_custom">사용자 지정 주소</string>

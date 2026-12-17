@@ -64,6 +64,9 @@
     </string-array>
     <string name="pref_vpn_dns_custom">حسب ضرورت DNS سرورز</string>
     <string name="pref_vpn_dns_custom_summary">IP ایڈریسز، کوما (،) سے الگ کیے ہوئے</string>
+    <string name="pref_vpn_dns_custom_doh_summary">اختیاری: نیٹ ورک کے DNS over HTTPS سرور کو بلاک کرنے پر اس کی جگہ پیش کیے جاتے ہیں</string>
+    <string name="pref_vpn_dns_doh_replaced_network">DNS over HTTPS، یہاں بلاک ہے: فی الحال نیٹ ورک کا DNS استعمال ہو رہا ہے</string>
+    <string name="pref_vpn_dns_doh_replaced_custom">DNS over HTTPS، یہاں بلاک ہے: فی الحال حسب ضرورت DNS سرورز استعمال ہو رہے ہیں</string>
     <string name="pref_vpn_dns_custom_invalid">DNS سرور کا ایڈریس درست نہیں ہے</string>
     <string name="pref_vpn_doh">DNS over HTTPS سرور</string>
     <string name="pref_vpn_doh_custom">حسب ضرورت ایڈریس</string>

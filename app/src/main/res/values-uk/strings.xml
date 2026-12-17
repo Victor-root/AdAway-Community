@@ -132,6 +132,7 @@
     <string name="vpn_status_reconnecting">перепідключення</string>
     <string name="vpn_status_dns_unreachable">працює, сервер DNS недоступний</string>
     <string name="vpn_status_dns_fallback">працює, використовується DNS мережі</string>
+    <string name="vpn_status_dns_fallback_custom">працює, використовуються власні DNS</string>
     <string name="vpn_status_app_network_blocked">працює, без доступу до мережі</string>
     <string name="vpn_status_stopped">зупинено</string>
 
@@ -141,8 +142,11 @@
     <string name="home_blocking_waiting_for_network">Очікування мережевого з’єднання</string>
     <string name="home_blocking_reconnecting">Перепідключення…</string>
     <string name="home_blocking_dns_unreachable">Ця мережа блокує сервер DNS over HTTPS, тому нічого не завантажується. Виберіть інший сервер у розділі Налаштування › Сервери DNS або поки що скористайтеся DNS мережі: він тоді бачитиме сайти, які ви відвідуєте.</string>
+    <string name="home_blocking_dns_unreachable_custom">Ця мережа блокує сервер DNS over HTTPS, тому нічого не завантажується. Виберіть інший сервер у розділі Налаштування › Сервери DNS або поки що скористайтеся власними серверами DNS: без шифрування вони дозволяють мережі бачити сайти, які ви відвідуєте.</string>
     <string name="home_blocking_dns_fallback">Ця мережа блокує сервер DNS over HTTPS: поки що використовується DNS мережі, і він бачить сайти, які ви відвідуєте. Сервер DNS over HTTPS повернеться сам, щойно відповість.</string>
+    <string name="home_blocking_dns_fallback_custom">Ця мережа блокує сервер DNS over HTTPS: поки що використовуються ваші власні сервери DNS, які без шифрування дозволяють мережі бачити сайти, які ви відвідуєте. Сервер DNS over HTTPS повернеться сам, щойно відповість.</string>
     <string name="home_use_network_dns">Використати DNS мережі поки що</string>
+    <string name="home_use_custom_dns">Використати власні DNS поки що</string>
     <string name="home_blocking_app_network_blocked">Доступ AdAway до мережі вимкнено в його налаштуваннях Android.</string>
     <string name="home_open_app_settings">Відкрити налаштування застосунку</string>
     <string name="home_blocking_consent_required">Потрібен дозвіл на VPN: увімкніть блокування реклами, щоб надати його.</string>

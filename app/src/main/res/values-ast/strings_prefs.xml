@@ -64,6 +64,9 @@
     </string-array>
     <string name="pref_vpn_dns_custom">Sirvidores DNS personalizaos</string>
     <string name="pref_vpn_dns_custom_summary">Direiciones IP, separtaes por comes</string>
+    <string name="pref_vpn_dns_custom_doh_summary">Opcional: ufiertáu en llugar del sirvidor DNS over HTTPS cuando una rede lu bloquia</string>
+    <string name="pref_vpn_dns_doh_replaced_network">DNS over HTTPS, bloquiáu equí: de momentu úsase el DNS de la rede</string>
+    <string name="pref_vpn_dns_doh_replaced_custom">DNS over HTTPS, bloquiáu equí: de momentu úsense los sirvidores DNS personalizaos</string>
     <string name="pref_vpn_dns_custom_invalid">Direición de sirvidor DNS non válida</string>
     <string name="pref_vpn_doh">Sirvidor DNS over HTTPS</string>
     <string name="pref_vpn_doh_custom">Direición personalizada</string>

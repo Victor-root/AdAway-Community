@@ -64,6 +64,9 @@
     </string-array>
     <string name="pref_vpn_dns_custom">Mga custom na DNS server</string>
     <string name="pref_vpn_dns_custom_summary">Mga IP address, pinaghihiwalay ng kuwit</string>
+    <string name="pref_vpn_dns_custom_doh_summary">Opsyonal: iniaalok bilang kapalit ng server ng DNS over HTTPS kapag hinarang ito ng network</string>
+    <string name="pref_vpn_dns_doh_replaced_network">DNS over HTTPS, naharang dito: ang DNS ng network muna ang ginagamit</string>
+    <string name="pref_vpn_dns_doh_replaced_custom">DNS over HTTPS, naharang dito: ang mga custom na DNS server muna ang ginagamit</string>
     <string name="pref_vpn_dns_custom_invalid">Di-wasto ang address ng DNS server</string>
     <string name="pref_vpn_doh">Server ng DNS over HTTPS</string>
     <string name="pref_vpn_doh_custom">Custom na address</string>

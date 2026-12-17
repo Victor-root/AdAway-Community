@@ -130,6 +130,7 @@
     <string name="vpn_status_reconnecting">yeniden bağlanıyor</string>
     <string name="vpn_status_dns_unreachable">etkin, DNS sunucusuna ulaşılamıyor</string>
     <string name="vpn_status_dns_fallback">etkin, ağın DNS’i kullanılıyor</string>
+    <string name="vpn_status_dns_fallback_custom">etkin, özel DNS kullanılıyor</string>
     <string name="vpn_status_app_network_blocked">etkin, ağ erişimi olmadan</string>
     <string name="vpn_status_stopped">durduruldu</string>
 
@@ -139,8 +140,11 @@
     <string name="home_blocking_waiting_for_network">Ağ bağlantısı bekleniyor</string>
     <string name="home_blocking_reconnecting">Yeniden bağlanıyor…</string>
     <string name="home_blocking_dns_unreachable">Bu ağ DNS over HTTPS sunucusunu engelliyor, bu yüzden hiçbir şey yüklenmiyor. Tercihler › DNS sunucuları bölümünden başka bir sunucu seçin veya şimdilik ağın DNS’ini kullanın: bu durumda ziyaret ettiğiniz siteleri görür.</string>
+    <string name="home_blocking_dns_unreachable_custom">Bu ağ DNS over HTTPS sunucusunu engelliyor, bu yüzden hiçbir şey yüklenmiyor. Tercihler › DNS sunucuları bölümünden başka bir sunucu seçin veya şimdilik özel DNS sunucularınızı kullanın: şifrelenmedikleri için ağın ziyaret ettiğiniz siteleri görmesine izin verirler.</string>
     <string name="home_blocking_dns_fallback">Bu ağ DNS over HTTPS sunucusunu engelliyor: şimdilik ağın DNS’i kullanılıyor ve ziyaret ettiğiniz siteleri görüyor. DNS over HTTPS sunucusu yanıt verir vermez kendiliğinden geri gelir.</string>
+    <string name="home_blocking_dns_fallback_custom">Bu ağ DNS over HTTPS sunucusunu engelliyor: şimdilik özel DNS sunucularınız kullanılıyor ve şifrelenmedikleri için ağın ziyaret ettiğiniz siteleri görmesine izin veriyorlar. DNS over HTTPS sunucusu yanıt verir vermez kendiliğinden geri gelir.</string>
     <string name="home_use_network_dns">Şimdilik ağın DNS’ini kullanın</string>
+    <string name="home_use_custom_dns">Şimdilik özel DNS’i kullanın</string>
     <string name="home_blocking_app_network_blocked">AdAway’in ağ erişimi, Android ayarlarında kapatılmış.</string>
     <string name="home_open_app_settings">Uygulama ayarlarını açın</string>
     <string name="home_blocking_consent_required">VPN izni gerekli: vermek için reklam engellemeyi açın.</string>

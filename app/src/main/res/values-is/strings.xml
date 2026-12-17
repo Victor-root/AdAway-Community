@@ -130,6 +130,7 @@
     <string name="vpn_status_reconnecting">tengist aftur</string>
     <string name="vpn_status_dns_unreachable">virkt, ekki næst samband við DNS-þjón</string>
     <string name="vpn_status_dns_fallback">virkt, notar DNS netsins</string>
+    <string name="vpn_status_dns_fallback_custom">virkt, notar sérsniðið DNS</string>
     <string name="vpn_status_app_network_blocked">virkt, án netaðgangs</string>
     <string name="vpn_status_stopped">stöðvað</string>
 
@@ -139,8 +140,11 @@
     <string name="home_blocking_waiting_for_network">Bíð eftir nettengingu</string>
     <string name="home_blocking_reconnecting">Tengist aftur…</string>
     <string name="home_blocking_dns_unreachable">Þetta net lokar á DNS over HTTPS-þjóninn, þannig að ekkert hleðst. Veldu annan þjón í Stillingar › DNS-þjónar eða notaðu DNS netsins í bili: þá sér það hvaða vefsíður þú heimsækir.</string>
+    <string name="home_blocking_dns_unreachable_custom">Þetta net lokar á DNS over HTTPS-þjóninn, þannig að ekkert hleðst. Veldu annan þjón í Stillingar › DNS-þjónar eða notaðu sérsniðna DNS-þjóna í bili: þar sem þeir eru ódulkóðaðir getur netið séð hvaða vefsíður eru heimsóttar.</string>
     <string name="home_blocking_dns_fallback">Þetta net lokar á DNS over HTTPS-þjóninn: DNS netsins er notað í bili og það sér hvaða vefsíður þú heimsækir. DNS over HTTPS-þjónninn kemur sjálfkrafa aftur um leið og hann svarar.</string>
+    <string name="home_blocking_dns_fallback_custom">Þetta net lokar á DNS over HTTPS-þjóninn: sérsniðnir DNS-þjónar eru notaðir í bili og þar sem þeir eru ódulkóðaðir getur netið séð hvaða vefsíður eru heimsóttar. DNS over HTTPS-þjónninn kemur sjálfkrafa aftur um leið og hann svarar.</string>
     <string name="home_use_network_dns">Notaðu DNS netsins í bili</string>
+    <string name="home_use_custom_dns">Nota sérsniðið DNS í bili</string>
     <string name="home_blocking_app_network_blocked">AdAway hefur ekki netaðgang þar sem slökkt er á því í Android-stillingum þess, þannig að ekkert hleðst. Leyfðu það í stillingum forritsins.</string>
     <string name="home_open_app_settings">Opna stillingar forritsins</string>
     <string name="home_blocking_consent_required">VPN-heimild vantar: kveiktu á auglýsingalokun til að veita hana.</string>

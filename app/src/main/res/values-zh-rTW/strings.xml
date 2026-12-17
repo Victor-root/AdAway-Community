@@ -129,6 +129,7 @@
     <string name="vpn_status_reconnecting">重新連線中</string>
     <string name="vpn_status_dns_unreachable">運作中，無法連線至 DNS 伺服器</string>
     <string name="vpn_status_dns_fallback">運作中，使用網路 DNS</string>
+    <string name="vpn_status_dns_fallback_custom">運作中，使用自訂 DNS</string>
     <string name="vpn_status_app_network_blocked">運作中，無法存取網路</string>
     <string name="vpn_status_stopped">已停止</string>
 
@@ -138,8 +139,11 @@
     <string name="home_blocking_waiting_for_network">正在等待網路連線</string>
     <string name="home_blocking_reconnecting">重新連線中…</string>
     <string name="home_blocking_dns_unreachable">此網路封鎖了 DNS over HTTPS 伺服器，因此無法載入任何內容。請在「偏好設定」 › 「DNS 伺服器」中選擇其他伺服器，或暫時使用網路 DNS：它將能看到你造訪的網站。</string>
+    <string name="home_blocking_dns_unreachable_custom">此網路封鎖了 DNS over HTTPS 伺服器，因此無法載入任何內容。請在「偏好設定」 › 「DNS 伺服器」中選擇其他伺服器，或暫時使用您的自訂 DNS 伺服器：由於未加密，網路將能看到您造訪的網站。</string>
     <string name="home_blocking_dns_fallback">此網路封鎖了 DNS over HTTPS 伺服器：暫時使用網路 DNS，它能看到你造訪的網站。DNS over HTTPS 伺服器一旦回應就會自動恢復。</string>
+    <string name="home_blocking_dns_fallback_custom">此網路封鎖了 DNS over HTTPS 伺服器：暫時使用您的自訂 DNS 伺服器，由於未加密，網路能看到您造訪的網站。DNS over HTTPS 伺服器一旦回應就會自動恢復。</string>
     <string name="home_use_network_dns">暫時使用網路 DNS</string>
+    <string name="home_use_custom_dns">暫時使用自訂 DNS</string>
     <string name="home_blocking_app_network_blocked">AdAway 的網路存取已在其 Android 設定中關閉。</string>
     <string name="home_open_app_settings">開啟應用程式設定</string>
     <string name="home_blocking_consent_required">需要 VPN 權限：開啟廣告封鎖即可授予權限。</string>

@@ -132,6 +132,7 @@
     <string name="vpn_status_reconnecting">перападключаецца</string>
     <string name="vpn_status_dns_unreachable">актыўны, DNS-сервер недаступны</string>
     <string name="vpn_status_dns_fallback">актыўны, выкарыстоўваецца DNS сеткі</string>
+    <string name="vpn_status_dns_fallback_custom">актыўны, выкарыстоўваецца ўласны DNS</string>
     <string name="vpn_status_app_network_blocked">актыўны, без доступу да сеткі</string>
     <string name="vpn_status_stopped">спынены</string>
 
@@ -141,8 +142,11 @@
     <string name="home_blocking_waiting_for_network">Чаканне падключэння да сеткі</string>
     <string name="home_blocking_reconnecting">Паўторнае падключэнне…</string>
     <string name="home_blocking_dns_unreachable">Гэта сетка блакіруе сервер DNS over HTTPS, таму нічога не загружаецца. Выберыце іншы сервер у раздзеле Налады › DNS-серверы або часова выкарыстоўвайце DNS сеткі: тады ён будзе бачыць сайты, якія вы наведваеце.</string>
+    <string name="home_blocking_dns_unreachable_custom">Гэта сетка блакіруе сервер DNS over HTTPS, таму нічога не загружаецца. Выберыце іншы сервер у раздзеле Налады › DNS-серверы або часова выкарыстоўвайце ўласныя DNS-серверы: без шыфравання яны дазваляюць сетцы бачыць сайты, якія вы наведваеце.</string>
     <string name="home_blocking_dns_fallback">Гэта сетка блакіруе сервер DNS over HTTPS: часова выкарыстоўваецца DNS сеткі, і ён бачыць сайты, якія вы наведваеце. Сервер DNS over HTTPS вернецца сам, як толькі адкажа.</string>
+    <string name="home_blocking_dns_fallback_custom">Гэта сетка блакіруе сервер DNS over HTTPS: часова выкарыстоўваюцца ўласныя DNS-серверы, і без шыфравання яны дазваляюць сетцы бачыць сайты, якія вы наведваеце. Сервер DNS over HTTPS вернецца сам, як толькі адкажа.</string>
     <string name="home_use_network_dns">Выкарыстаць DNS сеткі часова</string>
+    <string name="home_use_custom_dns">Выкарыстаць уласны DNS часова</string>
     <string name="home_blocking_app_network_blocked">AdAway не мае доступу да сеткі, бо ён адключаны ў наладах Android, таму нічога не загружаецца. Дазвольце доступ у наладах праграмы.</string>
     <string name="home_open_app_settings">Адкрыць налады праграмы</string>
     <string name="home_blocking_consent_required">Патрэбны дазвол VPN: уключыце блакіроўку рэкламы, каб выдаць яго.</string>

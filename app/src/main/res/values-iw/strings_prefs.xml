@@ -64,6 +64,9 @@
     </string-array>
     <string name="pref_vpn_dns_custom">שרתי DNS מותאמים אישית</string>
     <string name="pref_vpn_dns_custom_summary">כתובות IP, מופרדות בפסיקים</string>
+    <string name="pref_vpn_dns_custom_doh_summary">אופציונלי: מוצעים במקום שרת DNS over HTTPS כאשר רשת חוסמת אותו</string>
+    <string name="pref_vpn_dns_doh_replaced_network">DNS over HTTPS, חסום כאן: לעת עתה נעשה שימוש ב-DNS של הרשת</string>
+    <string name="pref_vpn_dns_doh_replaced_custom">DNS over HTTPS, חסום כאן: לעת עתה נעשה שימוש בשרתי DNS מותאמים אישית</string>
     <string name="pref_vpn_dns_custom_invalid">כתובת שרת DNS לא תקינה</string>
     <string name="pref_vpn_doh">שרת DNS over HTTPS</string>
     <string name="pref_vpn_doh_custom">כתובת מותאמת אישית</string>

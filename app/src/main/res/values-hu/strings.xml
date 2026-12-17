@@ -130,6 +130,7 @@
     <string name="vpn_status_reconnecting">újracsatlakozás</string>
     <string name="vpn_status_dns_unreachable">aktív, a DNS-kiszolgáló nem érhető el</string>
     <string name="vpn_status_dns_fallback">aktív, a hálózat DNS-ét használja</string>
+    <string name="vpn_status_dns_fallback_custom">aktív, az egyéni DNS-t használja</string>
     <string name="vpn_status_app_network_blocked">aktív, hálózati hozzáférés nélkül</string>
     <string name="vpn_status_stopped">leállítva</string>
 
@@ -139,8 +140,11 @@
     <string name="home_blocking_waiting_for_network">Várakozás a hálózati kapcsolatra</string>
     <string name="home_blocking_reconnecting">Újracsatlakozás…</string>
     <string name="home_blocking_dns_unreachable">Ez a hálózat blokkolja a DNS over HTTPS-kiszolgálót, ezért semmi sem töltődik be. Válasszon másik kiszolgálót a Beállítások › DNS-kiszolgálók menüpontban, vagy használja egyelőre a hálózat DNS-ét: ekkor az látni fogja a meglátogatott webhelyeket.</string>
+    <string name="home_blocking_dns_unreachable_custom">Ez a hálózat blokkolja a DNS over HTTPS-kiszolgálót, ezért semmi sem töltődik be. Válasszon másik kiszolgálót a Beállítások › DNS-kiszolgálók menüpontban, vagy használja egyelőre az egyéni DNS-kiszolgálókat: titkosítatlanok, így a hálózat látni fogja a meglátogatott webhelyeket.</string>
     <string name="home_blocking_dns_fallback">Ez a hálózat blokkolja a DNS over HTTPS-kiszolgálót: egyelőre a hálózat DNS-ét használja az alkalmazás, és az látja a meglátogatott webhelyeket. A DNS over HTTPS-kiszolgáló magától visszaáll, amint válaszol.</string>
+    <string name="home_blocking_dns_fallback_custom">Ez a hálózat blokkolja a DNS over HTTPS-kiszolgálót: egyelőre az egyéni DNS-kiszolgálókat használja az alkalmazás, és mivel titkosítatlanok, a hálózat látja a meglátogatott webhelyeket. A DNS over HTTPS-kiszolgáló magától visszaáll, amint válaszol.</string>
     <string name="home_use_network_dns">Használja egyelőre a hálózat DNS-ét</string>
+    <string name="home_use_custom_dns">Használja egyelőre az egyéni DNS-t</string>
     <string name="home_blocking_app_network_blocked">Az AdAway nem fér hozzá a hálózathoz, mert ki van kapcsolva az Android-beállításaiban, ezért semmi sem töltődik be. Engedélyezze az alkalmazás beállításaiban.</string>
     <string name="home_open_app_settings">Nyissa meg az alkalmazás beállításait</string>
     <string name="home_blocking_consent_required">VPN-engedély szükséges: kapcsolja be a hirdetésblokkolást az engedély megadásához.</string>

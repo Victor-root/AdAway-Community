@@ -132,6 +132,7 @@
     <string name="vpn_status_reconnecting">переподключение</string>
     <string name="vpn_status_dns_unreachable">активен, DNS-сервер недоступен</string>
     <string name="vpn_status_dns_fallback">активен, используется DNS сети</string>
+    <string name="vpn_status_dns_fallback_custom">активен, используется свой DNS</string>
     <string name="vpn_status_app_network_blocked">активен, без доступа к сети</string>
     <string name="vpn_status_stopped">остановлен</string>
 
@@ -141,8 +142,11 @@
     <string name="home_blocking_waiting_for_network">Ожидание подключения к сети</string>
     <string name="home_blocking_reconnecting">Переподключение…</string>
     <string name="home_blocking_dns_unreachable">Эта сеть блокирует сервер DNS over HTTPS, поэтому ничего не загружается. Выберите другой сервер в разделе Настройки › DNS-серверы или пока используйте DNS сети: тогда он будет видеть посещаемые вами сайты.</string>
+    <string name="home_blocking_dns_unreachable_custom">Эта сеть блокирует сервер DNS over HTTPS, поэтому ничего не загружается. Выберите другой сервер в разделе Настройки › DNS-серверы или пока используйте свои DNS-серверы: без шифрования они позволяют сети видеть посещаемые вами сайты.</string>
     <string name="home_blocking_dns_fallback">Эта сеть блокирует сервер DNS over HTTPS: пока используется DNS сети, и он видит посещаемые вами сайты. Сервер DNS over HTTPS вернётся сам, как только ответит.</string>
+    <string name="home_blocking_dns_fallback_custom">Эта сеть блокирует сервер DNS over HTTPS: пока используются ваши DNS-серверы, и без шифрования они позволяют сети видеть посещаемые вами сайты. Сервер DNS over HTTPS вернётся сам, как только ответит.</string>
     <string name="home_use_network_dns">Использовать DNS сети пока</string>
+    <string name="home_use_custom_dns">Использовать свой DNS пока</string>
     <string name="home_blocking_app_network_blocked">У AdAway нет доступа к сети, так как он отключён в настройках Android, поэтому ничего не загружается. Разрешите доступ в настройках приложения.</string>
     <string name="home_open_app_settings">Открыть настройки приложения</string>
     <string name="home_blocking_consent_required">Нужно разрешение VPN: включите блокировку рекламы, чтобы предоставить его.</string>

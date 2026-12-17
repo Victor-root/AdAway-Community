@@ -130,6 +130,7 @@
     <string name="vpn_status_reconnecting">دوبارہ جڑ رہا ہے</string>
     <string name="vpn_status_dns_unreachable">فعال، DNS سرور تک رسائی نہیں ہو رہی</string>
     <string name="vpn_status_dns_fallback">فعال، نیٹ ورک کا DNS استعمال ہو رہا ہے</string>
+    <string name="vpn_status_dns_fallback_custom">فعال، حسب ضرورت DNS استعمال ہو رہا ہے</string>
     <string name="vpn_status_app_network_blocked">فعال، نیٹ ورک تک رسائی کے بغیر</string>
     <string name="vpn_status_stopped">رکا ہوا</string>
 
@@ -139,8 +140,11 @@
     <string name="home_blocking_waiting_for_network">نیٹ ورک کنکشن کا انتظار ہے</string>
     <string name="home_blocking_reconnecting">دوبارہ جڑ رہا ہے…</string>
     <string name="home_blocking_dns_unreachable">یہ نیٹ ورک DNS over HTTPS سرور کو بلاک کرتا ہے، اس لیے کچھ لوڈ نہیں ہوتا۔ ترجیحات › DNS سرورز میں کوئی اور منتخب کریں، یا فی الحال نیٹ ورک کا DNS استعمال کریں: پھر وہ آپ کی دیکھی ہوئی سائٹس دیکھ سکے گا۔</string>
+    <string name="home_blocking_dns_unreachable_custom">یہ نیٹ ورک DNS over HTTPS سرور کو بلاک کرتا ہے، اس لیے کچھ لوڈ نہیں ہوتا۔ ترجیحات › DNS سرورز میں کوئی اور منتخب کریں، یا فی الحال اپنے حسب ضرورت DNS سرورز استعمال کریں: انکرپشن کے بغیر وہ نیٹ ورک کو آپ کی دیکھی ہوئی سائٹس دیکھنے دیتے ہیں۔</string>
     <string name="home_blocking_dns_fallback">یہ نیٹ ورک DNS over HTTPS سرور کو بلاک کرتا ہے: فی الحال نیٹ ورک کا DNS استعمال ہو رہا ہے اور وہ آپ کی دیکھی ہوئی سائٹس دیکھ سکتا ہے۔ DNS over HTTPS سرور جواب دیتے ہی خود بخود واپس آ جاتا ہے۔</string>
+    <string name="home_blocking_dns_fallback_custom">یہ نیٹ ورک DNS over HTTPS سرور کو بلاک کرتا ہے: فی الحال آپ کے حسب ضرورت DNS سرورز استعمال ہو رہے ہیں اور انکرپشن کے بغیر وہ نیٹ ورک کو آپ کی دیکھی ہوئی سائٹس دیکھنے دیتے ہیں۔ DNS over HTTPS سرور جواب دیتے ہی خود بخود واپس آ جاتا ہے۔</string>
     <string name="home_use_network_dns">فی الحال نیٹ ورک کا DNS استعمال کریں</string>
+    <string name="home_use_custom_dns">فی الحال حسب ضرورت DNS استعمال کریں</string>
     <string name="home_blocking_app_network_blocked">AdAway کی نیٹ ورک تک رسائی اس کی Android سیٹنگز میں بند ہے۔</string>
     <string name="home_open_app_settings">ایپ کی سیٹنگز کھولیں</string>
     <string name="home_blocking_consent_required">VPN کی اجازت درکار ہے: اجازت دینے کے لیے اشتہارات کی بلاکنگ آن کریں۔</string>

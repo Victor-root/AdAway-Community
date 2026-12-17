@@ -64,6 +64,9 @@
     </string-array>
     <string name="pref_vpn_dns_custom">Pasirinktiniai DNS serveriai</string>
     <string name="pref_vpn_dns_custom_summary">IP adresai, atskirti kableliais</string>
+    <string name="pref_vpn_dns_custom_doh_summary">Neprivaloma: siūlomi vietoj DNS over HTTPS serverio, kai tinklas jį blokuoja</string>
+    <string name="pref_vpn_dns_doh_replaced_network">DNS over HTTPS, čia užblokuotas: kol kas naudojamas tinklo DNS</string>
+    <string name="pref_vpn_dns_doh_replaced_custom">DNS over HTTPS, čia užblokuotas: kol kas naudojami jūsų pasirinktiniai DNS serveriai</string>
     <string name="pref_vpn_dns_custom_invalid">Netinkamas DNS serverio adresas</string>
     <string name="pref_vpn_doh">DNS over HTTPS serveris</string>
     <string name="pref_vpn_doh_custom">Pasirinktinis adresas</string>

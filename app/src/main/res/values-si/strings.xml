@@ -130,6 +130,7 @@
     <string name="vpn_status_reconnecting">නැවත සම්බන්ධ වෙමින්</string>
     <string name="vpn_status_dns_unreachable">සක්‍රීයයි, DNS සේවාදායකයට ළඟා විය නොහැක</string>
     <string name="vpn_status_dns_fallback">සක්‍රීයයි, ජාලයේ DNS භාවිත කරයි</string>
+    <string name="vpn_status_dns_fallback_custom">සක්‍රීයයි, අභිරුචි DNS භාවිත කරයි</string>
     <string name="vpn_status_app_network_blocked">සක්‍රීයයි, ජාල ප්‍රවේශය නොමැතිව</string>
     <string name="vpn_status_stopped">නැවතුණි</string>
 
@@ -139,8 +140,11 @@
     <string name="home_blocking_waiting_for_network">ජාල සම්බන්ධතාවක් බලා සිටියි</string>
     <string name="home_blocking_reconnecting">නැවත සම්බන්ධ වෙමින්…</string>
     <string name="home_blocking_dns_unreachable">මෙම ජාලය DNS over HTTPS සේවාදායකය අවහිර කරයි, එබැවින් කිසිවක් පූරණය නොවේ. මනාප › DNS සේවාදායක තුළ වෙනත් එකක් තෝරන්න, නැතහොත් දැනට ජාලයේ DNS භාවිත කරන්න: එවිට එයට ඔබ බලන අඩවි පෙනෙනු ඇත.</string>
+    <string name="home_blocking_dns_unreachable_custom">මෙම ජාලය DNS over HTTPS සේවාදායකය අවහිර කරයි, එබැවින් කිසිවක් පූරණය නොවේ. මනාප › DNS සේවාදායක තුළ වෙනත් එකක් තෝරන්න, නැතහොත් දැනට ඔබේ අභිරුචි DNS සේවාදායක භාවිත කරන්න: ඒවා සංකේතනය නොකළ බැවින් ඔබ බලන අඩවි ජාලයට පෙනෙනු ඇත.</string>
     <string name="home_blocking_dns_fallback">මෙම ජාලය DNS over HTTPS සේවාදායකය අවහිර කරයි: දැනට ජාලයේ DNS භාවිත කෙරෙන අතර එයට ඔබ බලන අඩවි පෙනේ. DNS over HTTPS සේවාදායකය පිළිතුරු දුන් වහාම නැවත ස්වයංක්‍රීයව භාවිත වේ.</string>
+    <string name="home_blocking_dns_fallback_custom">මෙම ජාලය DNS over HTTPS සේවාදායකය අවහිර කරයි: දැනට ඔබේ අභිරුචි DNS සේවාදායක භාවිත කෙරෙන අතර, ඒවා සංකේතනය නොකළ බැවින් ඔබ බලන අඩවි ජාලයට පෙනේ. DNS over HTTPS සේවාදායකය පිළිතුරු දුන් වහාම නැවත ස්වයංක්‍රීයව භාවිත වේ.</string>
     <string name="home_use_network_dns">දැනට ජාලයේ DNS භාවිත කරන්න</string>
+    <string name="home_use_custom_dns">දැනට අභිරුචි DNS භාවිත කරන්න</string>
     <string name="home_blocking_app_network_blocked">AdAway හි ජාල ප්‍රවේශය එහි Android සැකසුම්වල අක්‍රිය කර ඇත.</string>
     <string name="home_open_app_settings">යෙදුමේ සැකසුම් විවෘත කරන්න</string>
     <string name="home_blocking_consent_required">VPN අවසරය අවශ්‍යයි: එය ලබා දීමට දැන්වීම් අවහිර කිරීම සක්‍රීය කරන්න.</string>

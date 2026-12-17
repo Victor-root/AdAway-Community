@@ -130,6 +130,7 @@
     <string name="vpn_status_reconnecting">ji nû ve girê dide</string>
     <string name="vpn_status_dns_unreachable">çalak, pêşkêşkera DNS nayê gihîştin</string>
     <string name="vpn_status_dns_fallback">çalak, DNS-a torê tê bikaranîn</string>
+    <string name="vpn_status_dns_fallback_custom">çalak, DNS-a bijartî tê bikaranîn</string>
     <string name="vpn_status_app_network_blocked">çalak, bê gihîştina torê</string>
     <string name="vpn_status_stopped">sekiniye</string>
 
@@ -139,8 +140,11 @@
     <string name="home_blocking_waiting_for_network">Li benda girêdana torê ye</string>
     <string name="home_blocking_reconnecting">Ji nû ve girê dide…</string>
     <string name="home_blocking_dns_unreachable">Ev tor pêşkêşkera DNS over HTTPS asteng dike, loma tiştek nabare. Di Vebijêrk › Pêşkêşkerên DNS de yekî din hilbijêre, an jî niha DNS-a torê bi kar bîne: wê demê ew ê malperên ku tu serdana wan dikî bibîne.</string>
+    <string name="home_blocking_dns_unreachable_custom">Ev tor pêşkêşkera DNS over HTTPS asteng dike, loma tiştek nabare. Di Vebijêrk › Pêşkêşkerên DNS de yekî din hilbijêrin, an jî niha pêşkêşkerên DNS yên bijartî bi kar bînin: bêşîfre, ew dihêlin tor malperên ku hûn serdana wan dikin bibîne.</string>
     <string name="home_blocking_dns_fallback">Ev tor pêşkêşkera DNS over HTTPS asteng dike: niha DNS-a torê tê bikaranîn û malperên ku tu serdana wan dikî dibîne. Pêşkêşkera DNS over HTTPS bi xwe vedigere gava ku bersiv bide.</string>
+    <string name="home_blocking_dns_fallback_custom">Ev tor pêşkêşkera DNS over HTTPS asteng dike: niha pêşkêşkerên DNS yên bijartî tên bikaranîn û, bêşîfre, dihêlin tor malperên ku hûn serdana wan dikin bibîne. Pêşkêşkera DNS over HTTPS bi xwe vedigere gava ku bersiv bide.</string>
     <string name="home_use_network_dns">Niha DNS-a torê bi kar bîne</string>
+    <string name="home_use_custom_dns">Niha DNS-a bijartî bi kar bîne</string>
     <string name="home_blocking_app_network_blocked">AdAway gihîştina torê nîne, ji ber ku di mîhengên Android yên wê de hatiye girtin, ji ber vê tiştek nayê barkirin. Di mîhengên sepanê de destûrê bide wê.</string>
     <string name="home_open_app_settings">Mîhengên sepanê veke</string>
     <string name="home_blocking_consent_required">Destûra VPN pêwîst e: ji bo ku bidî, astengkirina reklaman çalak bike.</string>

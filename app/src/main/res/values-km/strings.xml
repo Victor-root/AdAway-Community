@@ -129,6 +129,7 @@
     <string name="vpn_status_reconnecting">កំពុងតភ្ជាប់ឡើងវិញ</string>
     <string name="vpn_status_dns_unreachable">សកម្ម ប៉ុន្តែមិនអាចទាក់ទងម៉ាស៊ីនមេ DNS បានទេ</string>
     <string name="vpn_status_dns_fallback">សកម្ម កំពុងប្រើ DNS របស់បណ្តាញ</string>
+    <string name="vpn_status_dns_fallback_custom">សកម្ម កំពុងប្រើ DNS ផ្ទាល់ខ្លួន</string>
     <string name="vpn_status_app_network_blocked">សកម្ម គ្មានសិទ្ធិចូលប្រើបណ្តាញ</string>
     <string name="vpn_status_stopped">បានឈប់</string>
 
@@ -138,8 +139,11 @@
     <string name="home_blocking_waiting_for_network">កំពុងរង់ចាំការតភ្ជាប់បណ្តាញ</string>
     <string name="home_blocking_reconnecting">កំពុងតភ្ជាប់ឡើងវិញ…</string>
     <string name="home_blocking_dns_unreachable">បណ្តាញនេះរារាំងម៉ាស៊ីនមេ DNS over HTTPS ដូច្នេះគ្មានអ្វីផ្ទុកបានទេ: សូមជ្រើសរើសម៉ាស៊ីនមេផ្សេងទៀតនៅក្នុង ការកំណត់ › ម៉ាស៊ីនមេ DNS ឬប្រើ DNS របស់បណ្តាញសម្រាប់ពេលនេះ ពេលនោះវានឹងឃើញគេហទំព័រដែលអ្នកចូលមើល។</string>
+    <string name="home_blocking_dns_unreachable_custom">បណ្តាញនេះរារាំងម៉ាស៊ីនមេ DNS over HTTPS ដូច្នេះគ្មានអ្វីផ្ទុកបានទេ: សូមជ្រើសរើសម៉ាស៊ីនមេផ្សេងទៀតនៅក្នុង ការកំណត់ › ម៉ាស៊ីនមេ DNS ឬប្រើម៉ាស៊ីនមេ DNS ផ្ទាល់ខ្លួនសម្រាប់ពេលនេះ ដោយសារមិនបានអ៊ិនគ្រីប បណ្តាញនឹងឃើញគេហទំព័រដែលបានចូលមើល។</string>
     <string name="home_blocking_dns_fallback">បណ្តាញនេះរារាំងម៉ាស៊ីនមេ DNS over HTTPS: កំពុងប្រើ DNS របស់បណ្តាញសម្រាប់ពេលនេះ ហើយវាឃើញគេហទំព័រដែលអ្នកចូលមើល។ ម៉ាស៊ីនមេ DNS over HTTPS នឹងត្រឡប់មកវិញដោយខ្លួនឯង ភ្លាមៗនៅពេលវាឆ្លើយតប។</string>
+    <string name="home_blocking_dns_fallback_custom">បណ្តាញនេះរារាំងម៉ាស៊ីនមេ DNS over HTTPS: កំពុងប្រើម៉ាស៊ីនមេ DNS ផ្ទាល់ខ្លួនសម្រាប់ពេលនេះ ហើយដោយសារមិនបានអ៊ិនគ្រីប បណ្តាញអាចឃើញគេហទំព័រដែលបានចូលមើល។ ម៉ាស៊ីនមេ DNS over HTTPS នឹងត្រឡប់មកវិញដោយខ្លួនឯង ភ្លាមៗនៅពេលវាឆ្លើយតប។</string>
     <string name="home_use_network_dns">ប្រើ DNS របស់បណ្តាញសម្រាប់ពេលនេះ</string>
+    <string name="home_use_custom_dns">ប្រើ DNS ផ្ទាល់ខ្លួនសម្រាប់ពេលនេះ</string>
     <string name="home_blocking_app_network_blocked">AdAway គ្មានសិទ្ធិចូលប្រើបណ្តាញទេ ពីព្រោះវាត្រូវបានបិទនៅក្នុងការកំណត់ Android របស់វា ដូច្នេះគ្មានអ្វីត្រូវបានផ្ទុកទេ។ សូមអនុញ្ញាតវានៅក្នុងការកំណត់កម្មវិធី។</string>
     <string name="home_open_app_settings">បើកការកំណត់កម្មវិធី</string>
     <string name="home_blocking_consent_required">ត្រូវការការអនុញ្ញាត VPN: សូមបើកការទប់ស្កាត់ពាណិជ្ជកម្មដើម្បីផ្តល់ការអនុញ្ញាតនេះ។</string>

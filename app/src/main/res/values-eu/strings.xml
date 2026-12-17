@@ -130,6 +130,7 @@
     <string name="vpn_status_reconnecting">berriro konektatzen</string>
     <string name="vpn_status_dns_unreachable">aktibo, DNS zerbitzaria ez dago eskuragarri</string>
     <string name="vpn_status_dns_fallback">aktibo, sareko DNSa erabiltzen da</string>
+    <string name="vpn_status_dns_fallback_custom">aktibo, DNS pertsonalizatua erabiltzen da</string>
     <string name="vpn_status_app_network_blocked">aktibo, sarerako sarbiderik gabe</string>
     <string name="vpn_status_stopped">geldituta</string>
 
@@ -139,8 +140,11 @@
     <string name="home_blocking_waiting_for_network">Sare-konexioaren zain</string>
     <string name="home_blocking_reconnecting">Berriro konektatzen…</string>
     <string name="home_blocking_dns_unreachable">Sare honek DNS over HTTPS zerbitzaria blokeatzen du, beraz ez da ezer kargatzen. Aukeratu beste zerbitzari bat Hobespenak › DNS zerbitzariak atalean, edo erabili oraingoz sareko DNSa: orduan zuk bisitatzen dituzun guneak ikusiko ditu.</string>
+    <string name="home_blocking_dns_unreachable_custom">Sare honek DNS over HTTPS zerbitzaria blokeatzen du, beraz ez da ezer kargatzen. Aukeratu beste zerbitzari bat Hobespenak › DNS zerbitzariak atalean, edo erabili oraingoz DNS zerbitzari pertsonalizatuak: enkriptatu gabe daudenez, sareak bisitatzen diren guneak ikus ditzake.</string>
     <string name="home_blocking_dns_fallback">Sare honek DNS over HTTPS zerbitzaria blokeatzen du: oraingoz sareko DNSa erabiltzen da, eta honek zuk bisitatzen dituzun guneak ikusten ditu. DNS over HTTPS zerbitzaria berez itzultzen da erantzuten duenean.</string>
+    <string name="home_blocking_dns_fallback_custom">Sare honek DNS over HTTPS zerbitzaria blokeatzen du: oraingoz DNS zerbitzari pertsonalizatuak erabiltzen dira eta, enkriptatu gabe daudenez, sareak bisitatzen diren guneak ikus ditzake. DNS over HTTPS zerbitzaria berez itzultzen da erantzuten duenean.</string>
     <string name="home_use_network_dns">Erabili oraingoz sareko DNSa</string>
+    <string name="home_use_custom_dns">Erabili oraingoz DNS pertsonalizatua</string>
     <string name="home_blocking_app_network_blocked">AdAway-k ez du sarerako sarbiderik, Android-eko ezarpenetan desaktibatuta dagoelako, eta horregatik ez da ezer kargatzen. Baimendu aplikazioaren ezarpenetan.</string>
     <string name="home_open_app_settings">Ireki aplikazioaren ezarpenak</string>
     <string name="home_blocking_consent_required">VPN baimena behar da: gaitu iragarkien blokeoa hura emateko.</string>

@@ -127,6 +127,7 @@
     <string name="vpn_status_reconnecting">поново се повезује</string>
     <string name="vpn_status_dns_unreachable">активан, DNS сервер није доступан</string>
     <string name="vpn_status_dns_fallback">активан, користи се DNS мреже</string>
+    <string name="vpn_status_dns_fallback_custom">активан, користе се прилагођени DNS сервери</string>
     <string name="vpn_status_app_network_blocked">активан, без приступа мрежи</string>
     <string name="vpn_status_stopped">заустављен</string>
     <string name="home_blocking_enabled">Блокирање огласа: укључено</string>
@@ -135,8 +136,11 @@
     <string name="home_blocking_waiting_for_network">Чекање на мрежну везу</string>
     <string name="home_blocking_reconnecting">Поновно повезивање…</string>
     <string name="home_blocking_dns_unreachable">Ова мрежа блокира DNS over HTTPS сервер, па се ништа не учитава. Изаберите други сервер у менију Подешавања › DNS сервери или за сада користите DNS мреже: он ће тада видети сајтове које посећујете.</string>
+    <string name="home_blocking_dns_unreachable_custom">Ова мрежа блокира DNS over HTTPS сервер, па се ништа не учитава. Изаберите други сервер у менију Подешавања › DNS сервери или за сада користите прилагођене DNS сервере: без шифровања омогућавају мрежи да види сајтове које посећујете.</string>
     <string name="home_blocking_dns_fallback">Ова мрежа блокира DNS over HTTPS сервер: за сада се користи DNS мреже, који види сајтове које посећујете. DNS over HTTPS сервер се враћа сам чим одговори.</string>
+    <string name="home_blocking_dns_fallback_custom">Ова мрежа блокира DNS over HTTPS сервер: за сада се користе прилагођени DNS сервери који без шифровања омогућавају мрежи да види сајтове које посећујете. DNS over HTTPS сервер се враћа сам чим одговори.</string>
     <string name="home_use_network_dns">Користите DNS мреже за сада</string>
+    <string name="home_use_custom_dns">Користите прилагођени DNS за сада</string>
     <string name="home_blocking_app_network_blocked">Приступ мрежи за AdAway је искључен у његовим Android подешавањима.</string>
     <string name="home_open_app_settings">Отворите подешавања апликације</string>
     <string name="home_blocking_consent_required">Потребна је VPN дозвола: укључите блокирање огласа да бисте је одобрили.</string>

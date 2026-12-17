@@ -129,6 +129,7 @@
     <string name="vpn_status_reconnecting">đang kết nối lại</string>
     <string name="vpn_status_dns_unreachable">đang hoạt động, không kết nối được máy chủ DNS</string>
     <string name="vpn_status_dns_fallback">đang hoạt động, dùng DNS của mạng</string>
+    <string name="vpn_status_dns_fallback_custom">đang hoạt động, dùng DNS tùy chỉnh</string>
     <string name="vpn_status_app_network_blocked">đang hoạt động, không có quyền truy cập mạng</string>
     <string name="vpn_status_stopped">đã dừng</string>
 
@@ -138,8 +139,11 @@
     <string name="home_blocking_waiting_for_network">Đang chờ kết nối mạng</string>
     <string name="home_blocking_reconnecting">Đang kết nối lại…</string>
     <string name="home_blocking_dns_unreachable">Mạng này chặn máy chủ DNS over HTTPS nên không có gì tải được. Hãy chọn máy chủ khác trong Tùy chọn › Máy chủ DNS, hoặc tạm dùng DNS của mạng: khi đó DNS này sẽ thấy các trang web bạn truy cập.</string>
+    <string name="home_blocking_dns_unreachable_custom">Mạng này chặn máy chủ DNS over HTTPS nên không có gì tải được. Hãy chọn máy chủ khác trong Tùy chọn › Máy chủ DNS, hoặc tạm dùng máy chủ DNS tùy chỉnh của bạn: vì không được mã hóa, chúng cho phép mạng thấy các trang web bạn truy cập.</string>
     <string name="home_blocking_dns_fallback">Mạng này chặn máy chủ DNS over HTTPS: hiện đang tạm dùng DNS của mạng và DNS này thấy các trang web bạn truy cập. Máy chủ DNS over HTTPS sẽ tự hoạt động lại ngay khi phản hồi.</string>
+    <string name="home_blocking_dns_fallback_custom">Mạng này chặn máy chủ DNS over HTTPS: hiện đang tạm dùng máy chủ DNS tùy chỉnh của bạn và vì không được mã hóa, chúng cho phép mạng thấy các trang web bạn truy cập. Máy chủ DNS over HTTPS sẽ tự hoạt động lại ngay khi phản hồi.</string>
     <string name="home_use_network_dns">Tạm dùng DNS của mạng</string>
+    <string name="home_use_custom_dns">Tạm dùng DNS tùy chỉnh</string>
     <string name="home_blocking_app_network_blocked">Quyền truy cập mạng của AdAway đã bị tắt trong cài đặt Android của ứng dụng.</string>
     <string name="home_open_app_settings">Mở cài đặt ứng dụng</string>
     <string name="home_blocking_consent_required">Cần quyền VPN: hãy bật chặn quảng cáo để cấp quyền.</string>

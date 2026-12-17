@@ -64,6 +64,9 @@
     </string-array>
     <string name="pref_vpn_dns_custom">Propraj DNS-serviloj</string>
     <string name="pref_vpn_dns_custom_summary">IP-adresoj, apartigitaj per komoj</string>
+    <string name="pref_vpn_dns_custom_doh_summary">Nedeviga: proponataj anstataŭ la servilo de DNS over HTTPS kiam reto blokas ĝin</string>
+    <string name="pref_vpn_dns_doh_replaced_network">DNS over HTTPS, blokita ĉi tie: provizore estas uzata la DNS de la reto</string>
+    <string name="pref_vpn_dns_doh_replaced_custom">DNS over HTTPS, blokita ĉi tie: provizore estas uzataj la propraj DNS-serviloj</string>
     <string name="pref_vpn_dns_custom_invalid">Nevalida adreso de DNS-servilo</string>
     <string name="pref_vpn_doh">Servilo de DNS over HTTPS</string>
     <string name="pref_vpn_doh_custom">Propra adreso</string>

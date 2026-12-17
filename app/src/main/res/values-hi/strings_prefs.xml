@@ -64,6 +64,9 @@
     </string-array>
     <string name="pref_vpn_dns_custom">कस्टम DNS सर्वर</string>
     <string name="pref_vpn_dns_custom_summary">IP पते, कॉमा से अलग किए हुए</string>
+    <string name="pref_vpn_dns_custom_doh_summary">वैकल्पिक: नेटवर्क के DNS over HTTPS सर्वर को ब्लॉक करने पर उसकी जगह सुझाए जाते हैं</string>
+    <string name="pref_vpn_dns_doh_replaced_network">DNS over HTTPS, यहाँ ब्लॉक है: फ़िलहाल नेटवर्क के DNS का उपयोग हो रहा है</string>
+    <string name="pref_vpn_dns_doh_replaced_custom">DNS over HTTPS, यहाँ ब्लॉक है: फ़िलहाल कस्टम DNS सर्वर का उपयोग हो रहा है</string>
     <string name="pref_vpn_dns_custom_invalid">DNS सर्वर का पता अमान्य है</string>
     <string name="pref_vpn_doh">DNS over HTTPS सर्वर</string>
     <string name="pref_vpn_doh_custom">कस्टम पता</string>

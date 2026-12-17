@@ -64,6 +64,9 @@
     </string-array>
     <string name="pref_vpn_dns_custom">DNS zerbitzari pertsonalizatuak</string>
     <string name="pref_vpn_dns_custom_summary">IP helbideak, komaz bereizita</string>
+    <string name="pref_vpn_dns_custom_doh_summary">Aukerakoa: sare batek DNS over HTTPS zerbitzaria blokeatzen duenean, honen ordez eskaintzen dira</string>
+    <string name="pref_vpn_dns_doh_replaced_network">DNS over HTTPS, hemen blokeatuta: oraingoz sareko DNSa erabiltzen da</string>
+    <string name="pref_vpn_dns_doh_replaced_custom">DNS over HTTPS, hemen blokeatuta: oraingoz DNS zerbitzari pertsonalizatuak erabiltzen dira</string>
     <string name="pref_vpn_dns_custom_invalid">DNS zerbitzariaren helbidea ez da baliozkoa</string>
     <string name="pref_vpn_doh">DNS over HTTPS zerbitzaria</string>
     <string name="pref_vpn_doh_custom">Helbide pertsonalizatua</string>

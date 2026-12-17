@@ -64,6 +64,9 @@
     </string-array>
     <string name="pref_vpn_dns_custom">தனிப்பயன் DNS சேவையகங்கள்</string>
     <string name="pref_vpn_dns_custom_summary">IP முகவரிகள், கமாவால் பிரிக்கப்பட்டவை</string>
+    <string name="pref_vpn_dns_custom_doh_summary">விருப்பமானது: நெட்வொர்க் DNS over HTTPS சேவையகத்தைத் தடுக்கும்போது அதற்குப் பதிலாக வழங்கப்படும்</string>
+    <string name="pref_vpn_dns_doh_replaced_network">DNS over HTTPS, இங்கே தடுக்கப்பட்டது: இப்போதைக்கு நெட்வொர்க்கின் DNS பயன்படுத்தப்படுகிறது</string>
+    <string name="pref_vpn_dns_doh_replaced_custom">DNS over HTTPS, இங்கே தடுக்கப்பட்டது: இப்போதைக்கு தனிப்பயன் DNS சேவையகங்கள் பயன்படுத்தப்படுகின்றன</string>
     <string name="pref_vpn_dns_custom_invalid">DNS சேவையக முகவரி தவறானது</string>
     <string name="pref_vpn_doh">DNS over HTTPS சேவையகம்</string>
     <string name="pref_vpn_doh_custom">தனிப்பயன் முகவரி</string>

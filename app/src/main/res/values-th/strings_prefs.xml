@@ -64,6 +64,9 @@
     </string-array>
     <string name="pref_vpn_dns_custom">เซิร์ฟเวอร์ DNS แบบกำหนดเอง</string>
     <string name="pref_vpn_dns_custom_summary">ที่อยู่ IP คั่นด้วยเครื่องหมายจุลภาค</string>
+    <string name="pref_vpn_dns_custom_doh_summary">ไม่บังคับ: เสนอแทนเซิร์ฟเวอร์ DNS over HTTPS เมื่อเครือข่ายบล็อก</string>
+    <string name="pref_vpn_dns_doh_replaced_network">DNS over HTTPS ถูกบล็อกที่นี่: ตอนนี้ใช้ DNS ของเครือข่ายไปก่อน</string>
+    <string name="pref_vpn_dns_doh_replaced_custom">DNS over HTTPS ถูกบล็อกที่นี่: ตอนนี้ใช้เซิร์ฟเวอร์ DNS แบบกำหนดเองไปก่อน</string>
     <string name="pref_vpn_dns_custom_invalid">ที่อยู่เซิร์ฟเวอร์ DNS ไม่ถูกต้อง</string>
     <string name="pref_vpn_doh">เซิร์ฟเวอร์ DNS over HTTPS</string>
     <string name="pref_vpn_doh_custom">ที่อยู่แบบกำหนดเอง</string>

@@ -64,6 +64,9 @@
     </string-array>
     <string name="pref_vpn_dns_custom">Máy chủ DNS tùy chỉnh</string>
     <string name="pref_vpn_dns_custom_summary">Địa chỉ IP, cách nhau bằng dấu phẩy</string>
+    <string name="pref_vpn_dns_custom_doh_summary">Tùy chọn: được đề xuất thay cho máy chủ DNS over HTTPS khi mạng chặn nó</string>
+    <string name="pref_vpn_dns_doh_replaced_network">DNS over HTTPS bị chặn tại đây: đang tạm dùng DNS của mạng</string>
+    <string name="pref_vpn_dns_doh_replaced_custom">DNS over HTTPS bị chặn tại đây: đang tạm dùng máy chủ DNS tùy chỉnh</string>
     <string name="pref_vpn_dns_custom_invalid">Địa chỉ máy chủ DNS không hợp lệ</string>
     <string name="pref_vpn_doh">Máy chủ DNS over HTTPS</string>
     <string name="pref_vpn_doh_custom">Địa chỉ tùy chỉnh</string>

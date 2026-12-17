@@ -64,6 +64,9 @@
     </string-array>
     <string name="pref_vpn_dns_custom">Свои DNS-серверы</string>
     <string name="pref_vpn_dns_custom_summary">IP-адреса через запятую</string>
+    <string name="pref_vpn_dns_custom_doh_summary">Необязательно: предлагаются вместо сервера DNS over HTTPS, когда сеть его блокирует</string>
+    <string name="pref_vpn_dns_doh_replaced_network">DNS over HTTPS, здесь заблокирован: пока используется DNS сети</string>
+    <string name="pref_vpn_dns_doh_replaced_custom">DNS over HTTPS, здесь заблокирован: пока используются ваши DNS-серверы</string>
     <string name="pref_vpn_dns_custom_invalid">Недопустимый адрес DNS-сервера</string>
     <string name="pref_vpn_doh">Сервер DNS over HTTPS</string>
     <string name="pref_vpn_doh_custom">Свой адрес</string>

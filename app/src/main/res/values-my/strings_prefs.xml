@@ -64,6 +64,9 @@
     </string-array>
     <string name="pref_vpn_dns_custom">စိတ်ကြိုက် DNS ဆာဗာများ</string>
     <string name="pref_vpn_dns_custom_summary">IP လိပ်စာများကို ကော်မာ (,) ဖြင့် ခြားပါ</string>
+    <string name="pref_vpn_dns_custom_doh_summary">ရွေးချယ်နိုင်သည်။ ကွန်ရက်က DNS over HTTPS ဆာဗာကို ပိတ်ထားသောအခါ ၎င်းအစား ကမ်းလှမ်းပါမည်</string>
+    <string name="pref_vpn_dns_doh_replaced_network">DNS over HTTPS၊ ဤနေရာတွင် ပိတ်ထားသည်။ ယခုအတွက် ကွန်ရက်၏ DNS ကို အသုံးပြုနေသည်</string>
+    <string name="pref_vpn_dns_doh_replaced_custom">DNS over HTTPS၊ ဤနေရာတွင် ပိတ်ထားသည်။ ယခုအတွက် သင့်စိတ်ကြိုက် DNS ဆာဗာများကို အသုံးပြုနေသည်</string>
     <string name="pref_vpn_dns_custom_invalid">DNS ဆာဗာလိပ်စာ မမှန်ကန်ပါ</string>
     <string name="pref_vpn_doh">DNS over HTTPS ဆာဗာ</string>
     <string name="pref_vpn_doh_custom">စိတ်ကြိုက်လိပ်စာ</string>

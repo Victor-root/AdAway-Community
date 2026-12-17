@@ -130,6 +130,7 @@
     <string name="vpn_status_reconnecting">در حال اتصال مجدد</string>
     <string name="vpn_status_dns_unreachable">فعال، سرور DNS در دسترس نیست</string>
     <string name="vpn_status_dns_fallback">فعال، از DNS شبکه استفاده می‌شود</string>
+    <string name="vpn_status_dns_fallback_custom">فعال، از DNS سفارشی استفاده می‌شود</string>
     <string name="vpn_status_app_network_blocked">فعال، بدون دسترسی به شبکه</string>
     <string name="vpn_status_stopped">متوقف</string>
 
@@ -139,8 +140,11 @@
     <string name="home_blocking_waiting_for_network">در انتظار اتصال شبکه</string>
     <string name="home_blocking_reconnecting">در حال اتصال مجدد…</string>
     <string name="home_blocking_dns_unreachable">این شبکه سرور DNS over HTTPS را مسدود می‌کند، بنابراین چیزی بارگذاری نمی‌شود. از تنظیمات › سرورهای DNS سرور دیگری انتخاب کنید یا فعلاً از DNS شبکه استفاده کنید: در این صورت سایت‌هایی را که بازدید می‌کنید خواهد دید.</string>
+    <string name="home_blocking_dns_unreachable_custom">این شبکه سرور DNS over HTTPS را مسدود می‌کند، بنابراین چیزی بارگذاری نمی‌شود. از تنظیمات › سرورهای DNS سرور دیگری انتخاب کنید یا فعلاً از سرورهای DNS سفارشی استفاده کنید: چون رمزگذاری نشده‌اند، شبکه می‌تواند سایت‌هایی را که بازدید می‌کنید ببیند.</string>
     <string name="home_blocking_dns_fallback">این شبکه سرور DNS over HTTPS را مسدود می‌کند: فعلاً از DNS شبکه استفاده می‌شود و سایت‌هایی را که بازدید می‌کنید می‌بیند. سرور DNS over HTTPS به محض اینکه پاسخ دهد، خودش برمی‌گردد.</string>
+    <string name="home_blocking_dns_fallback_custom">این شبکه سرور DNS over HTTPS را مسدود می‌کند: فعلاً از سرورهای DNS سفارشی استفاده می‌شود و چون رمزگذاری نشده‌اند، شبکه می‌تواند سایت‌هایی را که بازدید می‌کنید ببیند. سرور DNS over HTTPS به محض اینکه پاسخ دهد، خودش برمی‌گردد.</string>
     <string name="home_use_network_dns">استفاده از DNS شبکه فعلاً</string>
+    <string name="home_use_custom_dns">استفاده از DNS سفارشی فعلاً</string>
     <string name="home_blocking_app_network_blocked">AdAway به شبکه دسترسی ندارد، زیرا در تنظیمات اندروید آن غیرفعال شده است و به همین دلیل چیزی بارگذاری نمی‌شود. در تنظیمات برنامه آن را مجاز کنید.</string>
     <string name="home_open_app_settings">باز کردن تنظیمات برنامه</string>
     <string name="home_blocking_consent_required">مجوز VPN لازم است: برای دادن آن، مسدودسازی تبلیغات را روشن کنید.</string>

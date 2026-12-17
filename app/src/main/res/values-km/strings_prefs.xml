@@ -64,6 +64,9 @@
     </string-array>
     <string name="pref_vpn_dns_custom">ម៉ាស៊ីនមេ DNS ផ្ទាល់ខ្លួន</string>
     <string name="pref_vpn_dns_custom_summary">អាសយដ្ឋាន IP បំបែកដោយសញ្ញាក្បៀស</string>
+    <string name="pref_vpn_dns_custom_doh_summary">ស្រេចចិត្ត៖ ផ្តល់ជូនជំនួសម៉ាស៊ីនមេ DNS over HTTPS នៅពេលបណ្តាញរារាំងវា</string>
+    <string name="pref_vpn_dns_doh_replaced_network">DNS over HTTPS ត្រូវបានរារាំងនៅទីនេះ៖ កំពុងប្រើ DNS របស់បណ្តាញសម្រាប់ពេលនេះ</string>
+    <string name="pref_vpn_dns_doh_replaced_custom">DNS over HTTPS ត្រូវបានរារាំងនៅទីនេះ៖ កំពុងប្រើម៉ាស៊ីនមេ DNS ផ្ទាល់ខ្លួនសម្រាប់ពេលនេះ</string>
     <string name="pref_vpn_dns_custom_invalid">អាសយដ្ឋានម៉ាស៊ីនមេ DNS មិនត្រឹមត្រូវ</string>
     <string name="pref_vpn_doh">ម៉ាស៊ីនមេ DNS over HTTPS</string>
     <string name="pref_vpn_doh_custom">អាសយដ្ឋានផ្ទាល់ខ្លួន</string>

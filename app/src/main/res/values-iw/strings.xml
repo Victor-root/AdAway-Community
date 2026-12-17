@@ -131,6 +131,7 @@
     <string name="vpn_status_reconnecting">מתחבר מחדש</string>
     <string name="vpn_status_dns_unreachable">פעיל, אין גישה לשרת ה-DNS</string>
     <string name="vpn_status_dns_fallback">פעיל, משתמש ב-DNS של הרשת</string>
+    <string name="vpn_status_dns_fallback_custom">פעיל, משתמש ב-DNS מותאם אישית</string>
     <string name="vpn_status_app_network_blocked">פעיל, ללא גישה לרשת</string>
     <string name="vpn_status_stopped">עצור</string>
 
@@ -140,8 +141,11 @@
     <string name="home_blocking_waiting_for_network">ממתין לחיבור רשת</string>
     <string name="home_blocking_reconnecting">מתחבר מחדש…</string>
     <string name="home_blocking_dns_unreachable">רשת זו חוסמת את שרת DNS over HTTPS, ולכן שום דבר לא נטען. בחר שרת אחר תחת העדפות › שרתי DNS, או השתמש לעת עתה ב-DNS של הרשת: הוא יראה אז את האתרים שאתה מבקר בהם.</string>
+    <string name="home_blocking_dns_unreachable_custom">רשת זו חוסמת את שרת DNS over HTTPS, ולכן שום דבר לא נטען. יש לבחור שרת אחר תחת העדפות › שרתי DNS, או להשתמש לעת עתה בשרתי ה-DNS המותאמים אישית: מכיוון שאינם מוצפנים, הרשת תוכל לראות את האתרים שמבקרים בהם.</string>
     <string name="home_blocking_dns_fallback">רשת זו חוסמת את שרת DNS over HTTPS: לעת עתה נעשה שימוש ב-DNS של הרשת והוא רואה את האתרים שאתה מבקר בהם. שרת DNS over HTTPS יחזור מעצמו ברגע שיענה.</string>
+    <string name="home_blocking_dns_fallback_custom">רשת זו חוסמת את שרת DNS over HTTPS: לעת עתה נעשה שימוש בשרתי ה-DNS המותאמים אישית ומכיוון שאינם מוצפנים, הרשת יכולה לראות את האתרים שמבקרים בהם. שרת DNS over HTTPS יחזור מעצמו ברגע שיענה.</string>
     <string name="home_use_network_dns">השתמש ב-DNS של הרשת לעת עתה</string>
+    <string name="home_use_custom_dns">להשתמש ב-DNS המותאם אישית לעת עתה</string>
     <string name="home_blocking_app_network_blocked">ל-AdAway אין גישה לרשת כי הגישה כבויה בהגדרות Android שלו, ולכן שום דבר לא נטען. אפשר אותה בהגדרות האפליקציה.</string>
     <string name="home_open_app_settings">פתח את הגדרות האפליקציה</string>
     <string name="home_blocking_consent_required">נדרשת הרשאת VPN: הפעל את חסימת הפרסומות כדי להעניק אותה.</string>

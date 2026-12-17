@@ -130,6 +130,7 @@
     <string name="vpn_status_reconnecting">yhdistää uudelleen</string>
     <string name="vpn_status_dns_unreachable">käytössä, DNS-palvelimeen ei saada yhteyttä</string>
     <string name="vpn_status_dns_fallback">käytössä, verkon DNS:ää käytetään</string>
+    <string name="vpn_status_dns_fallback_custom">käytössä, omia DNS-palvelimia käytetään</string>
     <string name="vpn_status_app_network_blocked">käytössä, ei verkkoyhteyttä</string>
     <string name="vpn_status_stopped">pysäytetty</string>
 
@@ -139,8 +140,11 @@
     <string name="home_blocking_waiting_for_network">Odotetaan verkkoyhteyttä</string>
     <string name="home_blocking_reconnecting">Yhdistetään uudelleen…</string>
     <string name="home_blocking_dns_unreachable">Tämä verkko estää DNS over HTTPS -palvelimen, joten mikään ei lataudu. Valitse toinen palvelin kohdasta Asetukset › DNS-palvelimet tai käytä toistaiseksi verkon DNS:ää: silloin se näkee käymäsi sivustot.</string>
+    <string name="home_blocking_dns_unreachable_custom">Tämä verkko estää DNS over HTTPS -palvelimen, joten mikään ei lataudu. Valitse toinen palvelin kohdasta Asetukset › DNS-palvelimet tai käytä toistaiseksi omia DNS-palvelimia: salaamattomina ne näyttävät verkolle käymäsi sivustot.</string>
     <string name="home_blocking_dns_fallback">Tämä verkko estää DNS over HTTPS -palvelimen: toistaiseksi käytetään verkon DNS:ää, joka näkee käymäsi sivustot. DNS over HTTPS -palvelin palaa itsestään heti, kun se vastaa.</string>
+    <string name="home_blocking_dns_fallback_custom">Tämä verkko estää DNS over HTTPS -palvelimen: toistaiseksi käytetään omia DNS-palvelimia, jotka salaamattomina näyttävät verkolle käymäsi sivustot. DNS over HTTPS -palvelin palaa itsestään heti, kun se vastaa.</string>
     <string name="home_use_network_dns">Käytä toistaiseksi verkon DNS:ää</string>
+    <string name="home_use_custom_dns">Käytä toistaiseksi omia DNS-palvelimia</string>
     <string name="home_blocking_app_network_blocked">AdAwaylla ei ole verkkoyhteyttä, koska se on poistettu käytöstä sen Android-asetuksissa, joten mitään ei lataudu. Salli se sovelluksen asetuksissa.</string>
     <string name="home_open_app_settings">Avaa sovelluksen asetukset</string>
     <string name="home_blocking_consent_required">VPN-lupa tarvitaan: ota mainosten esto käyttöön myöntääksesi sen.</string>

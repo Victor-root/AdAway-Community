@@ -64,6 +64,9 @@
     </string-array>
     <string name="pref_vpn_dns_custom">Egna DNS-servrar</string>
     <string name="pref_vpn_dns_custom_summary">IP-adresser, avgränsade med kommatecken</string>
+    <string name="pref_vpn_dns_custom_doh_summary">Valfritt: erbjuds i stället för DNS over HTTPS-servern när ett nätverk blockerar den</string>
+    <string name="pref_vpn_dns_doh_replaced_network">DNS over HTTPS, blockerad här: nätverkets DNS används tills vidare</string>
+    <string name="pref_vpn_dns_doh_replaced_custom">DNS over HTTPS, blockerad här: dina egna DNS-servrar används tills vidare</string>
     <string name="pref_vpn_dns_custom_invalid">Ogiltig adress till DNS-server</string>
     <string name="pref_vpn_doh">DNS over HTTPS-server</string>
     <string name="pref_vpn_doh_custom">Egen adress</string>

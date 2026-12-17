@@ -64,6 +64,9 @@
     </string-array>
     <string name="pref_vpn_dns_custom">Egendefinerte DNS-servere</string>
     <string name="pref_vpn_dns_custom_summary">IP-adresser, atskilt med komma</string>
+    <string name="pref_vpn_dns_custom_doh_summary">Valgfritt: tilbys i stedet for DNS over HTTPS-serveren når et nettverk blokkerer den</string>
+    <string name="pref_vpn_dns_doh_replaced_network">DNS over HTTPS, blokkert her: nettverkets DNS brukes inntil videre</string>
+    <string name="pref_vpn_dns_doh_replaced_custom">DNS over HTTPS, blokkert her: de egendefinerte DNS-serverne dine brukes inntil videre</string>
     <string name="pref_vpn_dns_custom_invalid">Ugyldig DNS-serveradresse</string>
     <string name="pref_vpn_doh">DNS over HTTPS-server</string>
     <string name="pref_vpn_doh_custom">Egendefinert adresse</string>

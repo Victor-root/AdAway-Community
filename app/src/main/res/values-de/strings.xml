@@ -130,6 +130,7 @@
     <string name="vpn_status_reconnecting">stellt Verbindung wieder her</string>
     <string name="vpn_status_dns_unreachable">aktiv, DNS-Server nicht erreichbar</string>
     <string name="vpn_status_dns_fallback">aktiv, DNS des Netzwerks wird verwendet</string>
+    <string name="vpn_status_dns_fallback_custom">aktiv, eigener DNS wird verwendet</string>
     <string name="vpn_status_app_network_blocked">aktiv, ohne Netzwerkzugriff</string>
     <string name="vpn_status_stopped">gestoppt</string>
 
@@ -139,8 +140,11 @@
     <string name="home_blocking_waiting_for_network">Warten auf eine Netzwerkverbindung</string>
     <string name="home_blocking_reconnecting">Verbindung wird wiederhergestellt…</string>
     <string name="home_blocking_dns_unreachable">Dieses Netzwerk blockiert den DNS-over-HTTPS-Server, daher wird nichts geladen. Wähle unter Einstellungen › DNS-Server einen anderen aus oder verwende vorerst den DNS des Netzwerks: Dieser sieht dann die Websites, die du besuchst.</string>
+    <string name="home_blocking_dns_unreachable_custom">Dieses Netzwerk blockiert den DNS-over-HTTPS-Server, daher wird nichts geladen. Wählen Sie unter Einstellungen › DNS-Server einen anderen aus oder verwenden Sie vorerst die eigenen DNS-Server: Unverschlüsselt lassen diese das Netzwerk die Websites sehen, die Sie besuchen.</string>
     <string name="home_blocking_dns_fallback">Dieses Netzwerk blockiert den DNS-over-HTTPS-Server: Vorerst wird der DNS des Netzwerks verwendet, der die Websites sieht, die du besuchst. Der DNS-over-HTTPS-Server kehrt von selbst zurück, sobald er antwortet.</string>
+    <string name="home_blocking_dns_fallback_custom">Dieses Netzwerk blockiert den DNS-over-HTTPS-Server: Vorerst werden die eigenen DNS-Server verwendet, die unverschlüsselt das Netzwerk die Websites sehen lassen, die Sie besuchen. Der DNS-over-HTTPS-Server kehrt von selbst zurück, sobald er antwortet.</string>
     <string name="home_use_network_dns">DNS des Netzwerks vorerst verwenden</string>
+    <string name="home_use_custom_dns">Eigene DNS vorerst verwenden</string>
     <string name="home_blocking_app_network_blocked">AdAway hat keinen Netzwerkzugriff, da dieser in den Android-Einstellungen deaktiviert ist, daher wird nichts geladen. Der Zugriff muss in den Einstellungen der App erlaubt werden.</string>
     <string name="home_open_app_settings">App-Einstellungen öffnen</string>
     <string name="home_blocking_consent_required">VPN-Berechtigung erforderlich: Schalte die Werbeblockierung ein, um sie zu erteilen.</string>

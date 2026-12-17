@@ -130,6 +130,7 @@
     <string name="vpn_status_reconnecting">kumokonekta muli</string>
     <string name="vpn_status_dns_unreachable">aktibo, hindi maabot ang DNS server</string>
     <string name="vpn_status_dns_fallback">aktibo, ginagamit ang DNS ng network</string>
+    <string name="vpn_status_dns_fallback_custom">aktibo, ginagamit ang custom na DNS</string>
     <string name="vpn_status_app_network_blocked">aktibo, walang access sa network</string>
     <string name="vpn_status_stopped">huminto</string>
 
@@ -139,8 +140,11 @@
     <string name="home_blocking_waiting_for_network">Naghihintay ng koneksyon sa network</string>
     <string name="home_blocking_reconnecting">Kumokonekta muli…</string>
     <string name="home_blocking_dns_unreachable">Hinaharang ng network na ito ang server ng DNS over HTTPS, kaya walang naglo-load. Pumili ng ibang server sa Mga Kagustuhan › Mga DNS server, o gamitin muna ang DNS ng network: makikita nito ang mga site na binibisita mo.</string>
+    <string name="home_blocking_dns_unreachable_custom">Hinaharang ng network na ito ang server ng DNS over HTTPS, kaya walang naglo-load. Pumili ng ibang server sa Mga Kagustuhan › Mga DNS server, o gamitin muna ang mga custom na DNS server: dahil hindi naka-encrypt, makikita ng network ang mga site na binibisita.</string>
     <string name="home_blocking_dns_fallback">Hinaharang ng network na ito ang server ng DNS over HTTPS: ang DNS ng network muna ang ginagamit at nakikita nito ang mga site na binibisita mo. Kusang babalik ang server ng DNS over HTTPS sa sandaling sumagot ito.</string>
+    <string name="home_blocking_dns_fallback_custom">Hinaharang ng network na ito ang server ng DNS over HTTPS: ang mga custom na DNS server muna ang ginagamit at, dahil hindi naka-encrypt, makikita ng network ang mga site na binibisita. Kusang babalik ang server ng DNS over HTTPS sa sandaling sumagot ito.</string>
     <string name="home_use_network_dns">Gamitin muna ang DNS ng network</string>
+    <string name="home_use_custom_dns">Gamitin muna ang custom na DNS</string>
     <string name="home_blocking_app_network_blocked">Walang access sa network ang AdAway dahil naka-off ito sa mga setting nito sa Android, kaya walang nilo-load. Payagan ito sa mga setting ng app.</string>
     <string name="home_open_app_settings">Buksan ang mga setting ng app</string>
     <string name="home_blocking_consent_required">Kailangan ng pahintulot sa VPN: i-on ang pag-block ng ad para ibigay ito.</string>

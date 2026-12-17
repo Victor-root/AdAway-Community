@@ -132,6 +132,7 @@
     <string name="vpn_status_reconnecting">jungiasi iš naujo</string>
     <string name="vpn_status_dns_unreachable">aktyvus, DNS serveris nepasiekiamas</string>
     <string name="vpn_status_dns_fallback">aktyvus, naudojamas tinklo DNS</string>
+    <string name="vpn_status_dns_fallback_custom">aktyvus, naudojami pasirinktiniai DNS</string>
     <string name="vpn_status_app_network_blocked">aktyvus, be prieigos prie tinklo</string>
     <string name="vpn_status_stopped">sustabdytas</string>
 
@@ -141,8 +142,11 @@
     <string name="home_blocking_waiting_for_network">Laukiama tinklo ryšio</string>
     <string name="home_blocking_reconnecting">Jungiamasi iš naujo…</string>
     <string name="home_blocking_dns_unreachable">Šis tinklas blokuoja DNS over HTTPS serverį, todėl niekas neįsikelia. Pasirinkite kitą skiltyje Nuostatos › DNS serveriai arba kol kas naudokite tinklo DNS: tada jis matys jūsų lankomas svetaines.</string>
+    <string name="home_blocking_dns_unreachable_custom">Šis tinklas blokuoja DNS over HTTPS serverį, todėl niekas neįsikelia. Pasirinkite kitą skiltyje Nuostatos › DNS serveriai arba kol kas naudokite pasirinktinius DNS serverius: be šifravimo jie leidžia tinklui matyti jūsų lankomas svetaines.</string>
     <string name="home_blocking_dns_fallback">Šis tinklas blokuoja DNS over HTTPS serverį: kol kas naudojamas tinklo DNS ir jis mato jūsų lankomas svetaines. DNS over HTTPS serveris grįžta pats, kai tik atsako.</string>
+    <string name="home_blocking_dns_fallback_custom">Šis tinklas blokuoja DNS over HTTPS serverį: kol kas naudojami pasirinktiniai DNS serveriai ir, be šifravimo, jie leidžia tinklui matyti jūsų lankomas svetaines. DNS over HTTPS serveris grįžta pats, kai tik atsako.</string>
     <string name="home_use_network_dns">Kol kas naudokite tinklo DNS</string>
+    <string name="home_use_custom_dns">Kol kas naudokite pasirinktinius DNS</string>
     <string name="home_blocking_app_network_blocked">AdAway neturi prieigos prie tinklo, nes ji išjungta jo Android nustatymuose, todėl niekas neįkeliama. Leiskite ją programos nustatymuose.</string>
     <string name="home_open_app_settings">Atidarykite programos nustatymus</string>
     <string name="home_blocking_consent_required">Reikalingas VPN leidimas: įjunkite reklamų blokavimą, kad jį suteiktumėte.</string>

@@ -64,6 +64,9 @@
     </string-array>
     <string name="pref_vpn_dns_custom">سرورهای DNS سفارشی</string>
     <string name="pref_vpn_dns_custom_summary">نشانی‌های IP، جداشده با ویرگول</string>
+    <string name="pref_vpn_dns_custom_doh_summary">اختیاری: هنگامی که شبکه‌ای سرور DNS over HTTPS را مسدود کند، به جای آن پیشنهاد می‌شوند</string>
+    <string name="pref_vpn_dns_doh_replaced_network">DNS over HTTPS، اینجا مسدود است: فعلاً از DNS شبکه استفاده می‌شود</string>
+    <string name="pref_vpn_dns_doh_replaced_custom">DNS over HTTPS، اینجا مسدود است: فعلاً از سرورهای DNS سفارشی استفاده می‌شود</string>
     <string name="pref_vpn_dns_custom_invalid">نشانی سرور DNS معتبر نیست</string>
     <string name="pref_vpn_doh">سرور DNS over HTTPS</string>
     <string name="pref_vpn_doh_custom">نشانی سفارشی</string>

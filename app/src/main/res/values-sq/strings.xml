@@ -130,6 +130,7 @@
     <string name="vpn_status_reconnecting">duke u rilidhur</string>
     <string name="vpn_status_dns_unreachable">aktive, serveri DNS nuk arrihet</string>
     <string name="vpn_status_dns_fallback">aktive, përdoret DNS-ja e rrjetit</string>
+    <string name="vpn_status_dns_fallback_custom">aktive, përdoren DNS-të e personalizuara</string>
     <string name="vpn_status_app_network_blocked">aktive, pa qasje në rrjet</string>
     <string name="vpn_status_stopped">e ndaluar</string>
 
@@ -139,8 +140,11 @@
     <string name="home_blocking_waiting_for_network">Në pritje të një lidhjeje rrjeti</string>
     <string name="home_blocking_reconnecting">Duke u rilidhur…</string>
     <string name="home_blocking_dns_unreachable">Ky rrjet bllokon serverin DNS over HTTPS, kështu që asgjë nuk ngarkohet. Zgjidhni një tjetër te Preferencat › Serverët DNS ose përdorni për momentin DNS-në e rrjetit: ajo do t’i shohë atëherë faqet që vizitoni.</string>
+    <string name="home_blocking_dns_unreachable_custom">Ky rrjet bllokon serverin DNS over HTTPS, kështu që asgjë nuk ngarkohet. Zgjidhni një tjetër te Preferencat › Serverët DNS ose përdorni për momentin serverët DNS të personalizuar: pa enkriptim, ata e lënë rrjetin të shohë faqet që vizitoni.</string>
     <string name="home_blocking_dns_fallback">Ky rrjet bllokon serverin DNS over HTTPS: për momentin përdoret DNS-ja e rrjetit, e cila i sheh faqet që vizitoni. Serveri DNS over HTTPS kthehet vetë sapo të përgjigjet.</string>
+    <string name="home_blocking_dns_fallback_custom">Ky rrjet bllokon serverin DNS over HTTPS: për momentin përdoren serverët DNS të personalizuar dhe, pa enkriptim, ata e lënë rrjetin të shohë faqet që vizitoni. Serveri DNS over HTTPS kthehet vetë sapo të përgjigjet.</string>
     <string name="home_use_network_dns">Përdorni DNS-në e rrjetit për momentin</string>
+    <string name="home_use_custom_dns">Përdorni DNS-të e personalizuara për momentin</string>
     <string name="home_blocking_app_network_blocked">Qasja në rrjet e AdAway është çaktivizuar në cilësimet e tij të Android.</string>
     <string name="home_open_app_settings">Hapni cilësimet e aplikacionit</string>
     <string name="home_blocking_consent_required">Nevojitet leje për VPN: aktivizoni bllokimin e reklamave për ta dhënë.</string>

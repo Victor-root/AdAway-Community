@@ -64,6 +64,9 @@
     </string-array>
     <string name="pref_vpn_dns_custom">Servidores DNS personalizados</string>
     <string name="pref_vpn_dns_custom_summary">Enderezos IP, separados por comas</string>
+    <string name="pref_vpn_dns_custom_doh_summary">Opcional: ofrécense no lugar do servidor DNS over HTTPS cando unha rede o bloquea</string>
+    <string name="pref_vpn_dns_doh_replaced_network">DNS over HTTPS, bloqueado aquí: polo de agora úsase o DNS da rede</string>
+    <string name="pref_vpn_dns_doh_replaced_custom">DNS over HTTPS, bloqueado aquí: polo de agora úsanse os servidores DNS personalizados</string>
     <string name="pref_vpn_dns_custom_invalid">Enderezo de servidor DNS non válido</string>
     <string name="pref_vpn_doh">Servidor DNS over HTTPS</string>
     <string name="pref_vpn_doh_custom">Enderezo personalizado</string>

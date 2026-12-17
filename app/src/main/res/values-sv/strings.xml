@@ -130,6 +130,7 @@
     <string name="vpn_status_reconnecting">ansluter igen</string>
     <string name="vpn_status_dns_unreachable">aktiv, DNS-servern kan inte nås</string>
     <string name="vpn_status_dns_fallback">aktiv, nätverkets DNS används</string>
+    <string name="vpn_status_dns_fallback_custom">aktiv, egna DNS-servrar används</string>
     <string name="vpn_status_app_network_blocked">aktiv, utan nätverksåtkomst</string>
     <string name="vpn_status_stopped">stoppad</string>
 
@@ -139,8 +140,11 @@
     <string name="home_blocking_waiting_for_network">Väntar på en nätverksanslutning</string>
     <string name="home_blocking_reconnecting">Ansluter igen…</string>
     <string name="home_blocking_dns_unreachable">Det här nätverket blockerar DNS over HTTPS-servern, så ingenting laddas. Välj en annan server i Inställningar › DNS-servrar eller använd nätverkets DNS tills vidare: den ser då vilka webbplatser du besöker.</string>
+    <string name="home_blocking_dns_unreachable_custom">Det här nätverket blockerar DNS over HTTPS-servern, så ingenting laddas. Välj en annan server i Inställningar › DNS-servrar eller använd dina egna DNS-servrar tills vidare: utan kryptering låter de nätverket se vilka webbplatser du besöker.</string>
     <string name="home_blocking_dns_fallback">Det här nätverket blockerar DNS over HTTPS-servern: nätverkets DNS används tills vidare och ser vilka webbplatser du besöker. DNS over HTTPS-servern kommer tillbaka av sig själv så fort den svarar.</string>
+    <string name="home_blocking_dns_fallback_custom">Det här nätverket blockerar DNS over HTTPS-servern: dina egna DNS-servrar används tills vidare och, utan kryptering, låter de nätverket se vilka webbplatser du besöker. DNS over HTTPS-servern kommer tillbaka av sig själv så fort den svarar.</string>
     <string name="home_use_network_dns">Använd nätverkets DNS tills vidare</string>
+    <string name="home_use_custom_dns">Använd egna DNS tills vidare</string>
     <string name="home_blocking_app_network_blocked">AdAway har ingen nätverksåtkomst eftersom den är avstängd i appens Android-inställningar.</string>
     <string name="home_open_app_settings">Öppna appens inställningar</string>
     <string name="home_blocking_consent_required">VPN-behörighet behövs: slå på annonsblockeringen för att ge den.</string>

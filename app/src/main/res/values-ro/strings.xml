@@ -131,6 +131,7 @@
     <string name="vpn_status_reconnecting">se reconectează</string>
     <string name="vpn_status_dns_unreachable">activ, server DNS inaccesibil</string>
     <string name="vpn_status_dns_fallback">activ, se folosește DNS-ul rețelei</string>
+    <string name="vpn_status_dns_fallback_custom">activ, se folosește DNS-ul personalizat</string>
     <string name="vpn_status_app_network_blocked">activ, fără acces la rețea</string>
     <string name="vpn_status_stopped">oprit</string>
 
@@ -140,8 +141,11 @@
     <string name="home_blocking_waiting_for_network">Se așteaptă o conexiune la rețea</string>
     <string name="home_blocking_reconnecting">Se reconectează…</string>
     <string name="home_blocking_dns_unreachable">Această rețea blochează serverul DNS over HTTPS, așa că nu se încarcă nimic. Alegeți alt server din Setări › Servere DNS sau folosiți deocamdată DNS-ul rețelei: acesta va vedea atunci site-urile pe care le vizitați.</string>
+    <string name="home_blocking_dns_unreachable_custom">Această rețea blochează serverul DNS over HTTPS, așa că nu se încarcă nimic. Alegeți alt server din Setări › Servere DNS sau folosiți deocamdată serverele DNS personalizate: necriptate, acestea permit rețelei să vadă site-urile pe care le vizitați.</string>
     <string name="home_blocking_dns_fallback">Această rețea blochează serverul DNS over HTTPS: deocamdată se folosește DNS-ul rețelei, care vede site-urile pe care le vizitați. Serverul DNS over HTTPS revine singur imediat ce răspunde.</string>
+    <string name="home_blocking_dns_fallback_custom">Această rețea blochează serverul DNS over HTTPS: deocamdată se folosesc serverele DNS personalizate care, necriptate, permit rețelei să vadă site-urile pe care le vizitați. Serverul DNS over HTTPS revine singur imediat ce răspunde.</string>
     <string name="home_use_network_dns">Folosiți deocamdată DNS-ul rețelei</string>
+    <string name="home_use_custom_dns">Folosiți deocamdată DNS-ul personalizat</string>
     <string name="home_blocking_app_network_blocked">AdAway nu are acces la rețea, fiind dezactivat în setările Android, așa că nu se încarcă nimic. Permiteți-i accesul în setările aplicației.</string>
     <string name="home_open_app_settings">Deschideți setările aplicației</string>
     <string name="home_blocking_consent_required">Permisiunea VPN este necesară: activați blocarea reclamelor pentru a o acorda.</string>

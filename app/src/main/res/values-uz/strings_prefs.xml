@@ -64,6 +64,9 @@
     </string-array>
     <string name="pref_vpn_dns_custom">Maxsus DNS serverlar</string>
     <string name="pref_vpn_dns_custom_summary">IP manzillar, vergul bilan ajratiladi</string>
+    <string name="pref_vpn_dns_custom_doh_summary">Ixtiyoriy: tarmoq DNS over HTTPS serverini bloklasa, uning oʻrniga taklif qilinadi</string>
+    <string name="pref_vpn_dns_doh_replaced_network">DNS over HTTPS, bu yerda bloklangan: hozircha tarmoqning DNS serveri ishlatilmoqda</string>
+    <string name="pref_vpn_dns_doh_replaced_custom">DNS over HTTPS, bu yerda bloklangan: hozircha maxsus DNS serverlar ishlatilmoqda</string>
     <string name="pref_vpn_dns_custom_invalid">DNS server manzili yaroqsiz</string>
     <string name="pref_vpn_doh">DNS over HTTPS serveri</string>
     <string name="pref_vpn_doh_custom">Maxsus manzil</string>

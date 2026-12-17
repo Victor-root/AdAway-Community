@@ -64,6 +64,9 @@
     </string-array>
     <string name="pref_vpn_dns_custom">自定义 DNS 服务器</string>
     <string name="pref_vpn_dns_custom_summary">IP 地址，以英文逗号分隔</string>
+    <string name="pref_vpn_dns_custom_doh_summary">可选：网络屏蔽 DNS over HTTPS 服务器时，将改用这些服务器</string>
+    <string name="pref_vpn_dns_doh_replaced_network">DNS over HTTPS，在此被屏蔽：暂时使用网络 DNS</string>
+    <string name="pref_vpn_dns_doh_replaced_custom">DNS over HTTPS，在此被屏蔽：暂时使用自定义 DNS 服务器</string>
     <string name="pref_vpn_dns_custom_invalid">DNS 服务器地址无效</string>
     <string name="pref_vpn_doh">DNS over HTTPS 服务器</string>
     <string name="pref_vpn_doh_custom">自定义地址</string>

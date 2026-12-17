@@ -64,6 +64,9 @@
     </string-array>
     <string name="pref_vpn_dns_custom">Özel DNS sunucuları</string>
     <string name="pref_vpn_dns_custom_summary">IP adresleri, virgülle ayrılmış</string>
+    <string name="pref_vpn_dns_custom_doh_summary">İsteğe bağlı: bir ağ DNS over HTTPS sunucusunu engellediğinde onun yerine önerilir</string>
+    <string name="pref_vpn_dns_doh_replaced_network">DNS over HTTPS, burada engellendi: şimdilik ağın DNS’i kullanılıyor</string>
+    <string name="pref_vpn_dns_doh_replaced_custom">DNS over HTTPS, burada engellendi: şimdilik özel DNS sunucularınız kullanılıyor</string>
     <string name="pref_vpn_dns_custom_invalid">Geçersiz DNS sunucusu adresi</string>
     <string name="pref_vpn_doh">DNS over HTTPS sunucusu</string>
     <string name="pref_vpn_doh_custom">Özel adres</string>

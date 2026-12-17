@@ -64,6 +64,9 @@
     </string-array>
     <string name="pref_vpn_dns_custom">自訂 DNS 伺服器</string>
     <string name="pref_vpn_dns_custom_summary">IP 位址，以半形逗號分隔</string>
+    <string name="pref_vpn_dns_custom_doh_summary">選用：網路封鎖 DNS over HTTPS 伺服器時，將改用這些伺服器</string>
+    <string name="pref_vpn_dns_doh_replaced_network">DNS over HTTPS，在此被封鎖：暫時使用網路 DNS</string>
+    <string name="pref_vpn_dns_doh_replaced_custom">DNS over HTTPS，在此被封鎖：暫時使用自訂 DNS 伺服器</string>
     <string name="pref_vpn_dns_custom_invalid">DNS 伺服器位址無效</string>
     <string name="pref_vpn_doh">DNS over HTTPS 伺服器</string>
     <string name="pref_vpn_doh_custom">自訂位址</string>

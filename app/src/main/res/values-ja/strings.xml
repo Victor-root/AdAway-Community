@@ -129,6 +129,7 @@
     <string name="vpn_status_reconnecting">再接続中</string>
     <string name="vpn_status_dns_unreachable">動作中、DNSサーバーに接続できません</string>
     <string name="vpn_status_dns_fallback">動作中、ネットワークのDNSを使用中</string>
+    <string name="vpn_status_dns_fallback_custom">動作中、カスタムDNSを使用中</string>
     <string name="vpn_status_app_network_blocked">動作中、ネットワークにアクセスできません</string>
     <string name="vpn_status_stopped">停止</string>
 
@@ -138,8 +139,11 @@
     <string name="home_blocking_waiting_for_network">ネットワーク接続を待っています</string>
     <string name="home_blocking_reconnecting">再接続しています…</string>
     <string name="home_blocking_dns_unreachable">このネットワークではDNS over HTTPSサーバーがブロックされているため、何も読み込まれません。「設定 › DNSサーバー」で別のサーバーを選ぶか、当面はネットワークのDNSを使用してください。その場合、アクセスしたサイトがそのDNSに知られます。</string>
+    <string name="home_blocking_dns_unreachable_custom">このネットワークではDNS over HTTPSサーバーがブロックされているため、何も読み込まれません。「設定 › DNSサーバー」で別のサーバーを選ぶか、当面はカスタムDNSサーバーを使用してください。暗号化されていないため、アクセスしたサイトがネットワークに知られます。</string>
     <string name="home_blocking_dns_fallback">このネットワークではDNS over HTTPSサーバーがブロックされています。当面はネットワークのDNSを使用しており、アクセスしたサイトがそのDNSに知られます。DNS over HTTPSサーバーは応答次第、自動的に戻ります。</string>
+    <string name="home_blocking_dns_fallback_custom">このネットワークではDNS over HTTPSサーバーがブロックされています。当面はカスタムDNSサーバーを使用しており、暗号化されていないため、アクセスしたサイトがネットワークに知られます。DNS over HTTPSサーバーは応答次第、自動的に戻ります。</string>
     <string name="home_use_network_dns">当面はネットワークのDNSを使用する</string>
+    <string name="home_use_custom_dns">当面はカスタムDNSを使用する</string>
     <string name="home_blocking_app_network_blocked">AdAwayのネットワークアクセスがAndroidの設定でオフになっているため、何も読み込まれません。アプリの設定で許可してください。</string>
     <string name="home_open_app_settings">アプリの設定を開く</string>
     <string name="home_blocking_consent_required">VPNの許可が必要です。広告ブロックをオンにして許可してください。</string>

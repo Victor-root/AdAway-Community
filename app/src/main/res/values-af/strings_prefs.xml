@@ -64,6 +64,9 @@
     </string-array>
     <string name="pref_vpn_dns_custom">Eie DNS-bedieners</string>
     <string name="pref_vpn_dns_custom_summary">IP-adresse, geskei deur kommas</string>
+    <string name="pref_vpn_dns_custom_doh_summary">Opsioneel: word in die plek van die DNS oor HTTPS-bediener aangebied wanneer ’n netwerk dit blokkeer</string>
+    <string name="pref_vpn_dns_doh_replaced_network">DNS oor HTTPS, hier geblokkeer: vir eers word die netwerk se DNS gebruik</string>
+    <string name="pref_vpn_dns_doh_replaced_custom">DNS oor HTTPS, hier geblokkeer: vir eers word die eie DNS-bedieners gebruik</string>
     <string name="pref_vpn_dns_custom_invalid">Ongeldige DNS-bedieneradres</string>
     <string name="pref_vpn_doh">DNS oor HTTPS-bediener</string>
     <string name="pref_vpn_doh_custom">Eie adres</string>

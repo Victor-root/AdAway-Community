@@ -64,6 +64,9 @@
     </string-array>
     <string name="pref_vpn_dns_custom">ഇഷ്ടാനുസൃത DNS സെർവറുകൾ</string>
     <string name="pref_vpn_dns_custom_summary">IP വിലാസങ്ങൾ, കോമ ഉപയോഗിച്ച് വേർതിരിക്കുക</string>
+    <string name="pref_vpn_dns_custom_doh_summary">ഓപ്ഷണൽ: നെറ്റ്‌വർക്ക് DNS over HTTPS സെർവറിനെ തടയുമ്പോൾ അതിന് പകരം നിർദ്ദേശിക്കും</string>
+    <string name="pref_vpn_dns_doh_replaced_network">DNS over HTTPS, ഇവിടെ തടഞ്ഞിരിക്കുന്നു: തൽക്കാലം നെറ്റ്‌വർക്കിന്റെ DNS ഉപയോഗിക്കുന്നു</string>
+    <string name="pref_vpn_dns_doh_replaced_custom">DNS over HTTPS, ഇവിടെ തടഞ്ഞിരിക്കുന്നു: തൽക്കാലം നിങ്ങളുടെ ഇഷ്ടാനുസൃത DNS സെർവറുകൾ ഉപയോഗിക്കുന്നു</string>
     <string name="pref_vpn_dns_custom_invalid">DNS സെർവർ വിലാസം അസാധുവാണ്</string>
     <string name="pref_vpn_doh">DNS over HTTPS സെർവർ</string>
     <string name="pref_vpn_doh_custom">ഇഷ്ടാനുസൃത വിലാസം</string>

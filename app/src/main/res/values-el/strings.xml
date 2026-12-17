@@ -126,6 +126,7 @@
     <string name="vpn_status_reconnecting">επανασύνδεση</string>
     <string name="vpn_status_dns_unreachable">ενεργό, ο διακομιστής DNS δεν είναι προσβάσιμος</string>
     <string name="vpn_status_dns_fallback">ενεργό, χρησιμοποιείται το DNS του δικτύου</string>
+    <string name="vpn_status_dns_fallback_custom">ενεργό, χρησιμοποιείται το προσαρμοσμένο DNS</string>
     <string name="vpn_status_app_network_blocked">ενεργό, χωρίς πρόσβαση στο δίκτυο</string>
     <string name="vpn_status_stopped">ανενεργό</string>
     <string name="home_blocking_enabled">Αποκλεισμός διαφημίσεων: ενεργός</string>
@@ -134,8 +135,11 @@
     <string name="home_blocking_waiting_for_network">Αναμονή για σύνδεση δικτύου</string>
     <string name="home_blocking_reconnecting">Επανασύνδεση…</string>
     <string name="home_blocking_dns_unreachable">Αυτό το δίκτυο αποκλείει τον διακομιστή DNS over HTTPS, επομένως δεν φορτώνεται τίποτα. Επιλέξτε άλλον διακομιστή στις Προτιμήσεις › Διακομιστές DNS ή χρησιμοποιήστε προς το παρόν το DNS του δικτύου: τότε θα βλέπει τους ιστότοπους που επισκέπτεστε.</string>
+    <string name="home_blocking_dns_unreachable_custom">Αυτό το δίκτυο αποκλείει τον διακομιστή DNS over HTTPS, επομένως δεν φορτώνεται τίποτα. Επιλέξτε άλλον διακομιστή στις Προτιμήσεις › Διακομιστές DNS ή χρησιμοποιήστε προς το παρόν τους προσαρμοσμένους διακομιστές DNS: χωρίς κρυπτογράφηση, επιτρέπουν στο δίκτυο να βλέπει τους ιστότοπους που επισκέπτεστε.</string>
     <string name="home_blocking_dns_fallback">Αυτό το δίκτυο αποκλείει τον διακομιστή DNS over HTTPS: προς το παρόν χρησιμοποιείται το DNS του δικτύου, το οποίο βλέπει τους ιστότοπους που επισκέπτεστε. Ο διακομιστής DNS over HTTPS επανέρχεται από μόνος του μόλις αποκριθεί.</string>
+    <string name="home_blocking_dns_fallback_custom">Αυτό το δίκτυο αποκλείει τον διακομιστή DNS over HTTPS: προς το παρόν χρησιμοποιούνται οι προσαρμοσμένοι διακομιστές DNS και, χωρίς κρυπτογράφηση, επιτρέπουν στο δίκτυο να βλέπει τους ιστότοπους που επισκέπτεστε. Ο διακομιστής DNS over HTTPS επανέρχεται από μόνος του μόλις αποκριθεί.</string>
     <string name="home_use_network_dns">Χρήση του DNS του δικτύου προς το παρόν</string>
+    <string name="home_use_custom_dns">Χρήση του προσαρμοσμένου DNS προς το παρόν</string>
     <string name="home_blocking_app_network_blocked">Το AdAway δεν έχει πρόσβαση στο δίκτυο, επειδή είναι απενεργοποιημένη στις ρυθμίσεις του Android, και έτσι δεν φορτώνει τίποτα. Επιτρέψτε την στις ρυθμίσεις της εφαρμογής.</string>
     <string name="home_open_app_settings">Άνοιγμα των ρυθμίσεων της εφαρμογής</string>
     <string name="home_blocking_consent_required">Απαιτείται άδεια VPN: ενεργοποιήστε τον αποκλεισμό διαφημίσεων για να την παραχωρήσετε.</string>
