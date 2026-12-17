@@ -11,6 +11,7 @@ import androidx.lifecycle.ViewModel
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import org.adaway.AppContainer
+import org.adaway.backup.RestoreMode
 import org.json.JSONException
 import java.io.File
 import java.io.IOException
@@ -31,8 +32,8 @@ class BackupRestoreViewModel(private val container: AppContainer) : ViewModel() 
     }
 
     /** Returns whether it worked. */
-    suspend fun restore(uri: Uri): Boolean = try {
-        withContext(Dispatchers.IO) { contentResolver.openInputStream(uri)?.use { container.backupFile.restore(it) } } != null
+    suspend fun restore(uri: Uri, mode: RestoreMode): Boolean = try {
+        withContext(Dispatchers.IO) { contentResolver.openInputStream(uri)?.use { container.backupFile.restore(it, mode) } } != null
     } catch (_: IOException) {
         false
     } catch (_: JSONException) {

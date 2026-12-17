@@ -14,6 +14,8 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.stateIn
+import org.json.JSONArray
+import org.json.JSONObject
 
 class SettingsRepository(private val dataStore: DataStore<Preferences>, scope: CoroutineScope) {
     val settings: Flow<Settings> = dataStore.data.map(::read)
@@ -41,6 +43,45 @@ class SettingsRepository(private val dataStore: DataStore<Preferences>, scope: C
 
     suspend fun dismissLegacyImportFailure() {
         dataStore.edit { it.remove(Keys.legacyImportFailed) }
+    }
+
+    /**
+     * The settings a backup carries, by their stored name. The blocking method, the state of the app
+     * and the web server, which needs root to set up, stay with the device.
+     */
+    suspend fun backup(): JSONObject {
+        val preferences = dataStore.data.first()
+        return JSONObject().apply {
+            for (key in Keys.backedUp) {
+                when (val value = preferences[key]) {
+                    is Set<*> -> put(key.name, JSONArray(value))
+                    null -> {}
+                    else -> put(key.name, value)
+                }
+            }
+        }
+    }
+
+    /**
+     * Takes the settings of [backup], each one only if it has the right type; the others stay as they
+     * are. [validate] gets them read and the current ones, and returns what to keep.
+     */
+    suspend fun restore(backup: JSONObject, validate: (restored: Settings, current: Settings) -> Settings) {
+        dataStore.edit { preferences ->
+            val current = read(preferences)
+            for (key in Keys.backedUp) {
+                if (!backup.has(key.name)) continue
+                @Suppress("UNCHECKED_CAST")
+                when (val value = backup.get(key.name)) {
+                    is Boolean -> if (key in Keys.booleans) preferences[key as Preferences.Key<Boolean>] = value
+                    is String -> if (key in Keys.strings) preferences[key as Preferences.Key<String>] = value
+                    is JSONArray -> if (key in Keys.stringSets) {
+                        preferences[key as Preferences.Key<Set<String>>] = (0 until value.length()).mapNotNull { value.optString(it).ifEmpty { null } }.toSet()
+                    }
+                }
+            }
+            write(preferences, validate(read(preferences), current))
+        }
     }
 
     private fun read(preferences: Preferences): Settings {
@@ -137,5 +178,16 @@ class SettingsRepository(private val dataStore: DataStore<Preferences>, scope: C
         val appUpdateCheckOnStartup = booleanPreferencesKey("app_update_check_on_startup")
         val appUpdatePeriodicCheck = booleanPreferencesKey("app_update_periodic_check")
         val diagnosticLogEnabled = booleanPreferencesKey("diagnostic_log_enabled")
+
+        val booleans = setOf(
+            vpnStartOnBoot, vpnConnectionMonitor, ipv6Enabled, webServerIcon, sourcesCheckOnStartup, sourcesPeriodicCheck,
+            sourcesAutoSync, sourcesUnmeteredOnly, appUpdateCheckOnStartup, appUpdatePeriodicCheck,
+        )
+        val strings = setOf(
+            themeMode, vpnSystemAppExclusion, vpnUserAppExclusion, vpnDnsMode, vpnCustomDnsServers, vpnDohUrl,
+            rootRedirectionIpv4, rootRedirectionIpv6,
+        )
+        val stringSets = setOf(vpnExcludedApps)
+        val backedUp: Set<Preferences.Key<*>> = booleans + strings + stringSets
     }
 }

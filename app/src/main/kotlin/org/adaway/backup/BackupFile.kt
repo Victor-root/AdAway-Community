@@ -12,6 +12,9 @@ import org.adaway.data.db.SourceFormat
 import org.adaway.data.legacy.LegacyConversion
 import org.adaway.data.legacy.LegacySource
 import org.adaway.data.legacy.LegacyUserRule
+import org.adaway.data.settings.Settings
+import org.adaway.data.settings.SettingsRepository
+import org.adaway.engine.Engine
 import org.adaway.ui.common.sourceLabel
 import org.json.JSONArray
 import org.json.JSONException
@@ -19,15 +22,25 @@ import org.json.JSONObject
 import java.io.InputStream
 import java.io.OutputStream
 
+/** What a restore does with what the app already has. */
+enum class RestoreMode {
+    /** A known source is kept, a known host takes the rule of the backup, and the settings stay. */
+    ADD,
+
+    /** The sources, the rules and the settings become those of the backup. */
+    REPLACE,
+}
+
 /**
- * The backup file of the sources and the user rules, in the JSON of the 6.x versions so that their
- * backups restore too. A restore adds to what exists: a known source is kept, a known host takes
- * the rule of the backup. Invalid entries are skipped, as the previous data is when imported.
+ * The backup file of the sources, the user rules and the settings, in the JSON of the 6.x versions
+ * so that their backups restore too; theirs carry no settings. Invalid entries are skipped, as the
+ * previous data is when imported.
  */
 class BackupFile(
     private val database: AppDatabase,
     private val conversion: LegacyConversion,
     private val state: BlockListState,
+    private val settingsRepository: SettingsRepository,
     private val resources: Resources,
 ) {
     /** Leaves [output] open. */
@@ -46,11 +59,12 @@ class BackupFile(
                 JSONObject().put(HOST, rule.host).putOpt(REDIRECT, rule.redirection).put(ENABLED, rule.enabled)
             }))
         }
+        backup.put(SETTINGS, settingsRepository.backup())
         output.write(backup.toString(INDENT).toByteArray())
     }
 
     /** Leaves [input] open. Throws a [JSONException] when the file is not a backup. */
-    suspend fun restore(input: InputStream) = withContext(Dispatchers.IO) {
+    suspend fun restore(input: InputStream, mode: RestoreMode) = withContext(Dispatchers.IO) {
         val backup = JSONObject(input.readBytes().decodeToString())
         val sources = conversion.convertSources(backup.getJSONArray(SOURCES).objects().mapNotNull(::readSource))
             .map { source ->
@@ -68,13 +82,36 @@ class BackupFile(
         val sourceDao = database.sourceDao()
         val ruleDao = database.userRuleDao()
         database.withTransaction {
-            sources.forEach { sourceDao.insertIfAbsent(it) }
-            for (rule in rules) {
-                val existing = ruleDao.findByHost(rule.host)
-                if (existing == null) ruleDao.insert(rule) else ruleDao.update(rule.copy(id = existing.id))
+            when (mode) {
+                RestoreMode.ADD -> {
+                    sources.forEach { sourceDao.insertIfAbsent(it) }
+                    for (rule in rules) {
+                        val existing = ruleDao.findByHost(rule.host)
+                        if (existing == null) ruleDao.insert(rule) else ruleDao.update(rule.copy(id = existing.id))
+                    }
+                }
+                // In the order of the backup, which is the priority order of the redirections.
+                RestoreMode.REPLACE -> {
+                    sourceDao.deleteAll()
+                    sourceDao.insertAll(sources)
+                    ruleDao.deleteAll()
+                    ruleDao.insertAll(rules)
+                }
             }
         }
+        if (mode == RestoreMode.REPLACE) backup.optJSONObject(SETTINGS)?.let { settingsRepository.restore(it, ::validSettings) }
         state.markConfigurationChanged()
+    }
+
+    /** The restored addresses that are not valid give way to the current ones. */
+    private fun validSettings(restored: Settings, current: Settings): Settings {
+        val customDns = restored.vpnCustomDnsServers.map(Engine::normalizeIpAddress)
+        return restored.copy(
+            vpnCustomDnsServers = if (null in customDns) current.vpnCustomDnsServers else customDns.filterNotNull().distinct(),
+            vpnDohUrl = restored.vpnDohUrl.takeIf { Engine.dohHost(it) != null } ?: current.vpnDohUrl,
+            rootRedirectionIpv4 = Engine.normalizeIpAddress(restored.rootRedirectionIpv4)?.takeUnless { ':' in it } ?: current.rootRedirectionIpv4,
+            rootRedirectionIpv6 = Engine.normalizeIpAddress(restored.rootRedirectionIpv6)?.takeIf { ':' in it } ?: current.rootRedirectionIpv6,
+        )
     }
 
     private fun readSource(source: JSONObject): LegacySource? = try {
@@ -104,6 +141,7 @@ class BackupFile(
 
     private companion object {
         const val SOURCES = "sources"
+        const val SETTINGS = "settings"
         const val LABEL = "label"
         const val URL = "url"
         const val ENABLED = "enabled"

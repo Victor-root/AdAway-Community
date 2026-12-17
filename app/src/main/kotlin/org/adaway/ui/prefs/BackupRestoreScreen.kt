@@ -20,6 +20,7 @@ import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.res.stringResource
 import kotlinx.coroutines.launch
 import org.adaway.R
+import org.adaway.backup.RestoreMode
 import org.adaway.system.launchOr
 import org.adaway.system.launchOrTell
 import org.adaway.ui.common.AdAwayAlertDialog
@@ -65,14 +66,9 @@ fun BackupRestoreScreen(onBack: () -> Unit) {
             exportFailed(backupFileName())
         }
     }
-    val restoreFrom = { uri: Uri? ->
-        if (uri != null) {
-            scope.launch {
-                val message = if (viewModel.restore(uri)) R.string.import_success else R.string.import_failed
-                Toast.makeText(context, resources.getString(message), Toast.LENGTH_LONG).show()
-            }
-        }
-    }
+    // The file picked, until the user says whether it replaces or adds to what the app has.
+    var restoring by rememberSaveable { mutableStateOf<Uri?>(null) }
+    val restoreFrom = { uri: Uri? -> restoring = uri }
     val restore = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument(), restoreFrom)
     val restoreWithFileManager = rememberLauncherForActivityResult(ActivityResultContracts.GetContent(), restoreFrom)
     AdAwayScreen(title = stringResource(R.string.pref_backup_restore_title), onBack = onBack) { padding ->
@@ -98,6 +94,23 @@ fun BackupRestoreScreen(onBack: () -> Unit) {
                 onClick = { restore.launchOr(restoreMimeTypes(), context) { restoreWithFileManager.launchOrTell(restoreMimeTypes().first(), context) } },
             )
         }
+    }
+    restoring?.let { uri ->
+        val restoreAs = { mode: RestoreMode ->
+            restoring = null
+            scope.launch {
+                val message = if (viewModel.restore(uri, mode)) R.string.import_success else R.string.import_failed
+                Toast.makeText(context, resources.getString(message), Toast.LENGTH_LONG).show()
+            }
+        }
+        AdAwayAlertDialog(
+            onDismissRequest = { restoring = null },
+            title = stringResource(R.string.pref_restore),
+            message = stringResource(R.string.restore_mode_message),
+            confirmButton = DialogButton(stringResource(R.string.restore_mode_replace), onClick = { restoreAs(RestoreMode.REPLACE) }),
+            dismissButton = DialogButton(stringResource(R.string.cancel), onClick = { restoring = null }),
+            neutralButton = DialogButton(stringResource(R.string.restore_mode_add), onClick = { restoreAs(RestoreMode.ADD) }),
+        )
     }
     savedTo?.let { path ->
         AdAwayAlertDialog(

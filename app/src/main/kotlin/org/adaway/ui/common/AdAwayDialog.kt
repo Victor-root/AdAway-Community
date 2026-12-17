@@ -55,8 +55,9 @@ fun AdAwayAlertDialog(
     confirmButton: DialogButton,
     dismissButton: DialogButton? = null,
     icon: Painter? = null,
+    neutralButton: DialogButton? = null,
 ) {
-    AdAwayAlertDialog(onDismissRequest, title, confirmButton, dismissButton, icon) {
+    AdAwayAlertDialog(onDismissRequest, title, confirmButton, dismissButton, icon, neutralButton) {
         DialogMessage(message)
     }
 }
@@ -69,9 +70,10 @@ fun AdAwayAlertDialog(
     confirmButton: DialogButton,
     dismissButton: DialogButton? = null,
     icon: Painter? = null,
+    neutralButton: DialogButton? = null,
     content: @Composable ColumnScope.() -> Unit,
 ) {
-    AdAwayDialog(onDismissRequest, title, confirmButton, dismissButton, icon) {
+    AdAwayDialog(onDismissRequest, title, confirmButton, dismissButton, icon, neutralButton) {
         val scroll = rememberScrollState()
         val messageFocus = remember { FocusRequester() }
         Column(

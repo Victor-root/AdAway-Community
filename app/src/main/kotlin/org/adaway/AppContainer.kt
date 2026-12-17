@@ -50,7 +50,7 @@ class AppContainer(context: Context) {
         legacyAppData = LegacyAppData(context),
         legacyConversion = legacyConversion,
     )
-    val backupFile = BackupFile(database, legacyConversion, blockListState, applicationContext.resources)
+    val backupFile = BackupFile(database, legacyConversion, blockListState, settingsRepository, applicationContext.resources)
     val rootAccess = RootAccess()
     val diagnosticLog = DiagnosticLog(context.filesDir, applicationScope, settingsRepository.settings)
     val vpnController = VpnController(applicationContext, settingsRepository, diagnosticLog)
