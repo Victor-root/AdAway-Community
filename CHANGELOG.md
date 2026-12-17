@@ -42,6 +42,7 @@
 * 📱 Gather the apps to exclude from the VPN in one screen, the user and system ones in a tab each, both excluded in the same ways: none, all but the browsers, all, or chosen one by one
 * 🔎 Search the DNS log, hide the names already blocked, and sort it by time, now its order by default
 * 🕒 Date the names of the backup files
+* 🗂️ Back up the settings too, and ask on restore whether the backup replaces the hosts sources, lists and settings, or adds its sources and lists
 
 ### 🐛 Fixed
 
@@ -59,6 +60,7 @@
 * Keep the words of the counters and tiles of the home screen whole, shrinking them instead, when the font or the display size is large
 * Install an app update with one tap, the install permission being asked before the download
 * Wrap the buttons of the Android TV headers to a second line when they do not fit
+* Tell when AdAway itself has no network access, turned off in its Android settings, instead of blaming the DNS over HTTPS server or the connection, and offer to open the app settings
 
 ## [6.6.1-c] - 2026-09-11
 
