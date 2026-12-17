@@ -7,6 +7,7 @@ use std::future::Future;
 use std::io;
 use std::net::{IpAddr, SocketAddr};
 use std::os::fd::{AsRawFd, FromRawFd, OwnedFd};
+use std::sync::atomic::{AtomicU32, Ordering};
 use std::sync::{Arc, Mutex, MutexGuard, PoisonError};
 use std::thread;
 use std::time::Duration;
@@ -33,6 +34,15 @@ const HTTP2: &[u8] = b"h2";
 const HTTP1: &[u8] = b"http/1.1";
 
 type Http1Connection = Box<BufReader<TlsStream<TcpStream>>>;
+
+/// The queries left unanswered in a row since the server last answered, by a relay or a probe: a
+/// network that starts blocking the server shows here without asking it anything more.
+static UNANSWERED_IN_A_ROW: AtomicU32 = AtomicU32::new(0);
+
+/// How many queries went unanswered in a row since the server last answered.
+pub fn unanswered_in_a_row() -> u32 {
+    UNANSWERED_IN_A_ROW.load(Ordering::Relaxed)
+}
 
 /// A new connection, in the version of HTTP the server chose.
 enum Connection {
@@ -63,6 +73,7 @@ pub fn start(url: DohUrl, addresses: Vec<IpAddr>) -> io::Result<OwnedFd> {
 
 fn start_with(url: DohUrl, addresses: Vec<IpAddr>, tls: ClientConfig) -> io::Result<OwnedFd> {
     let server = Arc::new(Server::new(url, addresses, tls)?);
+    UNANSWERED_IN_A_ROW.store(0, Ordering::Relaxed);
     let (tunnel_end, relay_end) = socket_pair()?;
     set_nonblocking(&relay_end)?;
     let runtime = runtime()?;
@@ -83,7 +94,11 @@ pub fn probe(url: DohUrl, addresses: Vec<IpAddr>) -> io::Result<bool> {
 
 fn probe_with(url: DohUrl, addresses: Vec<IpAddr>, tls: ClientConfig) -> io::Result<bool> {
     let server = Server::new(url, addresses, tls)?;
-    Ok(runtime()?.block_on(server.connect()).is_ok())
+    let reachable = runtime()?.block_on(server.connect()).is_ok();
+    if reachable {
+        UNANSWERED_IN_A_ROW.store(0, Ordering::Relaxed);
+    }
+    Ok(reachable)
 }
 
 fn runtime() -> io::Result<tokio::runtime::Runtime> {
@@ -126,8 +141,14 @@ async fn relay(server: Arc<Server>, relay_end: OwnedFd) {
                 Err(_) => server.exchange(&query).await,
             };
             // An unanswered query is retried by the app itself.
-            if let Ok(answer) = answer {
-                let _ = send_answer(&socket, &answer).await;
+            match answer {
+                Ok(answer) => {
+                    UNANSWERED_IN_A_ROW.store(0, Ordering::Relaxed);
+                    let _ = send_answer(&socket, &answer).await;
+                }
+                Err(_) => {
+                    UNANSWERED_IN_A_ROW.fetch_add(1, Ordering::Relaxed);
+                }
             }
         });
     }

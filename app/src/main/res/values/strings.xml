@@ -132,6 +132,7 @@
     <string name="vpn_status_reconnecting">reconnecting</string>
     <string name="vpn_status_dns_unreachable">active, DNS server unreachable</string>
     <string name="vpn_status_dns_fallback">active, using the network DNS</string>
+    <string name="vpn_status_dns_fallback_custom">active, using the custom DNS</string>
     <string name="vpn_status_app_network_blocked">active, without network access</string>
     <string name="vpn_status_stopped">stopped</string>
 
@@ -141,8 +142,11 @@
     <string name="home_blocking_waiting_for_network">Waiting for a network connection</string>
     <string name="home_blocking_reconnecting">Reconnecting…</string>
     <string name="home_blocking_dns_unreachable">This network blocks the DNS over HTTPS server, so nothing loads. Choose another server in Preferences, DNS servers, or use the DNS of the network for now: it will then see the sites you visit.</string>
+    <string name="home_blocking_dns_unreachable_custom">This network blocks the DNS over HTTPS server, so nothing loads. Choose another server in Preferences, DNS servers, or use your custom DNS servers for now: unencrypted, they let the network see the sites you visit.</string>
     <string name="home_blocking_dns_fallback">This network blocks the DNS over HTTPS server: the DNS of the network is used for now and sees the sites you visit. The DNS over HTTPS server comes back by itself as soon as it answers.</string>
+    <string name="home_blocking_dns_fallback_custom">This network blocks the DNS over HTTPS server: your custom DNS servers are used for now and, unencrypted, they let the network see the sites you visit. The DNS over HTTPS server comes back by itself as soon as it answers.</string>
     <string name="home_use_network_dns">Use the network DNS for now</string>
+    <string name="home_use_custom_dns">Use the custom DNS for now</string>
     <string name="home_blocking_app_network_blocked">AdAway has no network access, as it is turned off in its Android settings, so nothing loads. Allow it in the settings of the app.</string>
     <string name="home_open_app_settings">Open the app settings</string>
     <string name="home_blocking_consent_required">VPN permission needed: turn ad blocking on to grant it.</string>

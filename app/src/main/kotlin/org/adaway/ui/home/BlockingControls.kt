@@ -22,25 +22,29 @@ enum class BlockingFix(@StringRes val label: Int) {
     /** Accept that the network sees the sites visited, while the DNS over HTTPS server is blocked. */
     NETWORK_DNS(R.string.home_use_network_dns),
 
+    /** The same with the custom DNS servers. */
+    CUSTOM_DNS(R.string.home_use_custom_dns),
+
     /** Give the app back its network access, in its Android settings. */
     APP_SETTINGS(R.string.home_open_app_settings),
 }
 
-fun blockingFix(status: VpnStatus): BlockingFix? = when (status) {
-    VpnStatus.DNS_UNREACHABLE -> BlockingFix.NETWORK_DNS
+fun blockingFix(blocking: BlockingState): BlockingFix? = when (blocking.vpnStatus) {
+    VpnStatus.DNS_UNREACHABLE -> if (blocking.customDns) BlockingFix.CUSTOM_DNS else BlockingFix.NETWORK_DNS
     VpnStatus.APP_NETWORK_BLOCKED -> BlockingFix.APP_SETTINGS
     else -> null
 }
 
 /** What goes on between on and off: starting, waiting for a network, reconnecting, consent missing, DNS server or network access blocked. */
 @StringRes
-fun blockingDetail(status: VpnStatus): Int? = when (status) {
+fun blockingDetail(blocking: BlockingState): Int? = when (blocking.vpnStatus) {
     VpnStatus.STARTING -> R.string.home_blocking_starting
     VpnStatus.WAITING_FOR_NETWORK -> R.string.home_blocking_waiting_for_network
     VpnStatus.RECONNECTING -> R.string.home_blocking_reconnecting
-    VpnStatus.DNS_UNREACHABLE -> R.string.home_blocking_dns_unreachable
+    VpnStatus.DNS_UNREACHABLE -> if (blocking.customDns) R.string.home_blocking_dns_unreachable_custom else R.string.home_blocking_dns_unreachable
     VpnStatus.APP_NETWORK_BLOCKED -> R.string.home_blocking_app_network_blocked
     VpnStatus.DNS_FALLBACK -> R.string.home_blocking_dns_fallback
+    VpnStatus.DNS_FALLBACK_CUSTOM -> R.string.home_blocking_dns_fallback_custom
     VpnStatus.CONSENT_REQUIRED -> R.string.home_blocking_consent_required
     VpnStatus.RUNNING, VpnStatus.STOPPED -> null
 }

@@ -54,6 +54,7 @@ fun PreferencesScreen(navigation: PreferencesNavigation) {
     val viewModel = appViewModel(::PreferencesViewModel)
     val settings by viewModel.settings.collectAsStateWithLifecycle()
     val diagnosticLog by viewModel.diagnosticLog.collectAsStateWithLifecycle()
+    val vpnStatus by viewModel.vpnStatus.collectAsStateWithLifecycle()
     val current = settings ?: return
     val context = LocalContext.current
     var choice by rememberSaveable { mutableStateOf<PreferenceChoice?>(null) }
@@ -94,7 +95,7 @@ fun PreferencesScreen(navigation: PreferencesNavigation) {
             )
             Preference(null, null, summary = stringResource(R.string.pref_vpn_excluded_apps_description), enabled = usesVpn)
             Preference(R.drawable.ic_apps_24dp, stringResource(R.string.pref_vpn_excluded_apps), enabled = usesVpn, onClick = navigation.openExcludedApps)
-            VpnDnsPreferences(current, enabled = usesVpn, update = viewModel::update)
+            VpnDnsPreferences(current, vpnStatus, enabled = usesVpn, update = viewModel::update)
             Preference(
                 R.drawable.ic_restart_alt_24dp,
                 stringResource(R.string.pref_vpn_reset),

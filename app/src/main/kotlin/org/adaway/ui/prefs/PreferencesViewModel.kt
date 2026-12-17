@@ -10,6 +10,7 @@ import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 import org.adaway.AppContainer
+import org.adaway.vpn.VpnStatus
 import org.adaway.data.settings.BlockingMethod
 import org.adaway.data.settings.Settings
 import org.adaway.update.AppRelease
@@ -53,6 +54,9 @@ class PreferencesViewModel(private val container: AppContainer) : ViewModel() {
 
     /** Returns the latest release, or null when it cannot be known. */
     suspend fun checkAppUpdate(): AppRelease? = container.appUpdater.check()
+
+    /** Tells which DNS servers stand in for a blocked DNS over HTTPS server. */
+    val vpnStatus: StateFlow<VpnStatus> = container.vpnController.status
 
     /** False when the VPN is not running. */
     fun resetVpn(): Boolean = container.vpnController.reset()

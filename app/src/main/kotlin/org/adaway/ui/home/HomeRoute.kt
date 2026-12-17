@@ -85,7 +85,7 @@ fun HomeRoute(navigation: HomeNavigation, screen: @Composable (HomeState, HomeVi
             openPersistence = { persistenceMode = viewModel.alwaysOnMode() },
             fix = { fix ->
                 when (fix) {
-                    BlockingFix.NETWORK_DNS -> viewModel.useNetworkDns()
+                    BlockingFix.NETWORK_DNS, BlockingFix.CUSTOM_DNS -> viewModel.useStandInDns()
                     BlockingFix.APP_SETTINGS -> context.openAppDetails()
                 }
             },

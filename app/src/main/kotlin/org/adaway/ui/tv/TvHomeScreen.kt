@@ -129,7 +129,7 @@ fun TvHomeScreen(state: HomeState, viewModel: HomeViewModel, navigation: HomeNav
     // The control focused last, focused again when the screen comes back, as Android does.
     var focused by rememberSaveable { mutableStateOf(HomeControl.TOGGLE) }
     val rowEntry = if (usesVpn) HomeControl.PERSISTENCE else HomeControl.THEME
-    val offeredFix = blockingFix(state.blocking.vpnStatus)
+    val offeredFix = blockingFix(state.blocking)
     val fixOffered = offeredFix != null
     val belowFix = if (appUpdate != null) HomeControl.UPDATE else rowEntry
     val aboveRow = when {
@@ -233,7 +233,7 @@ fun TvHomeScreen(state: HomeState, viewModel: HomeViewModel, navigation: HomeNav
                         color = colors.textPrimary,
                         modifier = Modifier.padding(top = 6.dp),
                     )
-                    val detail = blockingDetail(state.blocking.vpnStatus)?.let { stringResource(it) }
+                    val detail = blockingDetail(state.blocking)?.let { stringResource(it) }
                         ?: statusMessage?.let { statusMessageText(it, usesVpn) }
                     detail?.let {
                         Text(it, style = AdAwayType.caption, color = colors.textPrimary.copy(alpha = 0.7f), modifier = Modifier.padding(top = 2.dp))

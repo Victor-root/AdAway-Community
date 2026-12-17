@@ -156,6 +156,7 @@ object Notifications {
         VpnStatus.DNS_UNREACHABLE -> R.string.vpn_status_dns_unreachable
         VpnStatus.APP_NETWORK_BLOCKED -> R.string.vpn_status_app_network_blocked
         VpnStatus.DNS_FALLBACK -> R.string.vpn_status_dns_fallback
+        VpnStatus.DNS_FALLBACK_CUSTOM -> R.string.vpn_status_dns_fallback_custom
         VpnStatus.STOPPED, VpnStatus.CONSENT_REQUIRED -> R.string.vpn_status_stopped
     }
 }

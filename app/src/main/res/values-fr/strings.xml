@@ -131,6 +131,7 @@
     <string name="vpn_status_reconnecting">reconnexion</string>
     <string name="vpn_status_dns_unreachable">activé, serveur DNS injoignable</string>
     <string name="vpn_status_dns_fallback">activé, DNS du réseau utilisé</string>
+    <string name="vpn_status_dns_fallback_custom">activé, DNS choisis utilisés</string>
     <string name="vpn_status_app_network_blocked">activé, sans accès au réseau</string>
     <string name="vpn_status_stopped">arrêté</string>
 
@@ -140,8 +141,11 @@
     <string name="home_blocking_waiting_for_network">En attente d\'une connexion réseau</string>
     <string name="home_blocking_reconnecting">Reconnexion…</string>
     <string name="home_blocking_dns_unreachable">Ce réseau bloque le serveur DNS over HTTPS, donc rien ne se charge. Choisissez un autre serveur dans Préférences › Serveurs DNS, ou utilisez le DNS du réseau pour l’instant : il verra alors les sites que vous visitez.</string>
+    <string name="home_blocking_dns_unreachable_custom">Ce réseau bloque le serveur DNS over HTTPS, donc rien ne se charge. Choisissez un autre serveur dans Préférences › Serveurs DNS, ou utilisez vos serveurs DNS choisis pour l’instant : non chiffrés, ils laissent le réseau voir les sites que vous visitez.</string>
     <string name="home_blocking_dns_fallback">Ce réseau bloque le serveur DNS over HTTPS : le DNS du réseau est utilisé pour l’instant et voit les sites que vous visitez. Le serveur DNS over HTTPS revient tout seul dès qu’il répond.</string>
+    <string name="home_blocking_dns_fallback_custom">Ce réseau bloque le serveur DNS over HTTPS : vos serveurs DNS choisis sont utilisés pour l’instant et, non chiffrés, ils laissent le réseau voir les sites que vous visitez. Le serveur DNS over HTTPS revient tout seul dès qu’il répond.</string>
     <string name="home_use_network_dns">Utiliser le DNS du réseau pour l’instant</string>
+    <string name="home_use_custom_dns">Utiliser les DNS choisis pour l’instant</string>
     <string name="home_blocking_app_network_blocked">AdAway n’a pas accès au réseau, car il est désactivé dans ses réglages Android, donc rien ne se charge. Autorisez-le dans les paramètres de l’application.</string>
     <string name="home_open_app_settings">Ouvrir les paramètres de l’application</string>
     <string name="home_blocking_consent_required">Autorisation VPN nécessaire : activez le blocage pour l\'accorder.</string>

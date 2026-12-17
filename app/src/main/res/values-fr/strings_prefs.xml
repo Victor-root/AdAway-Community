@@ -64,6 +64,9 @@
     </string-array>
     <string name="pref_vpn_dns_custom">Serveurs DNS choisis</string>
     <string name="pref_vpn_dns_custom_summary">Adresses IP, séparées par des virgules</string>
+    <string name="pref_vpn_dns_custom_doh_summary">Facultatif : proposés à la place du serveur DNS sur HTTPS quand un réseau le bloque</string>
+    <string name="pref_vpn_dns_doh_replaced_network">DNS sur HTTPS, bloqué ici : le DNS du réseau est utilisé pour l’instant</string>
+    <string name="pref_vpn_dns_doh_replaced_custom">DNS sur HTTPS, bloqué ici : vos serveurs DNS choisis sont utilisés pour l’instant</string>
     <string name="pref_vpn_dns_custom_invalid">Adresse de serveur DNS invalide</string>
     <string name="pref_vpn_doh">Serveur DNS sur HTTPS</string>
     <string name="pref_vpn_doh_custom">Adresse personnalisée</string>

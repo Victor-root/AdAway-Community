@@ -116,6 +116,9 @@ object Engine : RuleValidator {
      */
     external fun dohReachable(url: String, addresses: Array<String>): Boolean
 
+    /** How many queries the DNS over HTTPS relay left unanswered in a row since the server last answered. */
+    external fun dohUnansweredInARow(): Int
+
     /** Frees a handle whose tunnel is not running. */
     external fun destroyTunnel(handle: Long)
 

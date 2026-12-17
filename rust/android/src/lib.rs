@@ -425,6 +425,15 @@ pub extern "system" fn Java_org_adaway_engine_Engine_dohReachable<'caller>(
         .resolve::<ThrowRuntimeExAndDefault>()
 }
 
+/// How many queries the DNS over HTTPS relay left unanswered in a row since the server last answered.
+#[unsafe(no_mangle)]
+pub extern "system" fn Java_org_adaway_engine_Engine_dohUnansweredInARow<'caller>(
+    _unowned_env: EnvUnowned<'caller>,
+    _this: JObject<'caller>,
+) -> jint {
+    relay::unanswered_in_a_row().try_into().unwrap_or(jint::MAX)
+}
+
 /// The DNS over HTTPS address and the server addresses given from Kotlin.
 fn doh_server(
     env: &mut Env,

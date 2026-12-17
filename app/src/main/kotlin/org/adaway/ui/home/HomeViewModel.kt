@@ -30,8 +30,11 @@ data class SourceStats(val upToDate: Int, val pending: Int, val failed: Int) {
     val outdated: Int get() = pending + failed
 }
 
-/** How ad blocking stands. [rootBusy] while the hosts file is being installed or reverted. */
-data class BlockingState(val method: BlockingMethod, val vpnStatus: VpnStatus, val rootState: RootState, val rootBusy: Boolean) {
+/**
+ * How ad blocking stands. [rootBusy] while the hosts file is being installed or reverted.
+ * [customDns]: custom DNS servers are set, which stand in for a blocked DNS over HTTPS server.
+ */
+data class BlockingState(val method: BlockingMethod, val vpnStatus: VpnStatus, val rootState: RootState, val rootBusy: Boolean, val customDns: Boolean) {
     val active: Boolean get() = isBlockingActive(method, vpnStatus, rootState)
 }
 
@@ -52,7 +55,7 @@ class HomeViewModel(private val container: AppContainer) : ViewModel() {
         rootController.state,
         rootController.busy,
     ) { settings, status, rootState, rootBusy ->
-        BlockingState(settings.blockingMethod, status, rootState, rootBusy)
+        BlockingState(settings.blockingMethod, status, rootState, rootBusy, customDns = settings.vpnCustomDnsServers.isNotEmpty())
     }
     private val mutableConsentPrompt = MutableStateFlow(false)
 
@@ -104,9 +107,9 @@ class HomeViewModel(private val container: AppContainer) : ViewModel() {
         viewModelScope.launch { container.blockingController.enable() }
     }
 
-    /** The user accepts the DNS servers of the network while the DNS over HTTPS server is blocked. */
-    fun useNetworkDns() {
-        container.vpnController.useNetworkDns()
+    /** The user accepts plain DNS servers, the custom ones if any, while the DNS over HTTPS server is blocked. */
+    fun useStandInDns() {
+        container.vpnController.useStandInDns()
     }
 
     fun disableBlocking() {

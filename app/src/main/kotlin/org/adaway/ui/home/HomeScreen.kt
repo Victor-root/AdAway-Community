@@ -169,7 +169,7 @@ private fun HomeLayout(state: HomeState, progress: UpdateProgress?, statusMessag
                 }
                 SourcesCard(state.sources, busy, statusMessage?.let { statusMessageText(it, usesVpn) }, actions, modifier = Modifier.padding(bottom = 20.dp))
                 if (usesVpn) {
-                    blockingDetail(state.blocking.vpnStatus)?.let { detail ->
+                    blockingDetail(state.blocking)?.let { detail ->
                         BlockingStatusCard(state.blocking, detail, actions.toggleBlocking, actions.fix, modifier = Modifier.padding(bottom = 20.dp))
                     }
                 }
@@ -420,7 +420,7 @@ private fun BlockingStatusCard(blocking: BlockingState, @StringRes detail: Int, 
                     Text(stringResource(detail), style = AdAwayType.body2, color = colors.homeCardSubtitle)
                 }
             }
-            blockingFix(blocking.vpnStatus)?.let { offered ->
+            blockingFix(blocking)?.let { offered ->
                 Text(
                     stringResource(offered.label).uppercase(),
                     style = AdAwayType.button,

@@ -84,9 +84,9 @@ class VpnController(
         return true
     }
 
-    /** The user accepts the DNS servers of the network while the DNS over HTTPS server is unreachable. */
-    fun useNetworkDns() {
-        session?.useNetworkDns()
+    /** The user accepts plain DNS servers, the custom ones if any, while the DNS over HTTPS server is unreachable. */
+    fun useStandInDns() {
+        session?.useStandInDns()
     }
 
     /** As [ensureRunning], for callers in the background which can only tell the user by notification. */
