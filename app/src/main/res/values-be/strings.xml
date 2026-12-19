@@ -26,6 +26,7 @@
     <string name="undo">Адмяніць</string>
     <string name="retry_sync">Паўтарыць сінхранізацыю</string>
     <string name="sync_sources">Абнавіць hosts</string>
+    <string name="stop_sync">Спыніць абнаўленне</string>
     <string name="home_blocked_description">Рэклама і трэкеры</string>
     <string name="home_allowed_description">Выключэнні</string>
     <string name="home_redirected_description">Уласныя правілы</string>

@@ -26,6 +26,7 @@
     <string name="undo">Desfés</string>
     <string name="retry_sync">Torna a sincronitzar</string>
     <string name="sync_sources">Actualitza els amfitrions</string>
+    <string name="stop_sync">Atura l\'actualització</string>
     <string name="home_blocked_description">Anuncis i rastrejadors</string>
     <string name="home_allowed_description">Excepcions</string>
     <string name="home_redirected_description">Regles personalitzades</string>

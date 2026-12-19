@@ -23,6 +23,7 @@
     <string name="undo">Annulla</string>
     <string name="retry_sync">Riprova la sincronizzazione</string>
     <string name="sync_sources">Aggiorna gli hosts</string>
+    <string name="stop_sync">Interrompi l\'aggiornamento</string>
     <string name="home_blocked_description">Pubblicità e tracker</string>
     <string name="home_allowed_description">Eccezioni</string>
     <string name="home_redirected_description">Regole personalizzate</string>

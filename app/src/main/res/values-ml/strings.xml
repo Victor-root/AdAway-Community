@@ -26,6 +26,7 @@
     <string name="undo">പഴയപടിയാക്കുക</string>
     <string name="retry_sync">സമന്വയം വീണ്ടും ശ്രമിക്കുക</string>
     <string name="sync_sources">hosts അപ്ഡേറ്റ് ചെയ്യുക</string>
+    <string name="stop_sync">അപ്ഡേറ്റ് നിർത്തുക</string>
     <string name="home_blocked_description">പരസ്യങ്ങളും ട്രാക്കറുകളും</string>
     <string name="home_allowed_description">ഒഴിവാക്കലുകൾ</string>
     <string name="home_redirected_description">ഇഷ്ടാനുസൃത നിയമങ്ങൾ</string>

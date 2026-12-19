@@ -26,6 +26,7 @@
     <string name="undo">Võta tagasi</string>
     <string name="retry_sync">Proovi sünkroonimist uuesti</string>
     <string name="sync_sources">Värskenda hosts-allikaid</string>
+    <string name="stop_sync">Peata värskendamine</string>
     <string name="home_blocked_description">Reklaamid ja jälgijad</string>
     <string name="home_allowed_description">Erandid</string>
     <string name="home_redirected_description">Kohandatud reeglid</string>

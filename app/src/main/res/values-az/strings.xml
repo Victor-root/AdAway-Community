@@ -26,6 +26,7 @@
     <string name="undo">Geri qaytarın</string>
     <string name="retry_sync">Sinxronlaşdırmanı təkrarlayın</string>
     <string name="sync_sources">Hostları yeniləyin</string>
+    <string name="stop_sync">Yeniləməni dayandırın</string>
     <string name="home_blocked_description">Reklamlar və izləyicilər</string>
     <string name="home_allowed_description">İstisnalar</string>
     <string name="home_redirected_description">Fərdi qaydalar</string>

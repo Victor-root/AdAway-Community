@@ -26,6 +26,7 @@
     <string name="undo">செயல்தவிர்</string>
     <string name="retry_sync">மீண்டும் ஒத்திசை</string>
     <string name="sync_sources">hosts ஐப் புதுப்பி</string>
+    <string name="stop_sync">புதுப்பிப்பை நிறுத்து</string>
     <string name="home_blocked_description">விளம்பரங்கள் &amp; டிராக்கர்கள்</string>
     <string name="home_allowed_description">விதிவிலக்குகள்</string>
     <string name="home_redirected_description">தனிப்பயன் விதிகள்</string>

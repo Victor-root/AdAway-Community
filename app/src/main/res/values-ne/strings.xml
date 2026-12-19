@@ -26,6 +26,7 @@
     <string name="undo">पूर्ववत् गर्नुहोस्</string>
     <string name="retry_sync">सिङ्क फेरि प्रयास गर्नुहोस्</string>
     <string name="sync_sources">hosts अपडेट गर्नुहोस्</string>
+    <string name="stop_sync">अपडेट रोक्नुहोस्</string>
     <string name="home_blocked_description">विज्ञापन र ट्र्याकरहरू</string>
     <string name="home_allowed_description">अपवादहरू</string>
     <string name="home_redirected_description">आफ्नै नियमहरू</string>

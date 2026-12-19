@@ -26,6 +26,7 @@
     <string name="undo">មិនធ្វើវិញ</string>
     <string name="retry_sync">ព្យាយាមធ្វើសមកាលកម្មម្តងទៀត</string>
     <string name="sync_sources">ធ្វើបច្ចុប្បន្នភាពប្រភព hosts</string>
+    <string name="stop_sync">បញ្ឈប់ការធ្វើបច្ចុប្បន្នភាព</string>
     <string name="home_blocked_description">ពាណិជ្ជកម្ម និងកម្មវិធីតាមដាន</string>
     <string name="home_allowed_description">ករណីលើកលែង</string>
     <string name="home_redirected_description">ច្បាប់ផ្ទាល់ខ្លួន</string>

@@ -26,6 +26,7 @@
     <string name="undo">Kumoa</string>
     <string name="retry_sync">Yritä synkronointia uudelleen</string>
     <string name="sync_sources">Päivitä hosts-lähteet</string>
+    <string name="stop_sync">Pysäytä päivitys</string>
     <string name="home_blocked_description">Mainokset ja seuraimet</string>
     <string name="home_allowed_description">Poikkeukset</string>
     <string name="home_redirected_description">Omat säännöt</string>

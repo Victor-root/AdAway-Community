@@ -23,6 +23,7 @@
     <string name="undo">Desfacer</string>
     <string name="retry_sync">Reintentar la sincronización</string>
     <string name="sync_sources">Anovar hosts</string>
+    <string name="stop_sync">Parar l\'anovamientu</string>
     <string name="home_blocked_description">Publicidá y rastrexadores</string>
     <string name="home_allowed_description">Esceiciones</string>
     <string name="home_redirected_description">Regles personalizaes</string>

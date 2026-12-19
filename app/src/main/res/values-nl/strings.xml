@@ -26,6 +26,7 @@
     <string name="undo">Ongedaan maken</string>
     <string name="retry_sync">Opnieuw synchroniseren</string>
     <string name="sync_sources">Hostsbronnen bijwerken</string>
+    <string name="stop_sync">Bijwerken stoppen</string>
     <string name="home_blocked_description">Advertenties en trackers</string>
     <string name="home_allowed_description">Uitzonderingen</string>
     <string name="home_redirected_description">Eigen regels</string>

@@ -26,6 +26,7 @@
     <string name="undo">Deshacer</string>
     <string name="retry_sync">Reintentar sincronización</string>
     <string name="sync_sources">Actualizar hosts</string>
+    <string name="stop_sync">Detener la actualización</string>
     <string name="home_blocked_description">Anuncios y rastreadores</string>
     <string name="home_allowed_description">Excepciones</string>
     <string name="home_redirected_description">Reglas personalizadas</string>

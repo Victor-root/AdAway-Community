@@ -56,11 +56,15 @@
 * Tell which hosts sources could not be updated when the others were applied, instead of announcing a success
 * Start and stop a DNS log recording even when ad blocking is off, on phones and on Android TV, and keep telling above the log why nothing is recorded: ad blocking off, or no network
 * Keep the navigation buttons of Android readable on the screens that scroll under them
-* Keep the notifications line of the updates screen, which tells whether they are enabled
+* Keep the notifications line of the updates screen, which tells whether they are enabled, right from its first frame
 * Keep the words of the counters and tiles of the home screen whole, shrinking them instead, when the font or the display size is large
 * Install an app update with one tap, the install permission being asked before the download
 * Wrap the buttons of the Android TV headers to a second line when they do not fit
 * Tell when AdAway itself has no network access, turned off in its Android settings, instead of blaming the DNS over HTTPS server or the connection, and offer to open the app settings
+* Keep the downloaded lists of the hosts sources when a restore replaces them, so that a failed update no longer empties the block list
+* Stop a hosts sources update from its button, and at once when the Internet cannot be reached, and let every error dialog be closed
+* Notice a DNS over HTTPS address that takes the connection but answers no query
+* Open the Android TV update page at its top, on the update button
 
 ## [6.6.1-c] - 2026-09-11
 

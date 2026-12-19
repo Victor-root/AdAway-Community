@@ -26,6 +26,7 @@
     <string name="undo">بیرته کول</string>
     <string name="retry_sync">د همغږۍ بیا هڅه</string>
     <string name="sync_sources">hosts تازه کول</string>
+    <string name="stop_sync">تازه کول بند کړئ</string>
     <string name="home_blocked_description">اعلانونه او تعقیبوونکي</string>
     <string name="home_allowed_description">استثناوې</string>
     <string name="home_redirected_description">ځانګړي قواعد</string>

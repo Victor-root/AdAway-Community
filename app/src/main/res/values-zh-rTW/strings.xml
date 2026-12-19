@@ -26,6 +26,7 @@
     <string name="undo">復原</string>
     <string name="retry_sync">重試同步</string>
     <string name="sync_sources">更新 hosts</string>
+    <string name="stop_sync">停止更新</string>
     <string name="home_blocked_description">廣告與追蹤器</string>
     <string name="home_allowed_description">例外項目</string>
     <string name="home_redirected_description">自訂規則</string>

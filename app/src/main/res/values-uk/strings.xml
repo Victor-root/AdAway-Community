@@ -26,6 +26,7 @@
     <string name="undo">Скасувати дію</string>
     <string name="retry_sync">Повторити синхронізацію</string>
     <string name="sync_sources">Оновити hosts</string>
+    <string name="stop_sync">Зупинити оновлення</string>
     <string name="home_blocked_description">Реклама й трекери</string>
     <string name="home_allowed_description">Винятки</string>
     <string name="home_redirected_description">Власні правила</string>

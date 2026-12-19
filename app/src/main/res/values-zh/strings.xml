@@ -26,6 +26,7 @@
     <string name="undo">撤销</string>
     <string name="retry_sync">重试同步</string>
     <string name="sync_sources">更新 hosts</string>
+    <string name="stop_sync">停止更新</string>
     <string name="home_blocked_description">广告和跟踪器</string>
     <string name="home_allowed_description">例外项</string>
     <string name="home_redirected_description">自定义规则</string>

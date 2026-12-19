@@ -26,6 +26,7 @@
     <string name="undo">पहले जैसा करें</string>
     <string name="retry_sync">सिंक दोबारा आज़माएं</string>
     <string name="sync_sources">होस्ट अपडेट करें</string>
+    <string name="stop_sync">अपडेट रोकें</string>
     <string name="home_blocked_description">विज्ञापन और ट्रैकर</string>
     <string name="home_allowed_description">अपवाद</string>
     <string name="home_redirected_description">कस्टम नियम</string>

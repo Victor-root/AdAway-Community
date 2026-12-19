@@ -26,6 +26,7 @@
     <string name="undo">Afturkalla</string>
     <string name="retry_sync">Reyna samstillingu aftur</string>
     <string name="sync_sources">Uppfæra hýsla</string>
+    <string name="stop_sync">Stöðva uppfærsluna</string>
     <string name="home_blocked_description">Auglýsingar og rekjarar</string>
     <string name="home_allowed_description">Undantekningar</string>
     <string name="home_redirected_description">Sérsniðnar reglur</string>

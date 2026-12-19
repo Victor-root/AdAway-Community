@@ -26,6 +26,7 @@
     <string name="undo">Betal bike</string>
     <string name="retry_sync">Hevdemkirinê dîsa biceribîne</string>
     <string name="sync_sources">Hosts nûve bike</string>
+    <string name="stop_sync">Nûvekirinê rawestîne</string>
     <string name="home_blocked_description">Reklam û şopîner</string>
     <string name="home_allowed_description">Îstîsna</string>
     <string name="home_redirected_description">Rêgezên bijartî</string>

@@ -26,6 +26,7 @@
     <string name="undo">Malfari</string>
     <string name="retry_sync">Reprovi sinkronigon</string>
     <string name="sync_sources">Ĝisdatigi hosts-fontojn</string>
+    <string name="stop_sync">Haltigi la ĝisdatigon</string>
     <string name="home_blocked_description">Reklamoj kaj spuriloj</string>
     <string name="home_allowed_description">Esceptoj</string>
     <string name="home_redirected_description">Propraj reguloj</string>

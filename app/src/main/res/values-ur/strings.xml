@@ -26,6 +26,7 @@
     <string name="undo">واپس کریں</string>
     <string name="retry_sync">مطابقت پذیری دوبارہ کریں</string>
     <string name="sync_sources">hosts اپ ڈیٹ کریں</string>
+    <string name="stop_sync">اپ ڈیٹ روکیں</string>
     <string name="home_blocked_description">اشتہارات اور ٹریکرز</string>
     <string name="home_allowed_description">استثنائیں</string>
     <string name="home_redirected_description">حسب ضرورت اصول</string>

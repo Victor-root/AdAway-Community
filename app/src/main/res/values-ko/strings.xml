@@ -26,6 +26,7 @@
     <string name="undo">실행 취소</string>
     <string name="retry_sync">동기화 다시 시도</string>
     <string name="sync_sources">hosts 업데이트</string>
+    <string name="stop_sync">업데이트 중지</string>
     <string name="home_blocked_description">광고 및 트래커</string>
     <string name="home_allowed_description">예외</string>
     <string name="home_redirected_description">사용자 지정 규칙</string>

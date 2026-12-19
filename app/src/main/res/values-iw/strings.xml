@@ -26,6 +26,7 @@
     <string name="undo">בטל</string>
     <string name="retry_sync">נסה לסנכרן שוב</string>
     <string name="sync_sources">עדכון קובץ hosts</string>
+    <string name="stop_sync">עצירת העדכון</string>
     <string name="home_blocked_description">פרסומות ומעקבים</string>
     <string name="home_allowed_description">חריגים</string>
     <string name="home_redirected_description">כללים מותאמים אישית</string>

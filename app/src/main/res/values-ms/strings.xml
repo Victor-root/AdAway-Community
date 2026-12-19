@@ -26,6 +26,7 @@
     <string name="undo">Buat asal</string>
     <string name="retry_sync">Cuba segerak lagi</string>
     <string name="sync_sources">Kemas kini hosts</string>
+    <string name="stop_sync">Henti kemas kini</string>
     <string name="home_blocked_description">Iklan &amp; penjejak</string>
     <string name="home_allowed_description">Pengecualian</string>
     <string name="home_redirected_description">Peraturan tersuai</string>

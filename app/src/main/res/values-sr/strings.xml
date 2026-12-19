@@ -23,6 +23,7 @@
     <string name="undo">Опозови</string>
     <string name="retry_sync">Покушај синхронизацију поново</string>
     <string name="sync_sources">Ажурирај hosts</string>
+    <string name="stop_sync">Заустави ажурирање</string>
     <string name="home_blocked_description">Огласи и пратиоци</string>
     <string name="home_allowed_description">Изузеци</string>
     <string name="home_redirected_description">Прилагођена правила</string>

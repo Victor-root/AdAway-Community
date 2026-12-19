@@ -26,6 +26,7 @@
     <string name="undo">Desegin</string>
     <string name="retry_sync">Saiatu berriro sinkronizatzen</string>
     <string name="sync_sources">Eguneratu hosts</string>
+    <string name="stop_sync">Gelditu eguneratzea</string>
     <string name="home_blocked_description">Iragarkiak eta jarraitzaileak</string>
     <string name="home_allowed_description">Salbuespenak</string>
     <string name="home_redirected_description">Arau pertsonalizatuak</string>

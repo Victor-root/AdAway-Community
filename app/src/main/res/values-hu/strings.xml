@@ -26,6 +26,7 @@
     <string name="undo">Visszavonás</string>
     <string name="retry_sync">Szinkronizálás újra</string>
     <string name="sync_sources">Hosts frissítése</string>
+    <string name="stop_sync">Frissítés leállítása</string>
     <string name="home_blocked_description">Hirdetések és követők</string>
     <string name="home_allowed_description">Kivételek</string>
     <string name="home_redirected_description">Egyéni szabályok</string>

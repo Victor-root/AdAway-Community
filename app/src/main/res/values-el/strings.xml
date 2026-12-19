@@ -23,6 +23,7 @@
     <string name="undo">Αναίρεση</string>
     <string name="retry_sync">Επανάληψη συγχρονισμού</string>
     <string name="sync_sources">Ενημέρωση hosts</string>
+    <string name="stop_sync">Διακοπή ενημέρωσης</string>
     <string name="home_blocked_description">Διαφημίσεις και ιχνηλάτες</string>
     <string name="home_allowed_description">Εξαιρέσεις</string>
     <string name="home_redirected_description">Προσαρμοσμένοι κανόνες</string>

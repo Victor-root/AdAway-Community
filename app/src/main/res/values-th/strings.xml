@@ -26,6 +26,7 @@
     <string name="undo">เลิกทำ</string>
     <string name="retry_sync">ซิงค์อีกครั้ง</string>
     <string name="sync_sources">อัปเดต hosts</string>
+    <string name="stop_sync">หยุดอัปเดต</string>
     <string name="home_blocked_description">โฆษณาและตัวติดตาม</string>
     <string name="home_allowed_description">ข้อยกเว้น</string>
     <string name="home_redirected_description">กฎที่กำหนดเอง</string>

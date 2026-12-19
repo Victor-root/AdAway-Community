@@ -26,6 +26,7 @@
     <string name="undo">Cofnij</string>
     <string name="retry_sync">Ponów synchronizację</string>
     <string name="sync_sources">Aktualizuj źródła hosts</string>
+    <string name="stop_sync">Zatrzymaj aktualizację</string>
     <string name="home_blocked_description">Reklamy i trackery</string>
     <string name="home_allowed_description">Wyjątki</string>
     <string name="home_redirected_description">Własne reguły</string>

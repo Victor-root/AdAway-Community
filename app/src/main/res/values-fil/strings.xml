@@ -26,6 +26,7 @@
     <string name="undo">I-undo</string>
     <string name="retry_sync">Subukang i-sync ulit</string>
     <string name="sync_sources">I-update ang hosts</string>
+    <string name="stop_sync">Ihinto ang pag-update</string>
     <string name="home_blocked_description">Mga ad at tracker</string>
     <string name="home_allowed_description">Mga exception</string>
     <string name="home_redirected_description">Mga custom na panuntunan</string>

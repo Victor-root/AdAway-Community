@@ -26,6 +26,7 @@
     <string name="undo">Urungkan</string>
     <string name="retry_sync">Coba sinkronkan lagi</string>
     <string name="sync_sources">Perbarui hosts</string>
+    <string name="stop_sync">Hentikan pembaruan</string>
     <string name="home_blocked_description">Iklan &amp; pelacak</string>
     <string name="home_allowed_description">Pengecualian</string>
     <string name="home_redirected_description">Aturan khusus</string>

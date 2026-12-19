@@ -26,6 +26,7 @@
     <string name="undo">元に戻す</string>
     <string name="retry_sync">同期を再試行</string>
     <string name="sync_sources">hostsを更新</string>
+    <string name="stop_sync">更新を停止</string>
     <string name="home_blocked_description">広告とトラッカー</string>
     <string name="home_allowed_description">例外</string>
     <string name="home_redirected_description">カスタムルール</string>

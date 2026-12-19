@@ -26,6 +26,7 @@
     <string name="undo">Anular</string>
     <string name="retry_sync">Repetir sincronização</string>
     <string name="sync_sources">Atualizar hosts</string>
+    <string name="stop_sync">Parar a atualização</string>
     <string name="home_blocked_description">Anúncios e rastreadores</string>
     <string name="home_allowed_description">Exceções</string>
     <string name="home_redirected_description">Regras personalizadas</string>

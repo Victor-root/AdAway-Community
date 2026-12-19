@@ -26,6 +26,7 @@
     <string name="undo">ਅਣਕੀਤਾ ਕਰੋ</string>
     <string name="retry_sync">ਸਿੰਕ ਦੁਬਾਰਾ ਕਰੋ</string>
     <string name="sync_sources">hosts ਅੱਪਡੇਟ ਕਰੋ</string>
+    <string name="stop_sync">ਅੱਪਡੇਟ ਰੋਕੋ</string>
     <string name="home_blocked_description">ਇਸ਼ਤਿਹਾਰ ਅਤੇ ਟਰੈਕਰ</string>
     <string name="home_allowed_description">ਅਪਵਾਦ</string>
     <string name="home_redirected_description">ਕਸਟਮ ਨਿਯਮ</string>

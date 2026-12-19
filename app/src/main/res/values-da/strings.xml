@@ -26,6 +26,7 @@
     <string name="undo">Fortryd</string>
     <string name="retry_sync">Prøv synkronisering igen</string>
     <string name="sync_sources">Opdater hosts</string>
+    <string name="stop_sync">Stop opdateringen</string>
     <string name="home_blocked_description">Annoncer og sporere</string>
     <string name="home_allowed_description">Undtagelser</string>
     <string name="home_redirected_description">Egne regler</string>

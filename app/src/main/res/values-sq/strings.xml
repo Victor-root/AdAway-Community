@@ -26,6 +26,7 @@
     <string name="undo">Zhbëj</string>
     <string name="retry_sync">Provo sinkronizimin sërish</string>
     <string name="sync_sources">Përditëso hosts</string>
+    <string name="stop_sync">Ndalo përditësimin</string>
     <string name="home_blocked_description">Reklama dhe gjurmues</string>
     <string name="home_allowed_description">Përjashtime</string>
     <string name="home_redirected_description">Rregulla të personalizuara</string>

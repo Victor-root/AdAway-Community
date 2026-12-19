@@ -26,6 +26,7 @@
     <string name="undo">Hoàn tác</string>
     <string name="retry_sync">Thử đồng bộ lại</string>
     <string name="sync_sources">Cập nhật hosts</string>
+    <string name="stop_sync">Dừng cập nhật</string>
     <string name="home_blocked_description">Quảng cáo &amp; trình theo dõi</string>
     <string name="home_allowed_description">Ngoại lệ</string>
     <string name="home_redirected_description">Quy tắc tùy chỉnh</string>

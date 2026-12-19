@@ -26,6 +26,7 @@
     <string name="undo">Отмяна</string>
     <string name="retry_sync">Нов опит за синхронизиране</string>
     <string name="sync_sources">Актуализиране на hosts</string>
+    <string name="stop_sync">Спиране на актуализирането</string>
     <string name="home_blocked_description">Реклами и тракери</string>
     <string name="home_allowed_description">Изключения</string>
     <string name="home_redirected_description">Собствени правила</string>

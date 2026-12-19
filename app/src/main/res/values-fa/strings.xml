@@ -26,6 +26,7 @@
     <string name="undo">واگرد</string>
     <string name="retry_sync">تلاش مجدد برای همگام‌سازی</string>
     <string name="sync_sources">به‌روزرسانی hosts</string>
+    <string name="stop_sync">توقف به‌روزرسانی</string>
     <string name="home_blocked_description">تبلیغات و ردیاب‌ها</string>
     <string name="home_allowed_description">استثناها</string>
     <string name="home_redirected_description">قوانین سفارشی</string>

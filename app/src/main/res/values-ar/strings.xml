@@ -26,6 +26,7 @@
     <string name="undo">تراجع</string>
     <string name="retry_sync">إعادة محاولة المزامنة</string>
     <string name="sync_sources">تحديث hosts</string>
+    <string name="stop_sync">إيقاف التحديث</string>
     <string name="home_blocked_description">إعلانات ومتتبّعات</string>
     <string name="home_allowed_description">استثناءات</string>
     <string name="home_redirected_description">قواعد مخصّصة</string>

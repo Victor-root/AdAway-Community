@@ -26,6 +26,7 @@
     <string name="undo">Poništi</string>
     <string name="retry_sync">Ponovi sinkronizaciju</string>
     <string name="sync_sources">Ažuriraj hosts</string>
+    <string name="stop_sync">Zaustavi ažuriranje</string>
     <string name="home_blocked_description">Oglasi i alati za praćenje</string>
     <string name="home_allowed_description">Iznimke</string>
     <string name="home_redirected_description">Prilagođena pravila</string>

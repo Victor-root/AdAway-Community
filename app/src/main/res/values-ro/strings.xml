@@ -26,6 +26,7 @@
     <string name="undo">Reveniți</string>
     <string name="retry_sync">Reîncercați sincronizarea</string>
     <string name="sync_sources">Actualizați sursele</string>
+    <string name="stop_sync">Opriți actualizarea</string>
     <string name="home_blocked_description">Reclame și elemente de urmărire</string>
     <string name="home_allowed_description">Excepții</string>
     <string name="home_redirected_description">Reguli personalizate</string>

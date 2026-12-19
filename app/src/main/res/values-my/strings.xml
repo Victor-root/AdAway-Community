@@ -26,6 +26,7 @@
     <string name="undo">နောက်ပြန်ရန်</string>
     <string name="retry_sync">ထပ်တူပြုမှုကို ပြန်စမ်းရန်</string>
     <string name="sync_sources">hosts များကို အပ်ဒိတ်လုပ်ရန်</string>
+    <string name="stop_sync">အပ်ဒိတ်ကို ရပ်ရန်</string>
     <string name="home_blocked_description">ကြော်ငြာများနှင့် ခြေရာခံကိရိယာများ</string>
     <string name="home_allowed_description">ခြွင်းချက်များ</string>
     <string name="home_redirected_description">စိတ်ကြိုက်စည်းမျဉ်းများ</string>

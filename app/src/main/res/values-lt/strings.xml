@@ -26,6 +26,7 @@
     <string name="undo">Anuliuoti</string>
     <string name="retry_sync">Kartoti sinchronizavimą</string>
     <string name="sync_sources">Atnaujinti hosts</string>
+    <string name="stop_sync">Sustabdyti atnaujinimą</string>
     <string name="home_blocked_description">Reklamos ir sekikliai</string>
     <string name="home_allowed_description">Išimtys</string>
     <string name="home_redirected_description">Pasirinktinės taisyklės</string>

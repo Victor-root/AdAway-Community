@@ -26,6 +26,7 @@
     <string name="undo">Rückgängig</string>
     <string name="retry_sync">Erneut synchronisieren</string>
     <string name="sync_sources">Hosts aktualisieren</string>
+    <string name="stop_sync">Aktualisierung stoppen</string>
     <string name="home_blocked_description">Werbung &amp; Tracker</string>
     <string name="home_allowed_description">Ausnahmen</string>
     <string name="home_redirected_description">Eigene Regeln</string>

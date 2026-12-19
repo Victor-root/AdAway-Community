@@ -26,6 +26,7 @@
     <string name="undo">পূর্বাবস্থায় ফিরুন</string>
     <string name="retry_sync">আবার সিঙ্ক করুন</string>
     <string name="sync_sources">hosts আপডেট করুন</string>
+    <string name="stop_sync">আপডেট বন্ধ করুন</string>
     <string name="home_blocked_description">বিজ্ঞাপন ও ট্র্যাকার</string>
     <string name="home_allowed_description">ব্যতিক্রম</string>
     <string name="home_redirected_description">কাস্টম নিয়ম</string>

@@ -26,6 +26,7 @@
     <string name="undo">Qaytarish</string>
     <string name="retry_sync">Sinxronlashni takrorlash</string>
     <string name="sync_sources">Hosts manbalarini yangilash</string>
+    <string name="stop_sync">Yangilashni to\'xtating</string>
     <string name="home_blocked_description">Reklama va trekerlar</string>
     <string name="home_allowed_description">Istisnolar</string>
     <string name="home_redirected_description">Maxsus qoidalar</string>

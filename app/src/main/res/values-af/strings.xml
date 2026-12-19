@@ -26,6 +26,7 @@
     <string name="undo">Ontdoen</string>
     <string name="retry_sync">Probeer weer sinkroniseer</string>
     <string name="sync_sources">Dateer hosts op</string>
+    <string name="stop_sync">Stop die opdatering</string>
     <string name="home_blocked_description">Advertensies en spoorsnyers</string>
     <string name="home_allowed_description">Uitsonderings</string>
     <string name="home_redirected_description">Eie reëls</string>

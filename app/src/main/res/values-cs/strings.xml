@@ -26,6 +26,7 @@
     <string name="undo">Vrátit zpět</string>
     <string name="retry_sync">Zkusit synchronizaci znovu</string>
     <string name="sync_sources">Aktualizovat zdroje</string>
+    <string name="stop_sync">Zastavit aktualizaci</string>
     <string name="home_blocked_description">Reklamy a sledovače</string>
     <string name="home_allowed_description">Výjimky</string>
     <string name="home_redirected_description">Vlastní pravidla</string>

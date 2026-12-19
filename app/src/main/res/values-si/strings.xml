@@ -26,6 +26,7 @@
     <string name="undo">අස් කරන්න</string>
     <string name="retry_sync">නැවත සමමුහුර්ත කරන්න</string>
     <string name="sync_sources">hosts යාවත්කාලීන කරන්න</string>
+    <string name="stop_sync">යාවත්කාලීනය නවත්වන්න</string>
     <string name="home_blocked_description">දැන්වීම් සහ ට්‍රැකර්</string>
     <string name="home_allowed_description">ව්‍යතිරේක</string>
     <string name="home_redirected_description">අභිරුචි නීති</string>
