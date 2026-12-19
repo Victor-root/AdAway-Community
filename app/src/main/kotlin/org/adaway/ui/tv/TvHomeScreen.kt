@@ -72,6 +72,7 @@ import org.adaway.R
 import org.adaway.data.db.RuleType
 import org.adaway.data.settings.BlockingMethod
 import org.adaway.data.settings.ThemeMode
+import org.adaway.sources.isDownloading
 import org.adaway.ui.common.AdAwayAlertDialog
 import org.adaway.ui.common.DialogButton
 import org.adaway.ui.common.PastelIcon
@@ -314,14 +315,16 @@ fun TvHomeScreen(state: HomeState, viewModel: HomeViewModel, navigation: HomeNav
                                 )
                             }
                             CompositionLocalProvider(LocalRippleConfiguration provides controlHighlight(colors)) {
+                                // While downloading, the button stops it.
+                                val downloading = progress.isDownloading
                                 PastelIcon(
-                                    R.drawable.ic_sync_24dp,
+                                    if (downloading) R.drawable.ic_stop_24dp else R.drawable.ic_sync_24dp,
                                     colors.pastelBlue,
-                                    contentDescription = stringResource(R.string.sync_sources),
+                                    contentDescription = stringResource(if (downloading) R.string.stop_sync else R.string.sync_sources),
                                     modifier = control(HomeControl.SYNC).align(Alignment.CenterVertically),
                                     size = 38.dp,
                                     padding = 9.dp,
-                                    onClick = viewModel::sync,
+                                    onClick = if (downloading) viewModel::cancelSync else viewModel::sync,
                                 )
                             }
                         }

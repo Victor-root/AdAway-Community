@@ -31,6 +31,8 @@ const CONNECTIONS: usize = 4;
 const TIMEOUT: Duration = Duration::from_secs(5);
 const BUFFER_SIZE: usize = 65_536;
 const HTTP2: &[u8] = b"h2";
+/// A query for the name servers of the root zone, which every DNS server answers.
+const PROBE_QUERY: &[u8] = &[0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 1];
 const HTTP1: &[u8] = b"http/1.1";
 
 type Http1Connection = Box<BufReader<TlsStream<TcpStream>>>;
@@ -82,8 +84,9 @@ fn start_with(url: DohUrl, addresses: Vec<IpAddr>, tls: ClientConfig) -> io::Res
     Ok(tunnel_end)
 }
 
-/// Whether the server at `url` takes a connection at one of `addresses`, as the relay makes it.
-/// Some networks block the well-known servers. Blocks for the connection time.
+/// Whether the server at `url`, reached at one of `addresses` as the relay does, answers a query.
+/// Some networks block the well-known servers, and a wrong address may reach a server that takes
+/// the connection but answers no query. Blocks for the time of the answer.
 pub fn probe(url: DohUrl, addresses: Vec<IpAddr>) -> io::Result<bool> {
     probe_with(
         url,
@@ -94,7 +97,9 @@ pub fn probe(url: DohUrl, addresses: Vec<IpAddr>) -> io::Result<bool> {
 
 fn probe_with(url: DohUrl, addresses: Vec<IpAddr>, tls: ClientConfig) -> io::Result<bool> {
     let server = Server::new(url, addresses, tls)?;
-    let reachable = runtime()?.block_on(server.connect()).is_ok();
+    let reachable = runtime()?
+        .block_on(server.exchange(PROBE_QUERY))
+        .is_ok_and(|answer| !answer.is_empty());
     if reachable {
         UNANSWERED_IN_A_ROW.store(0, Ordering::Relaxed);
     }
@@ -517,7 +522,7 @@ mod tests {
     }
 
     #[test]
-    fn probes_whether_the_server_takes_a_connection() {
+    fn probes_whether_the_server_answers_a_query() {
         let (url, roots) = start_server(&[HTTP2, HTTP1]);
         assert!(
             probe_with(

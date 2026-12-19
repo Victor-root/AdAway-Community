@@ -8,6 +8,7 @@ import android.os.ParcelFileDescriptor
 import android.system.OsConstants
 import org.adaway.data.settings.DohServer
 import org.adaway.engine.Engine
+import org.adaway.system.CONNECTIVITY_CHECK_HOST
 import org.adaway.system.Notifications
 import java.io.File
 import java.io.IOException
@@ -105,13 +106,14 @@ class TunnelBuilder(private val service: VpnService, private val finalDirectory:
     }
 
     /**
-     * Whether the DNS of [network] answers the app. Android refuses it when the network access of the
-     * app is turned off in its settings. The name asked is the one Android checks the Internet with,
-     * which a network that blocks DNS over HTTPS servers by name still answers. Blocks for the time of
-     * the answer.
+     * Whether the app reaches the Internet on [network], by the host Android checks it with: asked
+     * to the DNS of the network, then connected to. Android refuses either when the network access
+     * of the app is turned off in its settings, depending on the device. Blocks for a few seconds.
      */
-    fun networkDnsAnswers(network: Network): Boolean = try {
-        network.getAllByName(CONNECTIVITY_CHECK_HOST).isNotEmpty()
+    fun reachesInternet(network: Network): Boolean = try {
+        val address = network.getAllByName(CONNECTIVITY_CHECK_HOST).first()
+        network.socketFactory.createSocket().use { it.connect(InetSocketAddress(address, HTTPS_PORT), CHECK_TIMEOUT_MILLIS) }
+        true
     } catch (_: IOException) {
         false
     }
@@ -162,8 +164,7 @@ class TunnelBuilder(private val service: VpnService, private val finalDirectory:
         const val DNS_PORT = 53
         /** Large enough for the biggest DNS answers relayed (4096 bytes) to fit in one packet. */
         const val MTU = 8192
-
-        /** The host of the default Internet check of Android. */
-        const val CONNECTIVITY_CHECK_HOST = "connectivitycheck.gstatic.com"
+        const val HTTPS_PORT = 443
+        const val CHECK_TIMEOUT_MILLIS = 5_000
     }
 }

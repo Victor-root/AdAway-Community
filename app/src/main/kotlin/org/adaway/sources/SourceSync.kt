@@ -2,6 +2,7 @@ package org.adaway.sources
 
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.ensureActive
 import kotlinx.coroutines.withContext
 import org.adaway.data.db.AppDatabase
 import org.adaway.data.db.SourceEntity
@@ -22,6 +23,9 @@ sealed interface UpdateProgress {
     data object Applying : UpdateProgress
 }
 
+/** Whether sources are being downloaded or read, which the user can stop. */
+val UpdateProgress?.isDownloading: Boolean get() = this is UpdateProgress.Downloading || this is UpdateProgress.Reading
+
 /** [appBlocked]: Android keeps the network from the app, so that no download could work. */
 class SyncReport(val attempted: Int, val failed: Int, val noNetwork: Boolean, val appBlocked: Boolean) {
     val allFailed get() = attempted > 0 && failed == attempted
@@ -32,6 +36,8 @@ class SourceSync(
     private val database: AppDatabase,
     private val downloader: SourceDownloader,
     private val files: EngineFiles,
+    /** Whether the network access of the app is known to be turned off, as the VPN finds out. */
+    private val appNetworkBlocked: () -> Boolean,
 ) {
     /** Synchronizes the enabled sources, or with [onlyPending] those never read since added or edited. */
     suspend fun sync(onlyPending: Boolean, onProgress: (UpdateProgress) -> Unit): SyncReport =
@@ -39,15 +45,21 @@ class SourceSync(
             val sources = database.sourceDao().getAll().filter { source ->
                 source.enabled && (!onlyPending || isPending(source))
             }
-            val online = downloader.hasInternet()
+            var online = downloader.hasInternet()
             var failed = 0
             var noNetwork = false
             for (source in sources) {
+                // Stopped by the user: the sources read so far keep their new lists.
+                ensureActive()
                 val error = syncSource(source, online, onProgress) ?: continue
                 failed++
-                noNetwork = noNetwork || error == SyncError.NO_NETWORK
+                if (error == SyncError.NO_NETWORK) {
+                    noNetwork = true
+                    // The next sources fail at once rather than each trying the network again.
+                    online = false
+                }
             }
-            SyncReport(attempted = sources.size, failed = failed, noNetwork = noNetwork, appBlocked = failed > 0 && downloader.isAppBlocked())
+            SyncReport(attempted = sources.size, failed = failed, noNetwork = noNetwork, appBlocked = failed > 0 && (downloader.isAppBlocked() || appNetworkBlocked()))
         }
 
     /** Whether an enabled source was never read since it was added or edited. */
@@ -105,6 +117,8 @@ class SourceSync(
         var result = downloader.download(source, target, conditional)
         for (pause in RETRY_DELAYS_MILLIS) {
             if (result !is DownloadResult.Failed || !result.isTransient()) break
+            // Not the server but the network: no use trying again.
+            if (!downloader.reachesInternet()) return DownloadResult.Failed(SyncError.NO_NETWORK)
             delay(pause)
             result = downloader.download(source, target, conditional)
         }

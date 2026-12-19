@@ -58,6 +58,7 @@ import org.adaway.blocklist.StatusMessage
 import org.adaway.data.db.RuleType
 import org.adaway.data.settings.BlockingMethod
 import org.adaway.sources.UpdateProgress
+import org.adaway.sources.isDownloading
 import org.adaway.ui.common.PastelIcon
 import org.adaway.ui.common.WordFitText
 import org.adaway.ui.common.ruleTypeDescription
@@ -79,6 +80,7 @@ private class HomeScreenActions(
     val openLog: () -> Unit,
     val openUpdate: () -> Unit,
     val sync: () -> Unit,
+    val cancelSync: () -> Unit,
     val toggleBlocking: () -> Unit,
     val openPersistence: () -> Unit,
     val fix: (BlockingFix) -> Unit,
@@ -119,6 +121,7 @@ fun HomeScreen(state: HomeState, viewModel: HomeViewModel, navigation: HomeNavig
             openLog = navigation.openLog,
             openUpdate = navigation.openUpdate,
             sync = viewModel::sync,
+            cancelSync = viewModel::cancelSync,
             toggleBlocking = blocking.toggle,
             openPersistence = blocking.openPersistence,
             fix = blocking.fix,
@@ -167,7 +170,7 @@ private fun HomeLayout(state: HomeState, progress: UpdateProgress?, statusMessag
                 if (state.legacyImportFailed) {
                     LegacyImportFailedCard(actions.dismissLegacyImportFailure, modifier = Modifier.padding(bottom = 20.dp))
                 }
-                SourcesCard(state.sources, busy, statusMessage?.let { statusMessageText(it, usesVpn) }, actions, modifier = Modifier.padding(bottom = 20.dp))
+                SourcesCard(state.sources, busy, progress.isDownloading, statusMessage?.let { statusMessageText(it, usesVpn) }, actions, modifier = Modifier.padding(bottom = 20.dp))
                 if (usesVpn) {
                     blockingDetail(state.blocking)?.let { detail ->
                         BlockingStatusCard(state.blocking, detail, actions.toggleBlocking, actions.fix, modifier = Modifier.padding(bottom = 20.dp))
@@ -310,7 +313,7 @@ private fun CounterCard(type: RuleType, count: Long, onClick: () -> Unit, modifi
 }
 
 @Composable
-private fun SourcesCard(stats: SourceStats, busy: Boolean, message: String?, actions: HomeScreenActions, modifier: Modifier) {
+private fun SourcesCard(stats: SourceStats, busy: Boolean, downloading: Boolean, message: String?, actions: HomeScreenActions, modifier: Modifier) {
     val colors = LocalAdAwayColors.current
     HomeCard(onClick = actions.openSources, modifier = modifier.fillMaxWidth()) {
         Column(modifier = Modifier.padding(16.dp)) {
@@ -329,13 +332,14 @@ private fun SourcesCard(stats: SourceStats, busy: Boolean, message: String?, act
                         color = colors.homeCardSubtitle,
                     )
                 }
+                // While downloading, the button stops it.
                 PastelIcon(
-                    R.drawable.ic_sync_24dp,
+                    if (downloading) R.drawable.ic_stop_24dp else R.drawable.ic_sync_24dp,
                     colors.pastelBlue,
-                    contentDescription = stringResource(R.string.sync_sources),
+                    contentDescription = stringResource(if (downloading) R.string.stop_sync else R.string.sync_sources),
                     size = 44.dp,
                     padding = 10.dp,
-                    onClick = actions.sync,
+                    onClick = if (downloading) actions.cancelSync else actions.sync,
                 )
             }
             if (busy) {

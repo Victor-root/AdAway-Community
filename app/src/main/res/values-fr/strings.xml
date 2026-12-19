@@ -26,6 +26,7 @@
     <string name="undo">Annuler</string>
     <string name="retry_sync">Essayer de resynchroniser</string>
     <string name="sync_sources">Mettre à jour le fichier hosts</string>
+    <string name="stop_sync">Arrêter la mise à jour</string>
     <string name="home_blocked_description">Pubs &amp; traqueurs</string>
     <string name="home_allowed_description">Exceptions</string>
     <string name="home_redirected_description">Règles personnalisées</string>

@@ -28,6 +28,7 @@
     <string name="undo">Undo</string>
     <string name="retry_sync">Retry sync</string>
     <string name="sync_sources">Update hosts</string>
+    <string name="stop_sync">Stop the update</string>
     <string name="home_blocked_description">Ads &amp; trackers</string>
     <string name="home_allowed_description">Exceptions</string>
     <string name="home_redirected_description">Custom rules</string>

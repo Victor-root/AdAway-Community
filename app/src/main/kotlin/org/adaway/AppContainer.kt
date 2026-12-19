@@ -30,6 +30,7 @@ import org.adaway.system.DiagnosticLog
 import org.adaway.update.AppUpdater
 import org.adaway.system.RootAccess
 import org.adaway.vpn.VpnController
+import org.adaway.vpn.VpnStatus
 
 private val Context.settingsDataStore by preferencesDataStore(name = "settings")
 private val Context.blockListDataStore by preferencesDataStore(name = "block_list")
@@ -64,7 +65,7 @@ class AppContainer(context: Context) {
     val userRuleRepository = UserRuleRepository(database, Engine, blockListState)
     val blockListUpdater = BlockListUpdater(
         scope = applicationScope,
-        sourceSync = SourceSync(database, SourceDownloader(context), engineFiles),
+        sourceSync = SourceSync(database, SourceDownloader(context), engineFiles) { vpnController.status.value == VpnStatus.APP_NETWORK_BLOCKED },
         compiler = BlockListCompiler(database, engineFiles, blockListState),
         statusMessages = statusMessages,
         diagnosticLog = diagnosticLog,

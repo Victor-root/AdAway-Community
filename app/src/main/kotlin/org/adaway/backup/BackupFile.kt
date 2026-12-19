@@ -8,6 +8,7 @@ import org.adaway.blocklist.BlockListState
 import org.adaway.data.db.AppDatabase
 import org.adaway.data.db.BuiltInSource
 import org.adaway.data.db.RuleType
+import org.adaway.data.db.SourceEntity
 import org.adaway.data.db.SourceFormat
 import org.adaway.data.legacy.LegacyConversion
 import org.adaway.data.legacy.LegacySource
@@ -90,10 +91,20 @@ class BackupFile(
                         if (existing == null) ruleDao.insert(rule) else ruleDao.update(rule.copy(id = existing.id))
                     }
                 }
-                // In the order of the backup, which is the priority order of the redirections.
                 RestoreMode.REPLACE -> {
-                    sourceDao.deleteAll()
-                    sourceDao.insertAll(sources)
+                    // A source already there keeps its downloaded list, unless the backup reads it another way.
+                    val existing = sourceDao.getAll().associateBy { it.url }
+                    val inBackup = sources.associateBy { it.url }
+                    val kept = existing.values.filter { current -> inBackup[current.url]?.let { readsAlike(current, it) } == true }
+                    (existing.values - kept.toSet()).forEach { sourceDao.delete(it.id) }
+                    for (source in sources) {
+                        val current = kept.firstOrNull { it.url == source.url }
+                        if (current == null) {
+                            sourceDao.insert(source)
+                        } else {
+                            sourceDao.update(current.copy(label = source.label, builtIn = source.builtIn, enabled = source.enabled))
+                        }
+                    }
                     ruleDao.deleteAll()
                     ruleDao.insertAll(rules)
                 }
@@ -102,6 +113,9 @@ class BackupFile(
         if (mode == RestoreMode.REPLACE) backup.optJSONObject(SETTINGS)?.let { settingsRepository.restore(it, ::validSettings) }
         state.markConfigurationChanged()
     }
+
+    private fun readsAlike(current: SourceEntity, restored: SourceEntity) =
+        current.format == restored.format && current.redirectsEnabled == restored.redirectsEnabled
 
     /** The restored addresses that are not valid give way to the current ones. */
     private fun validSettings(restored: Settings, current: Settings): Settings {

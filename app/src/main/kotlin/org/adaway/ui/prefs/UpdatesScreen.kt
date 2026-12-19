@@ -36,7 +36,8 @@ fun UpdatesScreen(onBack: () -> Unit, openUpdate: () -> Unit) {
     val resources = LocalResources.current
     val scope = rememberCoroutineScope()
     var checking by remember { mutableStateOf(false) }
-    var notificationsEnabled by remember { mutableStateOf(true) }
+    // Read at once, so that the line shows the right state from its first frame, and again on return from the settings.
+    var notificationsEnabled by remember { mutableStateOf(NotificationManagerCompat.from(context).areNotificationsEnabled()) }
     LifecycleResumeEffect(Unit) {
         notificationsEnabled = NotificationManagerCompat.from(context).areNotificationsEnabled()
         onPauseOrDispose {}

@@ -105,7 +105,7 @@ private fun UpdateErrorDialog(
     onHelp: () -> Unit,
     onDismiss: () -> Unit,
 ) {
-    val canRetry = error != UpdateError.APPLY_FAILED
+    val context = LocalContext.current
     val details = if (error == UpdateError.DOWNLOAD_FAILED || error == UpdateError.SOME_FAILED) {
         failedSources.mapNotNull { source ->
             source.syncError?.let { stringResource(R.string.update_error_failed_source, sourceLabel(source), syncErrorText(it, source.syncErrorStatus)) }
@@ -116,21 +116,28 @@ private fun UpdateErrorDialog(
     ErrorDialog(
         title = updateErrorTitle(error),
         text = (listOf(updateErrorText(error)) + details).joinToString("\n"),
-        confirmButton = if (canRetry) DialogButton(stringResource(R.string.retry_sync), onClick = { onDismiss(); onRetry() }) else null,
+        confirmButton = when (error) {
+            UpdateError.APPLY_FAILED -> null
+            // Retrying changes nothing until the access is given back.
+            UpdateError.APP_NETWORK_BLOCKED -> DialogButton(stringResource(R.string.home_open_app_settings), onClick = { onDismiss(); context.openAppDetails() })
+            else -> DialogButton(stringResource(R.string.retry_sync), onClick = { onDismiss(); onRetry() })
+        },
         onHelp = onHelp,
         onDismiss = onDismiss,
     )
 }
 
-/** A failure, pointing to the help. Without [confirmButton], the dialog offers to close. */
+/** A failure, pointing to the help, that can always be closed. [confirmButton] offers what to do about it. */
 @Composable
 private fun ErrorDialog(title: String, text: String, confirmButton: DialogButton?, onHelp: () -> Unit, onDismiss: () -> Unit) {
+    val close = DialogButton(stringResource(R.string.close), onClick = onDismiss)
     AdAwayAlertDialog(
         onDismissRequest = onDismiss,
         icon = painterResource(android.R.drawable.ic_dialog_alert),
         title = title,
         message = text + "\n\n" + stringResource(R.string.error_dialog_help),
-        confirmButton = confirmButton ?: DialogButton(stringResource(R.string.close), onClick = onDismiss),
-        dismissButton = DialogButton(stringResource(R.string.help), onClick = { onDismiss(); onHelp() }),
+        confirmButton = confirmButton ?: close,
+        dismissButton = close.takeIf { confirmButton != null },
+        neutralButton = DialogButton(stringResource(R.string.help), onClick = { onDismiss(); onHelp() }),
     )
 }

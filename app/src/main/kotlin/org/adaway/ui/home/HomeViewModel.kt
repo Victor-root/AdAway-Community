@@ -102,6 +102,8 @@ class HomeViewModel(private val container: AppContainer) : ViewModel() {
 
     fun sync() = updater.requestSync()
 
+    fun cancelSync() = updater.cancelSync()
+
     /** For the VPN, called once the consent is granted. */
     fun enableBlocking() {
         viewModelScope.launch { container.blockingController.enable() }

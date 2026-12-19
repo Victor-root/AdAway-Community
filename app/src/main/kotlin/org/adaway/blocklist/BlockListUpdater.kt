@@ -1,7 +1,12 @@
 package org.adaway.blocklist
 
 import android.database.sqlite.SQLiteException
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.async
+import kotlinx.coroutines.currentCoroutineContext
+import kotlinx.coroutines.ensureActive
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -49,6 +54,10 @@ class BlockListUpdater(
     private val mutableProgress = MutableStateFlow<UpdateProgress?>(null)
     private val mutableError = MutableStateFlow<UpdateError?>(null)
 
+    /** The downloads of the sources running, which the user can stop. */
+    @Volatile
+    private var download: Job? = null
+
     val progress: StateFlow<UpdateProgress?> = mutableProgress.asStateFlow()
 
     /** The failure of the last update requested from a screen, until dismissed. */
@@ -76,6 +85,11 @@ class BlockListUpdater(
         }
     }
 
+    /** Stops the downloads of the sources: the list stays as it was, with the sources read so far. */
+    fun cancelSync() {
+        download?.cancel()
+    }
+
     fun dismissError() {
         mutableError.value = null
     }
@@ -100,13 +114,23 @@ class BlockListUpdater(
         exclusive { syncAndApplyNow(onlyPending, inBackground) }
 
     private suspend fun syncAndApplyNow(onlyPending: Boolean, inBackground: Boolean): UpdateError? {
+        val sync = scope.async { sourceSync.sync(onlyPending, ::publish) }
+        download = sync
         val report = try {
-            sourceSync.sync(onlyPending, ::publish)
+            sync.await()
+        } catch (_: CancellationException) {
+            // Rethrown unless only the downloads were stopped.
+            currentCoroutineContext().ensureActive()
+            diagnosticLog.info(TAG, "Sources update stopped")
+            statusMessages.post(null)
+            return null
         } catch (exception: SQLiteException) {
             // The storage is full, for instance.
             diagnosticLog.warn(TAG, "Sources not recorded: $exception")
             statusMessages.post(null)
             return UpdateError.APPLY_FAILED
+        } finally {
+            download = null
         }
         diagnosticLog.info(TAG, "Sources synchronized: ${report.attempted - report.failed} of ${report.attempted}")
         val syncError = when {
