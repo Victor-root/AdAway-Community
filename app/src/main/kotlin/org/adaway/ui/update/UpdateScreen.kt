@@ -12,6 +12,8 @@ import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.interaction.MutableInteractionSource
+import androidx.compose.foundation.interaction.collectIsFocusedAsState
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
@@ -25,15 +27,18 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.Text
+import androidx.compose.material3.ripple
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
+import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalResources
@@ -49,6 +54,7 @@ import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import kotlinx.coroutines.launch
 import org.adaway.R
 import org.adaway.system.launchOr
 import org.adaway.ui.common.AdAwayScreen
@@ -90,6 +96,8 @@ fun UpdateScreen(onBack: () -> Unit) {
     val updateAvailable = release?.isNewer == true
     val scroll = rememberScrollState()
     val changesFocus = remember { FocusRequester() }
+    val updateFocus = remember { FocusRequester() }
+    val scope = rememberCoroutineScope()
     AdAwayScreen(title = stringResource(R.string.update_title), onBack = onBack) { padding ->
         BoxWithConstraints(modifier = Modifier.fillMaxSize().background(BrandRed).padding(padding)) {
             val iconSize = maxHeight * 0.2f
@@ -133,7 +141,12 @@ fun UpdateScreen(onBack: () -> Unit) {
                 if (current != null) {
                     DownloadProgress(current)
                 } else if (updateAvailable) {
-                    OutlinedWhiteButton(stringResource(R.string.update_update_button), update)
+                    OutlinedWhiteButton(
+                        stringResource(R.string.update_update_button),
+                        update,
+                        // Reached with the remote, the button shows the page from its top, logo included.
+                        Modifier.focusRequester(updateFocus).onFocusChanged { if (it.isFocused) scope.launch { scroll.animateScrollTo(0) } },
+                    )
                 }
                 if (release != null) {
                     Text(
@@ -155,7 +168,9 @@ fun UpdateScreen(onBack: () -> Unit) {
                         textAlign = TextAlign.Justify,
                         modifier = Modifier.fillMaxWidth().padding(start = 32.dp, top = 16.dp, end = 32.dp),
                     )
-                    if (LocalTelevision.current) LaunchedEffect(Unit) { changesFocus.requestFocus() }
+                    // On TV, the remote starts on the update button when there is one, else on the changes.
+                    val focusUpdate = updateAvailable && current == null
+                    if (LocalTelevision.current) LaunchedEffect(focusUpdate) { (if (focusUpdate) updateFocus else changesFocus).requestFocus() }
                 }
             }
         }
@@ -198,21 +213,24 @@ private fun DownloadProgress(progress: UpdateProgress) {
     )
 }
 
-/** The outlined white button of the first launch screens. */
+/** The outlined white button of the first launch screens, filled white while focused with the remote. */
 @Composable
-private fun OutlinedWhiteButton(text: String, onClick: () -> Unit) {
+private fun OutlinedWhiteButton(text: String, onClick: () -> Unit, modifier: Modifier = Modifier) {
     val shape = RoundedCornerShape(4.dp)
+    val interactions = remember { MutableInteractionSource() }
+    val focused by interactions.collectIsFocusedAsState()
     Box(
-        modifier = Modifier
+        modifier = modifier
             .fillMaxWidth()
             .padding(start = 48.dp, top = 24.dp, end = 48.dp)
             .clip(shape)
+            .background(if (focused) Color.White else Color.Transparent)
             .border(BorderStroke(2.dp, Color.White), shape)
-            .clickable(onClick = onClick)
+            .clickable(interactionSource = interactions, indication = ripple(), onClick = onClick)
             .padding(vertical = 12.dp),
         contentAlignment = Alignment.Center,
     ) {
-        Text(text.uppercase(), style = AdAwayType.button, color = Color.White)
+        Text(text.uppercase(), style = AdAwayType.button, color = if (focused) BrandRed else Color.White)
     }
 }
 
