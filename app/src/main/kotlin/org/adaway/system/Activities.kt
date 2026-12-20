@@ -13,10 +13,10 @@ import androidx.core.net.toUri
 import org.adaway.R
 
 /**
- * The package of Android TV that answers for the apps a TV lacks, such as the file picker, only
- * to tell "You don't have an app that can do this".
+ * The packages of Android TV and Google TV that answer for the apps a TV lacks, such as the file
+ * picker, only to tell "You don't have an app that can do this", or nothing at all.
  */
-private const val TV_STUBS_PACKAGE = "com.android.tv.frameworkpackagestubs"
+private val TV_STUBS_PACKAGES = setOf("com.android.tv.frameworkpackagestubs", "com.google.android.tv.frameworkpackagestubs")
 
 /**
  * Opens [intent], telling the user with [unavailable] when no app of the device can, as a TV
@@ -45,7 +45,7 @@ fun <I> ActivityResultLauncher<I>.launchOr(input: I, context: Context, fallback:
 /** Runs [start] when an app of the device, other than the stubs of Android TV, can open [intent]. */
 private fun Context.open(intent: Intent, start: () -> Unit): Boolean {
     val handled = packageManager.queryIntentActivities(intent, PackageManager.MATCH_DEFAULT_ONLY)
-        .any { it.activityInfo.packageName != TV_STUBS_PACKAGE }
+        .any { it.activityInfo.packageName !in TV_STUBS_PACKAGES }
     if (!handled) return false
     return try {
         start()

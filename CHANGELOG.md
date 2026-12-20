@@ -43,6 +43,7 @@
 * 🔎 Search the DNS log, hide the names already blocked, and sort it by time, now its order by default
 * 🕒 Date the names of the backup files
 * 🗂️ Back up the settings too, and ask on restore whether the backup replaces the hosts sources, lists and settings, or adds its sources and lists
+* 📄 Refresh, copy and save the DNS log as shown from its menu, which now tells the sort in use, and save the diagnostic log to a file
 
 ### 🐛 Fixed
 
@@ -65,6 +66,9 @@
 * Stop a hosts sources update from its button, and at once when the Internet cannot be reached, and let every error dialog be closed
 * Notice a DNS over HTTPS address that takes the connection but answers no query
 * Open the Android TV update page at its top, on the update button
+* Apply a restored backup at once
+* Keep the Wi-Fi sign-in page of public networks out of the VPN
+* Back up on Google TV devices without a file picker, instead of doing nothing
 
 ## [6.6.1-c] - 2026-09-11
 
