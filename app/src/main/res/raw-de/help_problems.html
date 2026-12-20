@@ -19,7 +19,7 @@
 <p>Wenn sich das aktive Netzwerk ändert, muss der Tunnel neu aufgebaut werden, damit DNS-Anfragen über das neue Netzwerk aufgelöst werden. Wenn das Surfen weiterhin nicht funktioniert, öffne <cite>Einstellungen › VPN-basierter Werbeblocker › VPN zurücksetzen</cite>, um die Verbindung von Grund auf neu aufzubauen. Wenn das immer wieder passiert, zeichne ein Diagnoseprotokoll auf (siehe unten) und melde das Problem.</p>
 
 <h2>Wie exportiere ich ein Diagnoseprotokoll?</h2>
-<p>Öffne <cite>Einstellungen › VPN-basierter Werbeblocker › Diagnoseprotokoll</cite>. Es zeichnet aktuelle Fehler und VPN-Ereignisse auf (Netzwerkwechsel, Neuverbindungen, Störungen), aber nicht deinen Browserverlauf, sondern nur technische Ereignisse. Es bleibt leer, bis du direkt darüber <cite>Diagnoseprotokoll aufzeichnen</cite> einschaltest. Mit <cite>Kopieren</cite> oder <cite>Teilen</cite> schickst du es mit deiner Problemmeldung ab. Tipp: Leere es zuerst mit <cite>Diagnoseprotokoll leeren</cite> und stelle das Problem dann nach, damit das Protokoll möglichst übersichtlich bleibt.</p>
+<p>Öffne <cite>Einstellungen › VPN-basierter Werbeblocker › Diagnoseprotokoll</cite>. Es zeichnet aktuelle Fehler und VPN-Ereignisse auf (Netzwerkwechsel, Neuverbindungen, Störungen), aber nicht deinen Browserverlauf, sondern nur technische Ereignisse. Es bleibt leer, bis du direkt darüber <cite>Diagnoseprotokoll aufzeichnen</cite> einschaltest. Mit <cite>Kopieren</cite>, <cite>Teilen</cite> oder <cite>Speichern</cite> schickst du es mit deiner Problemmeldung ab. Tipp: Leere es zuerst mit <cite>Diagnoseprotokoll leeren</cite> und stelle das Problem dann nach, damit das Protokoll möglichst übersichtlich bleibt.</p>
 
 <h2>Chrome zeigt weiterhin Werbung an</h2>
 <p>Chrome kann sein eigenes <cite>Sicheres DNS</cite> (DNS over HTTPS) verwenden, das AdAway umgeht. Öffne in Chrome <cite>Einstellungen › Datenschutz und Sicherheit › Sicheres DNS verwenden</cite> und schalte es aus. Dasselbe gilt für jede App und für die Systemeinstellung <cite>Privates DNS</cite>. Im VPN-Modus kann AdAway DNS selbst verschlüsseln: siehe <cite>Welche DNS-Server nutzt das VPN?</cite> in den FAQ.</p>
@@ -29,6 +29,12 @@
 
 <h2>Eine App funktioniert nach dem Aktivieren von AdAway nicht mehr</h2>
 <p>Manche Apps funktionieren nicht, wenn ein Hostname blockiert ist, den sie benötigen. Finde im <cite>DNS-Protokoll</cite> heraus, welchen Hostnamen die App braucht, und füge ihn zu deiner Liste <cite>Erlaubt</cite> hinzu. Danach sollte die App wieder funktionieren.</p>
+
+<h2>Ein Hostname meiner Liste Erlaubt wird weiterhin blockiert</h2>
+<p>AdAway lässt ihn durch, aber ein anderer Filter nach AdAway kann ihn trotzdem blockieren: ein filternder DNS-Server, der unter <cite>Einstellungen › VPN-basierter Werbeblocker › DNS-Server</cite> gewählt wurde (etwa HaGeZi, AdGuard DNS oder NextDNS), der Router bzw. die Internetbox oder eine andere App auf dem Gerät. Eine von AdAway blockierte Website scheitert mit dem Fehler „Name nicht aufgelöst“, während ein Fehler „Verbindung abgelehnt“ oder eine Blockierseite meist von einem anderen Filter stammt. Zur Prüfung die Werbeblockierung pausieren: Bleibt die Website weiterhin blockiert, stammt die Blockierung nicht von AdAway.</p>
+
+<h2>Die Anmeldeseite eines öffentlichen WLANs bleibt leer</h2>
+<p>Hotels, Bahnhöfe und Geschäfte zeigen oft eine Anmeldeseite an, bevor sie Zugang zum Internet geben. Android öffnet sie in einer eigenen Anmelde-App, die AdAway aus seinem VPN heraushält. Bleibt die Seite trotzdem leer, die Werbeblockierung pausieren, sich anmelden und sie danach wieder einschalten. Blockiert das Netzwerk anschließend den gewählten DNS-over-HTTPS-Server, bietet AdAway an, stattdessen andere DNS-Server zu verwenden.</p>
 
 <h2>Das Anwenden der Hosts-Datei schlägt fehl (Root-Modus)</h2>
 <p>Neuere Android-Versionen verwenden eine schreibgeschützte Partition <code>/system</code>, daher kann AdAway dort nicht direkt schreiben. Wenn du Magisk nutzt, aktiviere das Modul <cite>Systemless Hosts</cite>, starte das Gerät neu und wende die Änderungen erneut an. Wenn du kein Root verwendest, wechsle stattdessen in den VPN-Modus, der keine Änderung am System erfordert.</p>

@@ -19,7 +19,7 @@
 <p>Saat jaringan aktif berubah, terowongan VPN harus dibangun ulang agar DNS diselesaikan dari jaringan yang baru. Jika penelusuran tetap bermasalah, buka <cite>Preferensi › VPN › Setel ulang VPN</cite> untuk membangun ulang koneksi dari awal. Jika masalah terus berulang, rekam log diagnostik (lihat di bawah) dan laporkan.</p>
 
 <h2>Bagaimana cara mengekspor log diagnostik?</h2>
-<p>Buka <cite>Preferensi › VPN › Log diagnostik</cite>. Log ini merekam error dan kejadian VPN terbaru (perpindahan jaringan, sambungan ulang, kegagalan), bukan riwayat penelusuran Anda, hanya kejadian teknis. Log tetap kosong sampai Anda mengaktifkan <cite>Rekam log diagnostik</cite> tepat di atasnya. Gunakan <cite>Salin</cite> atau <cite>Bagikan</cite> untuk mengirimkannya saat melaporkan masalah. Tips: pilih <cite>Hapus log diagnostik</cite> terlebih dahulu, lalu reproduksi masalahnya agar log lebih terfokus.</p>
+<p>Buka <cite>Preferensi › VPN › Log diagnostik</cite>. Log ini merekam error dan kejadian VPN terbaru (perpindahan jaringan, sambungan ulang, kegagalan), bukan riwayat penelusuran Anda, hanya kejadian teknis. Log tetap kosong sampai Anda mengaktifkan <cite>Rekam log diagnostik</cite> tepat di atasnya. Gunakan <cite>Salin</cite>, <cite>Bagikan</cite>, atau <cite>Simpan</cite> untuk mengirimkannya saat melaporkan masalah. Tips: pilih <cite>Hapus log diagnostik</cite> terlebih dahulu, lalu reproduksi masalahnya agar log lebih terfokus.</p>
 
 <h2>Chrome masih menampilkan iklan</h2>
 <p>Chrome dapat menggunakan <cite>DNS aman</cite> miliknya sendiri (DNS-over-HTTPS), yang melewati AdAway. Di Chrome, buka <cite>Setelan › Privasi dan keamanan › Gunakan DNS aman</cite> lalu nonaktifkan. Hal yang sama berlaku untuk setelan <cite>DNS Pribadi</cite> pada aplikasi atau sistem mana pun. Dalam mode VPN, AdAway dapat mengenkripsi DNS sendiri: lihat <cite>Server DNS mana yang digunakan VPN?</cite> di FAQ.</p>
@@ -29,6 +29,12 @@
 
 <h2>Sebuah aplikasi berhenti berfungsi setelah AdAway diaktifkan</h2>
 <p>Beberapa aplikasi menolak berfungsi saat nama host yang mereka perlukan diblokir. Gunakan <cite>Log DNS</cite> untuk mencari tahu nama host yang diperlukan aplikasi tersebut, tambahkan ke daftar <cite>Diizinkan</cite> Anda, dan aplikasi seharusnya berfungsi kembali.</p>
+
+<h2>Hostname di daftar Diizinkan saya masih diblokir</h2>
+<p>AdAway meloloskannya, tetapi filter lain setelah AdAway masih bisa memblokirnya: server DNS penyaring yang dipilih di <cite>Preferensi › Pemblokir iklan berbasis VPN › Server DNS</cite> (seperti HaGeZi, AdGuard DNS atau NextDNS), router atau modem internet, atau aplikasi lain di perangkat. Situs yang diblokir AdAway gagal dengan error “nama tidak dapat di-resolve”, sedangkan error “koneksi ditolak” atau halaman pemblokiran biasanya berasal dari filter lain. Untuk memeriksanya, jeda pemblokiran iklan: jika situs masih diblokir, pemblokiran itu tidak berasal dari AdAway.</p>
+
+<h2>Halaman login Wi-Fi publik tetap kosong</h2>
+<p>Hotel, stasiun, dan toko sering menampilkan halaman login sebelum memberi akses internet. Android membukanya di aplikasi login miliknya sendiri, yang oleh AdAway dikeluarkan dari VPN-nya. Jika halaman tetap kosong, jeda pemblokiran iklan, login, lalu aktifkan kembali. Jika setelah itu jaringan memblokir server DNS over HTTPS yang dipilih, AdAway menawarkan penggunaan server DNS lain sebagai gantinya.</p>
 
 <h2>Penerapan file hosts gagal (mode root)</h2>
 <p>Android versi terbaru menggunakan partisi <code>/system</code> yang hanya dapat dibaca, sehingga AdAway tidak dapat menulis ke sana secara langsung. Jika Anda menggunakan Magisk, aktifkan modul <cite>systemless hosts</cite>, mulai ulang perangkat, lalu terapkan lagi. Jika Anda tidak menggunakan root, beralihlah ke mode VPN yang tidak memerlukan perubahan pada sistem.</p>

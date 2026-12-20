@@ -19,7 +19,7 @@
 <p>Gdy zmienia się aktywna sieć, tunel musi zostać odbudowany, aby DNS był rozwiązywany z nowej sieci. Jeśli przeglądanie nadal nie działa, otwórz <cite>Ustawienia › Blokowanie reklam przez VPN › Zresetuj VPN</cite>, aby odbudować połączenie od zera. Jeśli problem się powtarza, zapisz dziennik diagnostyczny (poniżej) i zgłoś go.</p>
 
 <h2>Jak wyeksportować dziennik diagnostyczny?</h2>
-<p>Otwórz <cite>Ustawienia › Blokowanie reklam przez VPN › Dziennik diagnostyczny</cite>. Zapisuje on ostatnie błędy i zdarzenia VPN (przełączenia sieci, ponowne połączenia, awarie), a nie historię przeglądania, tylko zdarzenia techniczne. Pozostaje pusty, dopóki nie włączysz opcji <cite>Zapisuj dziennik diagnostyczny</cite> tuż powyżej. Użyj <cite>Kopiuj</cite> lub <cite>Udostępnij</cite>, aby go wysłać przy zgłaszaniu problemu. Wskazówka: najpierw użyj <cite>Wyczyść</cite>, a potem odtwórz problem, aby dziennik był przejrzysty.</p>
+<p>Otwórz <cite>Ustawienia › Blokowanie reklam przez VPN › Dziennik diagnostyczny</cite>. Zapisuje on ostatnie błędy i zdarzenia VPN (przełączenia sieci, ponowne połączenia, awarie), a nie historię przeglądania, tylko zdarzenia techniczne. Pozostaje pusty, dopóki nie włączysz opcji <cite>Zapisuj dziennik diagnostyczny</cite> tuż powyżej. Użyj <cite>Kopiuj</cite>, <cite>Udostępnij</cite> lub <cite>Zapisz</cite>, aby go wysłać przy zgłaszaniu problemu. Wskazówka: najpierw użyj <cite>Wyczyść</cite>, a potem odtwórz problem, aby dziennik był przejrzysty.</p>
 
 <h2>Chrome nadal pokazuje reklamy</h2>
 <p>Chrome może używać własnego <cite>Bezpiecznego DNS</cite> (DNS over HTTPS), który omija AdAway. W Chrome otwórz <cite>Ustawienia › Prywatność i bezpieczeństwo › Używaj bezpiecznego DNS</cite> i wyłącz tę opcję. To samo dotyczy każdej aplikacji lub systemowego ustawienia <cite>Prywatny DNS</cite>. W trybie VPN AdAway może sam szyfrować DNS: zobacz <cite>Z jakich serwerów DNS korzysta VPN?</cite> w FAQ.</p>
@@ -29,6 +29,12 @@
 
 <h2>Aplikacja przestała działać po włączeniu AdAway</h2>
 <p>Niektóre aplikacje odmawiają działania, gdy zablokowana jest potrzebna im nazwa hosta. Otwórz <cite>Dziennik DNS</cite>, aby sprawdzić, jakiej nazwy hosta potrzebuje aplikacja, dodaj ją do listy <cite>Dozwolone</cite>, a aplikacja powinna znów działać.</p>
+
+<h2>Nazwa hosta z listy Dozwolone nadal jest blokowana</h2>
+<p>AdAway ją przepuszcza, ale inny filtr działający po AdAway nadal może ją zablokować: filtrujący serwer DNS wybrany w <cite>Ustawienia › Blokowanie reklam przez VPN › Serwery DNS</cite> (taki jak HaGeZi, AdGuard DNS czy NextDNS), router lub modem internetowy albo inna aplikacja na urządzeniu. Witryna zablokowana przez AdAway kończy się błędem „nie rozpoznano nazwy”, natomiast błąd „połączenie odrzucone” lub strona blokady zwykle pochodzi z innego filtra. Aby to sprawdzić, należy wstrzymać blokowanie reklam: jeśli witryna nadal jest zablokowana, blokada nie pochodzi z AdAway.</p>
+
+<h2>Strona logowania publicznej sieci Wi-Fi pozostaje pusta</h2>
+<p>Hotele, dworce i sklepy często wyświetlają stronę logowania, zanim udostępnią dostęp do internetu. Android otwiera ją we własnej aplikacji logowania, którą AdAway pozostawia poza swoim VPN. Jeśli strona nadal pozostaje pusta, należy wstrzymać blokowanie reklam, zalogować się, a następnie włączyć je ponownie. Jeśli sieć zablokuje potem wybrany serwer DNS over HTTPS, AdAway proponuje użycie w jego miejsce innych serwerów DNS.</p>
 
 <h2>Zastosowanie pliku hosts nie powiodło się (tryb root)</h2>
 <p>Nowsze wersje Androida używają partycji <code>/system</code> tylko do odczytu, więc AdAway nie może na niej bezpośrednio zapisywać. Jeśli używasz Magisk, włącz moduł <cite>systemless hosts</cite>, uruchom urządzenie ponownie i zastosuj plik jeszcze raz. Jeśli nie korzystasz z roota, przełącz się na tryb VPN, który nie wymaga modyfikacji systemu.</p>

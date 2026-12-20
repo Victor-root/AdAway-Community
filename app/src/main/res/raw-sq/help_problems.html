@@ -19,7 +19,7 @@
 <p>Kur ndryshon rrjeti aktiv, tuneli duhet rindërtuar që DNS të zgjidhet nga rrjeti i ri. Nëse shfletimi mbetet i prishur, hapni <cite>Preferencat › VPN › Rivendos VPN-në</cite> për të rindërtuar lidhjen nga e para. Nëse vazhdon të ndodhë, kapni një regjistër diagnostikimi (më poshtë) dhe raportojeni.</p>
 
 <h2>Si ta eksportoj një regjistër diagnostikimi?</h2>
-<p>Hapni <cite>Preferencat › VPN › Regjistri i diagnostikimit</cite>. Ai regjistron gabimet dhe ngjarjet e fundit të VPN-së (ndërrime rrjeti, rilidhje, dështime), jo historikun tuaj të shfletimit, vetëm ngjarje teknike. Mbetet bosh derisa të aktivizoni <cite>Regjistrimi i diagnostikimit</cite>, pikërisht më sipër. Përdorni <cite>Kopjo</cite> ose <cite>Ndaj</cite> për ta dërguar kur raportoni një problem. Këshillë: nisni me <cite>Pastro regjistrin e diagnostikimit</cite>, pastaj riprodhoni problemin, që regjistri të jetë i përqendruar.</p>
+<p>Hapni <cite>Preferencat › VPN › Regjistri i diagnostikimit</cite>. Ai regjistron gabimet dhe ngjarjet e fundit të VPN-së (ndërrime rrjeti, rilidhje, dështime), jo historikun tuaj të shfletimit, vetëm ngjarje teknike. Mbetet bosh derisa të aktivizoni <cite>Regjistrimi i diagnostikimit</cite>, pikërisht më sipër. Përdorni <cite>Kopjo</cite>, <cite>Ndaj</cite> ose <cite>Ruaj</cite> për ta dërguar kur raportoni një problem. Këshillë: nisni me <cite>Pastro regjistrin e diagnostikimit</cite>, pastaj riprodhoni problemin, që regjistri të jetë i përqendruar.</p>
 
 <h2>Chrome shfaq ende reklama</h2>
 <p>Chrome mund të përdorë cilësimin e vet <cite>DNS-ja e sigurt</cite> (DNS-over-HTTPS), i cili e anashkalon AdAway. Në Chrome, hapni <cite>Cilësimet › Privatësia dhe siguria › Përdor DNS të sigurt</cite> dhe çaktivizojeni. E njëjta vlen për çdo cilësim <cite>DNS-ja private</cite> të një aplikacioni ose të sistemit. Në mënyrën VPN, AdAway mund ta enkriptojë vetë DNS-në: shihni <cite>Cilët serverë DNS përdor VPN-ja?</cite> te Pyetjet e shpeshta.</p>
@@ -29,6 +29,12 @@
 
 <h2>Një aplikacion u ndal së funksionuari pas aktivizimit të AdAway</h2>
 <p>Disa aplikacione refuzojnë të funksionojnë kur një emër hosti që u nevojitet është i bllokuar. Përdorni ekranin <cite>Regjistri DNS</cite> për të gjetur cili emër hosti i nevojitet aplikacionit, shtojeni te lista <cite>Të lejuara</cite> dhe aplikacioni duhet të funksionojë sërish.</p>
+
+<h2>Një emër hosti i listës sime Të lejuara bllokohet ende</h2>
+<p>AdAway e lejon të kalojë, por një filtër tjetër pas AdAway mund ta bllokojë ende: një server DNS filtrues i zgjedhur te <cite>Preferencat › Bllokues reklamash i bazuar në VPN › Serverët DNS</cite> (si HaGeZi, AdGuard DNS ose NextDNS), router-i ose kutia e internetit, ose një aplikacion tjetër i pajisjes. Një sajt i bllokuar nga AdAway dështon me gabimin «emri nuk u zgjidh», ndërsa gabimi «lidhja u refuzua» ose një faqe bllokimi vjen zakonisht nga një filtër tjetër. Për ta verifikuar, vendoseni bllokimin e reklamave në pauzë: nëse sajti bllokohet ende, bllokimi nuk vjen nga AdAway.</p>
+
+<h2>Faqja e identifikimit e një Wi-Fi publik mbetet e zbrazët</h2>
+<p>Hotelet, stacionet dhe dyqanet shpesh shfaqin një faqe identifikimi para se të japin qasje në internet. Android e hap në aplikacionin e vet të identifikimit, të cilin AdAway e lë jashtë VPN-së së tij. Nëse faqja mbetet prapëseprapë e zbrazët, vendoseni bllokimin e reklamave në pauzë, identifikohuni, pastaj aktivizojeni përsëri. Nëse rrjeti bllokon më pas serverin DNS mbi HTTPS të zgjedhur, AdAway propozon të përdorë në vend të tij serverë të tjerë DNS.</p>
 
 <h2>Zbatimi i skedarit hosts dështon (mënyra root)</h2>
 <p>Versionet e fundit të Android përdorin një ndarje <code>/system</code> vetëm për lexim, prandaj AdAway nuk mund të shkruajë drejtpërdrejt aty. Nëse përdorni Magisk, aktivizoni modulin <cite>systemless hosts</cite>, rinisni pajisjen dhe zbatojeni sërish. Nëse nuk përdorni root, kaloni në mënyrën VPN, e cila nuk kërkon asnjë ndryshim të sistemit.</p>

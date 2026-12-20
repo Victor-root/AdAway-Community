@@ -19,7 +19,7 @@
 <p>Wanneer die aktiewe netwerk verander, moet die tonnel herbou word sodat DNS vanaf die nuwe netwerk opgelos word. As blaai steeds nie werk nie, maak <cite>Voorkeure › VPN-gebaseerde advertensieblokkeerder › Stel VPN terug</cite> oop om die verbinding van voor af te herbou. As dit aanhou gebeur, teken ’n diagnostiese logboek aan (hieronder) en rapporteer dit.</p>
 
 <h2>Hoe voer ek ’n diagnostiese logboek uit?</h2>
-<p>Maak <cite>Voorkeure › VPN-gebaseerde advertensieblokkeerder › Diagnostiese logboek</cite> oop. Dit teken onlangse foute en VPN-gebeure aan (netwerkwisselings, herkoppelings, mislukkings), nie jou blaaigeskiedenis nie, net tegniese gebeure. Dit bly leeg totdat jy <cite>Teken diagnostiese logboek aan</cite> net hierbo aanskakel. Gebruik <cite>Kopieer</cite> of <cite>Deel</cite> om dit te stuur wanneer jy ’n probleem rapporteer. Wenk: gebruik eers <cite>Vee diagnostiese logboek uit</cite>, laat die probleem dan weer gebeur, sodat die logboek gefokus bly.</p>
+<p>Maak <cite>Voorkeure › VPN-gebaseerde advertensieblokkeerder › Diagnostiese logboek</cite> oop. Dit teken onlangse foute en VPN-gebeure aan (netwerkwisselings, herkoppelings, mislukkings), nie jou blaaigeskiedenis nie, net tegniese gebeure. Dit bly leeg totdat jy <cite>Teken diagnostiese logboek aan</cite> net hierbo aanskakel. Gebruik <cite>Kopieer</cite>, <cite>Deel</cite> of <cite>Stoor</cite> om dit te stuur wanneer jy ’n probleem rapporteer. Wenk: gebruik eers <cite>Vee diagnostiese logboek uit</cite>, laat die probleem dan weer gebeur, sodat die logboek gefokus bly.</p>
 
 <h2>Chrome wys steeds advertensies</h2>
 <p>Chrome kan sy eie <cite>Veilige DNS</cite> (DNS-oor-HTTPS) gebruik, wat AdAway omseil. Maak in Chrome <cite>Instellings › Privaatheid en sekuriteit › Gebruik veilige DNS</cite> oop en skakel dit af. Dieselfde geld vir enige program- of stelsel-<cite>Private DNS</cite>-instelling. In VPN-modus kan AdAway self DNS enkripteer: sien <cite>Watter DNS-bedieners gebruik die VPN?</cite> in die Gewilde vrae.</p>
@@ -29,6 +29,12 @@
 
 <h2>’n Program het opgehou werk nadat ek AdAway aangeskakel het</h2>
 <p>Sommige programme weier om te werk wanneer ’n gasheernaam wat hulle nodig het, geblokkeer word. Gebruik die <cite>DNS-logboek</cite> om te vind watter gasheernaam die program nodig het, voeg dit by jou <cite>Toegelaat</cite>-lys, en die program behoort weer te werk.</p>
+
+<h2>’n Gasheernaam op my Toegelaat-lys word steeds geblokkeer</h2>
+<p>AdAway laat dit deur, maar ’n ander filter ná AdAway kan dit steeds blokkeer: ’n filtrerende DNS-bediener wat gekies is in <cite>Voorkeure › VPN-gebaseerde advertensieblokkeerder › DNS-bedieners</cite> (soos HaGeZi, AdGuard DNS of NextDNS), die router of die internetkas, of ’n ander program op die toestel. ’n Werf wat deur AdAway geblokkeer word, misluk met ’n “naam nie opgelos nie”-fout, terwyl ’n “verbinding geweier”-fout of ’n blokkeerbladsy gewoonlik van ’n ander filter kom. Om dit na te gaan, onderbreek advertensieblokkering: as die werf steeds geblokkeer is, kom die blokkering nie van AdAway af nie.</p>
+
+<h2>Die aanmeldbladsy van ’n openbare Wi-Fi bly leeg</h2>
+<p>Hotelle, stasies en winkels wys dikwels ’n aanmeldbladsy voordat toegang tot die internet gegee word. Android maak dit oop in sy eie aanmeldprogram, wat AdAway buite sy VPN hou. As die bladsy tog leeg bly, onderbreek advertensieblokkering, meld aan, en skakel dit dan weer aan. As die netwerk daarna die gekose DNS-oor-HTTPS-bediener blokkeer, bied AdAway aan om eerder ander DNS-bedieners te gebruik.</p>
 
 <h2>Die toepassing van die hosts-lêer misluk (root-modus)</h2>
 <p>Onlangse Android-weergawes gebruik ’n leesalleen-<code>/system</code>-partisie, so AdAway kan nie direk daarheen skryf nie. As jy Magisk gebruik, aktiveer die <cite>systemless hosts</cite>-module, herbegin die toestel en pas weer toe. As jy nie root gebruik nie, skakel eerder oor na VPN-modus, wat geen stelselwysiging vereis nie.</p>

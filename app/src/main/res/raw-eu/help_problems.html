@@ -19,7 +19,7 @@
 <p>Sare aktiboa aldatzen denean, tunela berreraiki behar da DNS sare berritik ebatz dadin. Nabigazioak huts egiten jarraitzen badu, ireki <cite>Hobespenak › VPN bidezko iragarki-blokeatzailea › Berrezarri VPNa</cite> konexioa hutsetik berreraikitzeko. Berriro gertatzen bada, grabatu diagnostiko-erregistro bat (behean) eta jakinarazi.</p>
 
 <h2>Nola esportatu diagnostiko-erregistro bat?</h2>
-<p>Ireki <cite>Hobespenak › VPN bidezko iragarki-blokeatzailea › Diagnostiko-erregistroa</cite>. Azken erroreak eta VPNaren gertaerak (sare-aldaketak, berriro konektatzeak, hutsegiteak) grabatzen ditu, ez zure nabigatzeko historia: gertaera teknikoak soilik. Hutsik egongo da goiko <cite>Grabatu diagnostiko-erregistroa</cite> aukera gaitzen duzun arte. Erabili <cite>Kopiatu</cite> edo <cite>Partekatu</cite> arazo bat jakinaraztean bidaltzeko. Aholkua: lehenik <cite>Garbitu diagnostiko-erregistroa</cite> sakatu, eta, ondoren, erreproduzitu arazoa, erregistroa zehatza izan dadin.</p>
+<p>Ireki <cite>Hobespenak › VPN bidezko iragarki-blokeatzailea › Diagnostiko-erregistroa</cite>. Azken erroreak eta VPNaren gertaerak (sare-aldaketak, berriro konektatzeak, hutsegiteak) grabatzen ditu, ez zure nabigatzeko historia: gertaera teknikoak soilik. Hutsik egongo da goiko <cite>Grabatu diagnostiko-erregistroa</cite> aukera gaitzen duzun arte. Erabili <cite>Kopiatu</cite>, <cite>Partekatu</cite> edo <cite>Gorde</cite> arazo bat jakinaraztean bidaltzeko. Aholkua: lehenik <cite>Garbitu diagnostiko-erregistroa</cite> sakatu, eta, ondoren, erreproduzitu arazoa, erregistroa zehatza izan dadin.</p>
 
 <h2>Chromek iragarkiak erakusten ditu oraindik</h2>
 <p>Chromek bere <cite>DNS segurua</cite> (DNS over HTTPS) erabil dezake, eta horrek AdAway saihesten du. Chromen, ireki <cite>Ezarpenak › Pribatutasuna eta segurtasuna › Erabili DNS segurua</cite> eta desgaitu. Gauza bera aplikazio edo sistemaren edozein <cite>DNS pribatua</cite> ezarpenentzat. VPN moduan, AdAway-k berak zifra dezake DNSa: ikusi <cite>Zein DNS zerbitzari erabiltzen ditu VPNak?</cite> Ohiko galderak fitxan.</p>
@@ -29,6 +29,12 @@
 
 <h2>Aplikazio batek funtzionatzeari utzi dio AdAway gaitu ondoren</h2>
 <p>Aplikazio batzuek ez dute funtzionatzen behar duten ostalari-izen bat blokeatuta dagoenean. Erabili <cite>DNS erregistroa</cite> aplikazioak zer ostalari-izen behar duen jakiteko, gehitu zure <cite>Baimenduak</cite> zerrendara, eta aplikazioak berriro funtzionatu beharko luke.</p>
+
+<h2>Nire Baimenduak zerrendako ostalari-izen bat blokeatuta dago oraindik</h2>
+<p>AdAwayk pasatzen uzten du, baina AdAwayren ondoren dagoen beste iragazki batek blokea dezake: <cite>Hobespenak › VPN bidezko iragarki-blokeatzailea › DNS zerbitzariak</cite> atalean aukeratutako DNS zerbitzari iragazle batek (HaGeZi, AdGuard DNS edo NextDNS bezalakoek), bideratzaileak edo etxeko interneteko kutxak, edo gailuko beste aplikazio batek. AdAwayk blokeatutako webguneak “izena ez da ebatzi” errorearekin huts egiten du, eta “konexioa ukatu da” errorea edo blokeo-orri bat, normalean, beste iragazki batetik dator. Egiaztatzeko, iragarkien blokeoa eten behar da: webgunea blokeatuta jarraitzen badu, blokeoa ez dator AdAwaytik.</p>
+
+<h2>Wi-Fi publiko baten saio-hasierako orria zuri geratzen da</h2>
+<p>Hotelek, geltokiek eta dendek sarritan saio-hasierako orri bat erakusten dute internetera sartzen uzteko aurretik. Androidek bere saio-hasierako aplikazioan irekitzen du, eta AdAwayk aplikazio hori bere VPNtik kanpo uzten du. Orriak zuri jarraitzen badu, iragarkien blokeoa eten, saioa hasi eta berriz aktibatu behar da. Ondoren sareak hautatutako DNS over HTTPS zerbitzaria blokeatzen badu, AdAwayk haren ordez beste DNS zerbitzari batzuk erabiltzea eskaintzen du.</p>
 
 <h2>Hosts fitxategia aplikatzeak huts egiten du (root modua)</h2>
 <p>Android bertsio berrienek irakurtzeko soilik den <code>/system</code> partizioa erabiltzen dute, beraz, AdAway-k ezin du bertan zuzenean idatzi. Magisk erabiltzen baduzu, gaitu <cite>systemless hosts</cite> modulua, berrabiarazi eta aplikatu berriro. Root erabiltzen ez baduzu, erabili VPN modua, sisteman aldaketarik behar ez duena.</p>

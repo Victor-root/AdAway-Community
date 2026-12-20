@@ -19,7 +19,7 @@
 <p>Cuando cambia la red activa, hay que volver a crear el túnel para que el DNS se resuelva desde la nueva red. Si la navegación sigue sin funcionar, abre <cite>Preferencias › Bloqueador de anuncios mediante VPN › Restablecer VPN</cite> para volver a crear la conexión desde cero. Si vuelve a ocurrir, captura un registro de diagnóstico (más abajo) y notifícalo.</p>
 
 <h2>¿Cómo exporto un registro de diagnóstico?</h2>
-<p>Abre <cite>Preferencias › Bloqueador de anuncios mediante VPN › Registro de diagnóstico</cite>. Registra los errores y eventos recientes de la VPN (cambios de red, reconexiones, fallos), no tu historial de navegación, solo eventos técnicos. Permanece vacío hasta que actives <cite>Activar el registro de diagnóstico</cite>, justo encima. Usa <cite>Copiar</cite> o <cite>Compartir</cite> para enviarlo al notificar un problema. Consejo: usa antes <cite>Borrar registro de diagnóstico</cite> y reproduce después el problema, para que el registro sea más preciso.</p>
+<p>Abre <cite>Preferencias › Bloqueador de anuncios mediante VPN › Registro de diagnóstico</cite>. Registra los errores y eventos recientes de la VPN (cambios de red, reconexiones, fallos), no tu historial de navegación, solo eventos técnicos. Permanece vacío hasta que actives <cite>Activar el registro de diagnóstico</cite>, justo encima. Usa <cite>Copiar</cite>, <cite>Compartir</cite> o <cite>Guardar</cite> para enviarlo al notificar un problema. Consejo: usa antes <cite>Borrar registro de diagnóstico</cite> y reproduce después el problema, para que el registro sea más preciso.</p>
 
 <h2>Chrome sigue mostrando anuncios</h2>
 <p>Chrome puede usar su propio <cite>DNS seguro</cite> (DNS over HTTPS), que se salta AdAway. En Chrome, abre <cite>Configuración › Privacidad y seguridad › Usar DNS seguro</cite> y desactívalo. Lo mismo ocurre con el ajuste <cite>DNS privado</cite> de cualquier aplicación o del sistema. En modo VPN, AdAway puede cifrar el DNS por sí mismo: consulta <cite>¿Qué servidores DNS usa la VPN?</cite> en las preguntas frecuentes.</p>
@@ -29,6 +29,12 @@
 
 <h2>Una aplicación dejó de funcionar al activar AdAway</h2>
 <p>Algunas aplicaciones se niegan a funcionar cuando se bloquea un nombre de host que necesitan. Usa el <cite>Registro DNS</cite> para averiguar qué nombre de host necesita la aplicación, añádelo a tu lista de <cite>Permitidos</cite> y la aplicación debería volver a funcionar.</p>
+
+<h2>Un nombre de host de mi lista de Permitidos sigue bloqueado</h2>
+<p>AdAway lo deja pasar, pero otro filtro situado después de AdAway aún puede bloquearlo: un servidor DNS con filtrado elegido en <cite>Preferencias › Bloqueador de anuncios mediante VPN › Servidores DNS</cite> (como HaGeZi, AdGuard DNS o NextDNS), el router o el módem, u otra aplicación del dispositivo. Un sitio bloqueado por AdAway falla con un error de «nombre no resuelto», mientras que un error de «conexión rechazada» o una página de bloqueo suele proceder de otro filtro. Para comprobarlo, conviene pausar el bloqueo de anuncios: si el sitio sigue bloqueado, el bloqueo no procede de AdAway.</p>
+
+<h2>La página de inicio de sesión de una Wi-Fi pública se queda en blanco</h2>
+<p>Los hoteles, las estaciones y las tiendas suelen mostrar una página de inicio de sesión antes de dar acceso a internet. Android la abre en su propia aplicación de inicio de sesión, que AdAway mantiene fuera de su VPN. Si la página sigue en blanco, conviene pausar el bloqueo de anuncios, iniciar sesión y volver a activarlo. Si la red bloquea después el servidor DNS sobre HTTPS elegido, AdAway propone usar otros servidores DNS en su lugar.</p>
 
 <h2>Falla la aplicación del archivo hosts (modo root)</h2>
 <p>Las versiones recientes de Android usan una partición <code>/system</code> de solo lectura, por lo que AdAway no puede escribir en ella directamente. Si usas Magisk, activa el módulo <cite>systemless hosts</cite>, reinicia y vuelve a aplicar. Si no usas root, cambia al modo VPN, que no requiere modificar el sistema.</p>

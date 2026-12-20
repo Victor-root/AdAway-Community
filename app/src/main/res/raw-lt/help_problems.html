@@ -19,7 +19,7 @@
 <p>Pasikeitus aktyviam tinklui, tunelį reikia sukurti iš naujo, kad DNS būtų išspręstas per naująjį tinklą. Jei naršymas vis dar neveikia, atidarykite <cite>Nuostatos › Reklamų blokatorius per VPN › Iš naujo nustatyti VPN</cite>, kad ryšys būtų sukurtas iš naujo. Jei tai kartojasi, užfiksuokite diagnostikos žurnalą (žemiau) ir praneškite apie problemą.</p>
 
 <h2>Kaip eksportuoti diagnostikos žurnalą?</h2>
-<p>Atidarykite <cite>Nuostatos › Reklamų blokatorius per VPN › Diagnostikos žurnalas</cite>. Jame įrašomos naujausios klaidos ir VPN įvykiai (tinklo perjungimai, pakartotiniai prisijungimai, gedimai), o ne jūsų naršymo istorija, tik techniniai įvykiai. Jis lieka tuščias, kol neįjungsite parinkties <cite>Įrašyti diagnostikos žurnalą</cite> iškart virš jo. Paspauskite <cite>Kopijuoti</cite> arba <cite>Bendrinti</cite>, kad jį išsiųstumėte pranešdami apie problemą. Patarimas: pirmiausia paspauskite <cite>Išvalyti</cite>, tada atkartokite problemą, kad žurnalas būtų tikslesnis.</p>
+<p>Atidarykite <cite>Nuostatos › Reklamų blokatorius per VPN › Diagnostikos žurnalas</cite>. Jame įrašomos naujausios klaidos ir VPN įvykiai (tinklo perjungimai, pakartotiniai prisijungimai, gedimai), o ne jūsų naršymo istorija, tik techniniai įvykiai. Jis lieka tuščias, kol neįjungsite parinkties <cite>Įrašyti diagnostikos žurnalą</cite> iškart virš jo. Paspauskite <cite>Kopijuoti</cite>, <cite>Bendrinti</cite> arba <cite>Išsaugoti</cite>, kad jį išsiųstumėte pranešdami apie problemą. Patarimas: pirmiausia paspauskite <cite>Išvalyti</cite>, tada atkartokite problemą, kad žurnalas būtų tikslesnis.</p>
 
 <h2>Chrome vis dar rodo reklamas</h2>
 <p>Chrome gali naudoti savo funkciją <cite>Saugusis DNS</cite> (DNS-over-HTTPS), kuri apeina AdAway. Chrome atidarykite <cite>Nustatymai › Privatumas ir sauga › Naudoti saugųjį DNS</cite> ir ją išjunkite. Tas pats galioja bet kuriam programos ar sistemos nustatymui <cite>Privatusis DNS</cite>. VPN režimu AdAway gali pati šifruoti DNS: žr. <cite>Kokius DNS serverius naudoja VPN?</cite> skiltyje DUK.</p>
@@ -29,6 +29,12 @@
 
 <h2>Programa nustojo veikti įjungus AdAway</h2>
 <p>Kai kurios programos atsisako veikti, kai užblokuojamas joms reikalingas domenas. Naudokite skiltį <cite>DNS žurnalas</cite>, kad rastumėte, kurio domeno programai reikia, pridėkite jį į sąrašą <cite>Leidžiami</cite>, ir programa turėtų vėl veikti.</p>
+
+<h2>Leidžiami sąraše esantis domenas vis dar blokuojamas</h2>
+<p>AdAway jį praleidžia, bet kitas už AdAway esantis filtras vis tiek gali jį blokuoti: filtruojantis DNS serveris, pasirinktas skiltyje <cite>Nuostatos › Reklamų blokatorius per VPN › DNS serveriai</cite> (pvz., HaGeZi, AdGuard DNS ar NextDNS), maršrutizatorius ar interneto dėžutė arba kita įrenginio programa. Svetainė, kurią blokuoja AdAway, nepasiekiama su klaida „vardas neišspręstas“, o klaida „ryšys atmestas“ ar blokavimo puslapis paprastai atsiranda dėl kito filtro. Norėdami patikrinti, pristabdykite reklamų blokavimą: jei svetainė vis tiek blokuojama, blokuoja ne AdAway.</p>
+
+<h2>Viešojo Wi-Fi prisijungimo puslapis lieka tuščias</h2>
+<p>Viešbučiuose, stotyse ir parduotuvėse prieš suteikiant prieigą prie interneto dažnai rodomas prisijungimo puslapis. Android jį atidaro savo prisijungimo programoje, kurią AdAway palieka už savo VPN ribų. Jei puslapis vis tiek lieka tuščias, pristabdykite reklamų blokavimą, prisijunkite, tada vėl jį įjunkite. Jei tinklas paskui užblokuoja pasirinktą DNS per HTTPS serverį, AdAway pasiūlo vietoj jo naudoti kitus DNS serverius.</p>
 
 <h2>Nepavyksta pritaikyti hosts failo (root režimas)</h2>
 <p>Naujesnės Android versijos naudoja tik skaitomą skaidinį <code>/system</code>, todėl AdAway negali tiesiogiai į jį rašyti. Jei naudojate Magisk, įjunkite modulį <cite>systemless hosts</cite>, paleiskite įrenginį iš naujo ir taikykite dar kartą. Jei nenaudojate root, verčiau pasirinkite VPN režimą, kuris nekeičia sistemos.</p>

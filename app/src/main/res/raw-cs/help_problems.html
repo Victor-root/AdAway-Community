@@ -19,7 +19,7 @@
 <p>Při změně aktivní sítě se musí tunel VPN vytvořit znovu, aby se DNS překládalo přes novou síť. Pokud prohlížení stále nefunguje, otevřete <cite>Nastavení › Blokování reklam přes VPN › Resetovat VPN</cite> a připojení se vytvoří úplně znovu. Pokud se to stává opakovaně, zaznamenejte diagnostický protokol (viz níže) a problém nahlaste.</p>
 
 <h2>Jak exportovat diagnostický protokol?</h2>
-<p>Otevřete <cite>Nastavení › Blokování reklam přes VPN › Diagnostický protokol</cite>. Zaznamenává nedávné chyby a události VPN (přepnutí sítě, opětovná připojení, selhání), tedy jen technické události, žádnou historii prohlížení. Zůstane prázdný, dokud hned nad ním nezapnete volbu <cite>Zaznamenávat diagnostický protokol</cite>. Při hlášení problému ho pošlete pomocí tlačítka <cite>Kopírovat</cite> nebo <cite>Sdílet</cite>. Tip: nejdřív protokol vymažte volbou <cite>Vymazat diagnostický protokol</cite> a teprve potom problém zopakujte, aby byl záznam přehledný.</p>
+<p>Otevřete <cite>Nastavení › Blokování reklam přes VPN › Diagnostický protokol</cite>. Zaznamenává nedávné chyby a události VPN (přepnutí sítě, opětovná připojení, selhání), tedy jen technické události, žádnou historii prohlížení. Zůstane prázdný, dokud hned nad ním nezapnete volbu <cite>Zaznamenávat diagnostický protokol</cite>. Při hlášení problému ho pošlete pomocí tlačítka <cite>Kopírovat</cite>, <cite>Sdílet</cite> nebo <cite>Uložit</cite>. Tip: nejdřív protokol vymažte volbou <cite>Vymazat diagnostický protokol</cite> a teprve potom problém zopakujte, aby byl záznam přehledný.</p>
 
 <h2>Chrome stále zobrazuje reklamy</h2>
 <p>Chrome může používat vlastní <cite>Zabezpečené DNS</cite> (DNS over HTTPS), které AdAway obchází. V Chromu otevřete <cite>Nastavení › Ochrana soukromí a zabezpečení › Používat zabezpečené DNS</cite> a tuto možnost vypněte. Totéž platí pro nastavení <cite>Soukromé DNS</cite> v jakékoli aplikaci nebo v systému. V režimu VPN umí AdAway DNS zašifrovat sám: viz <cite>Jaké servery DNS používá VPN?</cite> v části Časté dotazy.</p>
@@ -29,6 +29,12 @@
 
 <h2>Aplikace po zapnutí AdAway přestala fungovat</h2>
 <p>Některé aplikace přestanou fungovat, když je zablokovaný název hostitele, který potřebují. Pomocí funkce <cite>Protokol DNS</cite> zjistěte, který název hostitele aplikace potřebuje, přidejte ho do seznamu <cite>Povolené</cite> a aplikace by měla znovu fungovat.</p>
+
+<h2>Název hostitele ze seznamu Povolené je stále blokovaný</h2>
+<p>AdAway ho propouští, ale může ho stále blokovat jiný filtr za AdAway: filtrující server DNS zvolený v <cite>Nastavení › Blokování reklam přes VPN › Servery DNS</cite> (například HaGeZi, AdGuard DNS nebo NextDNS), router nebo modem poskytovatele internetu, případně jiná aplikace v zařízení. Web blokovaný AdAway selže s chybou „název nebyl přeložen“, kdežto chyba „připojení odmítnuto“ nebo stránka s blokací obvykle pochází z jiného filtru. Pro ověření pozastavte blokování reklam: pokud je web stále blokovaný, blokace nepochází z AdAway.</p>
+
+<h2>Přihlašovací stránka veřejné Wi-Fi zůstává prázdná</h2>
+<p>Hotely, nádraží a obchody často zobrazují před poskytnutím přístupu k internetu přihlašovací stránku. Android ji otevírá ve vlastní přihlašovací aplikaci, kterou AdAway ponechává mimo svou VPN. Pokud stránka přesto zůstane prázdná, pozastavte blokování reklam, přihlaste se a poté ho znovu zapněte. Pokud síť následně zablokuje zvolený server DNS přes HTTPS, AdAway nabídne místo něj použít jiné servery DNS.</p>
 
 <h2>Soubor hosts nelze použít (režim root)</h2>
 <p>Novější verze Androidu mají oddíl <code>/system</code> jen pro čtení, takže do něj AdAway nemůže zapisovat přímo. Pokud používáte Magisk, zapněte modul <cite>systemless hosts</cite>, restartujte zařízení a změny použijte znovu. Pokud root nepoužíváte, přepněte raději do režimu VPN, který žádné úpravy systému nevyžaduje.</p>

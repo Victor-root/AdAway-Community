@@ -19,7 +19,7 @@
 <p>Kapag nagbago ang aktibong network, kailangang buuin muli ang tunnel para ma-resolve ang DNS mula sa bagong network. Kung nananatiling sira ang pag-browse, buksan ang <cite>Mga Kagustuhan › Ad blocker na batay sa VPN › I-reset ang VPN</cite> para buuin muli mula sa simula ang koneksyon. Kung paulit-ulit itong nangyayari, mag-capture ng log ng diagnostic (sa ibaba) at iulat ito.</p>
 
 <h2>Paano ako mag-e-export ng log ng diagnostic?</h2>
-<p>Buksan ang <cite>Mga Kagustuhan › Ad blocker na batay sa VPN › Log ng diagnostic</cite>. Nire-record nito ang mga kamakailang error at event ng VPN (paglipat ng network, muling pagkonekta, pagkabigo), hindi ang history ng pag-browse mo, mga teknikal na event lang. Mananatili itong walang laman hanggang hindi mo ino-on ang <cite>I-record ang log ng diagnostic</cite> sa mismong itaas. Gamitin ang <cite>Kopyahin</cite> o <cite>Ibahagi</cite> para ipadala ito kapag nag-uulat ng problema. Tip: <cite>I-clear</cite> muna ito, saka ulitin ang isyu, para nakatuon ang log.</p>
+<p>Buksan ang <cite>Mga Kagustuhan › Ad blocker na batay sa VPN › Log ng diagnostic</cite>. Nire-record nito ang mga kamakailang error at event ng VPN (paglipat ng network, muling pagkonekta, pagkabigo), hindi ang history ng pag-browse mo, mga teknikal na event lang. Mananatili itong walang laman hanggang hindi mo ino-on ang <cite>I-record ang log ng diagnostic</cite> sa mismong itaas. Gamitin ang <cite>Kopyahin</cite>, <cite>Ibahagi</cite> o <cite>I-save</cite> para ipadala ito kapag nag-uulat ng problema. Tip: <cite>I-clear</cite> muna ito, saka ulitin ang isyu, para nakatuon ang log.</p>
 
 <h2>Nagpapakita pa rin ng mga ad ang Chrome</h2>
 <p>Maaaring gamitin ng Chrome ang sarili nitong <cite>Secure DNS</cite> (DNS-over-HTTPS), na nilalampasan ang AdAway. Sa Chrome, buksan ang <cite>Mga Setting › Privacy at seguridad › Gumamit ng secure DNS</cite> at i-off ito. Ganoon din para sa anumang setting na <cite>Pribadong DNS</cite> ng app o ng system. Sa VPN mode, kaya ng AdAway na i-encrypt mismo ang DNS: tingnan ang <cite>Aling mga DNS server ang ginagamit ng VPN?</cite> sa FAQ.</p>
@@ -29,6 +29,12 @@
 
 <h2>Tumigil sa paggana ang isang app pagkatapos i-enable ang AdAway</h2>
 <p>Tumatangging gumana ang ilang app kapag naka-block ang hostname na kailangan nila. Gamitin ang <cite>Log ng DNS</cite> para malaman kung aling hostname ang kailangan ng app, idagdag ito sa iyong listahan ng <cite>Pinapayagan</cite>, at dapat gumana na ulit ang app.</p>
+
+<h2>Naka-block pa rin ang hostname ng aking listahan ng Pinapayagan</h2>
+<p>Pinapadaan ito ng AdAway, pero maaari pa rin itong i-block ng ibang filter na nasa kasunod ng AdAway: isang filtering na DNS server na pinili sa <cite>Mga Kagustuhan › Ad blocker na batay sa VPN › Mga DNS server</cite> (tulad ng HaGeZi, AdGuard DNS o NextDNS), ang router o internet box, o ibang app ng device. Ang site na na-block ng AdAway ay pumapalya na may error na “hindi na-resolve ang pangalan”, habang ang error na “tinanggihan ang koneksyon” o isang block page ay karaniwang galing sa ibang filter. Para ma-verify, i-pause ang pag-block ng ad: kung naka-block pa rin ang site, hindi galing sa AdAway ang pag-block.</p>
+
+<h2>Nananatiling blangko ang sign-in page ng pampublikong Wi-Fi</h2>
+<p>Madalas na nagpapakita ang mga hotel, istasyon at tindahan ng sign-in page bago magbigay ng access sa internet. Binubuksan ito ng Android sa sarili nitong sign-in app, na inilalayo ng AdAway sa VPN nito. Kung blangko pa rin ang page, i-pause ang pag-block ng ad, mag-sign in, saka ito i-on muli. Kung ibi-block pagkatapos ng network ang napiling DNS over HTTPS server, iminumungkahi ng AdAway na gumamit ng ibang mga DNS server bilang kapalit nito.</p>
 
 <h2>Hindi nailalapat ang hosts file (root mode)</h2>
 <p>Read-only na <code>/system</code> partition ang ginagamit ng mga bagong bersyon ng Android, kaya hindi direktang makakasulat doon ang AdAway. Kung gumagamit ka ng Magisk, i-enable ang <cite>systemless hosts</cite> module, mag-reboot, at ilapat ulit. Kung hindi ka gumagamit ng root, lumipat na lang sa VPN mode, na hindi nangangailangan ng anumang pagbabago sa system.</p>

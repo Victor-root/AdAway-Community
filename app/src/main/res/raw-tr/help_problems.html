@@ -19,7 +19,7 @@
 <p>Etkin ağ değiştiğinde, DNS’in yeni ağdan çözümlenebilmesi için tünelin yeniden kurulması gerekir. Gezinti hâlâ bozuksa <cite>Tercihler › VPN tabanlı reklam engelleyici › VPN’i sıfırla</cite> yolunu açarak bağlantıyı baştan kurun. Sorun tekrarlanırsa bir tanılama günlüğü alın (aşağıda) ve bildirin.</p>
 
 <h2>Tanılama günlüğünü nasıl dışa aktarırım?</h2>
-<p><cite>Tercihler › VPN tabanlı reklam engelleyici › Tanılama günlüğü</cite> yolunu açın. Günlük, son hataları ve VPN olaylarını (ağ değişiklikleri, yeniden bağlanmalar, başarısızlıklar) kaydeder; gezinti geçmişinizi değil, yalnızca teknik olayları. Hemen yukarıdaki <cite>Tanılama günlüğünü kaydet</cite> seçeneğini açana kadar boş kalır. Bir sorun bildirirken göndermek için <cite>Kopyala</cite> veya <cite>Paylaş</cite> düğmesini kullanın. İpucu: önce günlüğü <cite>Temizle</cite>, sonra sorunu yeniden oluşturun; böylece günlük yalnızca konuyla ilgili olur.</p>
+<p><cite>Tercihler › VPN tabanlı reklam engelleyici › Tanılama günlüğü</cite> yolunu açın. Günlük, son hataları ve VPN olaylarını (ağ değişiklikleri, yeniden bağlanmalar, başarısızlıklar) kaydeder; gezinti geçmişinizi değil, yalnızca teknik olayları. Hemen yukarıdaki <cite>Tanılama günlüğünü kaydet</cite> seçeneğini açana kadar boş kalır. Bir sorun bildirirken göndermek için <cite>Kopyala</cite>, <cite>Paylaş</cite> veya <cite>Kaydet</cite> düğmesini kullanın. İpucu: önce günlüğü <cite>Temizle</cite>, sonra sorunu yeniden oluşturun; böylece günlük yalnızca konuyla ilgili olur.</p>
 
 <h2>Chrome hâlâ reklam gösteriyor</h2>
 <p>Chrome, AdAway’i atlayan kendi <cite>Güvenli DNS</cite> özelliğini (DNS over HTTPS) kullanabilir. Chrome’da <cite>Ayarlar › Gizlilik ve güvenlik › Güvenli DNS kullan</cite> yolunu açın ve kapatın. Aynısı, herhangi bir uygulamanın ya da sistemin <cite>Özel DNS</cite> ayarı için de geçerlidir. VPN modunda AdAway DNS’i kendisi şifreleyebilir: SSS bölümündeki <cite>VPN hangi DNS sunucularını kullanıyor?</cite> başlığına bakın.</p>
@@ -29,6 +29,12 @@
 
 <h2>AdAway’i etkinleştirdikten sonra bir uygulama çalışmaz oldu</h2>
 <p>Bazı uygulamalar, ihtiyaç duydukları bir ana makine adı engellendiğinde çalışmayı reddeder. Uygulamanın hangi ana makine adına ihtiyaç duyduğunu bulmak için <cite>DNS günlüğü</cite> bölümünü kullanın, bunu <cite>İzin verilenler</cite> listenize ekleyin; uygulama yeniden çalışmalıdır.</p>
+
+<h2>İzin verilenler listemdeki bir ana makine adı hâlâ engelleniyor</h2>
+<p>AdAway bunu geçirir, ancak AdAway’den sonraki başka bir filtre yine de engelleyebilir: <cite>Tercihler › VPN tabanlı reklam engelleyici › DNS sunucuları</cite> yolunda seçilen filtreleyen bir DNS sunucusu (HaGeZi, AdGuard DNS veya NextDNS gibi), yönlendirici ya da internet kutusu veya cihazdaki başka bir uygulama. AdAway’in engellediği bir site “ad çözümlenemedi” hatasıyla açılmaz; “bağlantı reddedildi” hatası ya da bir engelleme sayfası ise genellikle başka bir filtreden gelir. Denetlemek için reklam engellemeyi duraklatın: site hâlâ engelliyse engelleme AdAway’den gelmiyordur.</p>
+
+<h2>Herkese açık bir Wi-Fi’ın oturum açma sayfası boş kalıyor</h2>
+<p>Oteller, istasyonlar ve mağazalar internet erişimi vermeden önce çoğunlukla bir oturum açma sayfası gösterir. Android bu sayfayı kendi oturum açma uygulamasında açar; AdAway bu uygulamayı VPN’inin dışında tutar. Sayfa yine de boş kalırsa reklam engellemeyi duraklatın, oturum açın, ardından yeniden açın. Ağ daha sonra seçilen HTTPS üzerinden DNS sunucusunu engellerse AdAway onun yerine başka DNS sunucuları kullanmayı önerir.</p>
 
 <h2>Hosts dosyası uygulanamıyor (root modu)</h2>
 <p>Yeni Android sürümleri salt okunur bir <code>/system</code> bölümü kullanır; bu yüzden AdAway oraya doğrudan yazamaz. Magisk kullanıyorsanız <cite>systemless hosts</cite> modülünü etkinleştirin, cihazı yeniden başlatın ve yeniden uygulayın. Root kullanmıyorsanız bunun yerine sistemde değişiklik gerektirmeyen VPN moduna geçin.</p>

@@ -19,7 +19,7 @@
 <p>Apabila rangkaian aktif berubah, terowong perlu dibina semula supaya DNS diselesaikan daripada rangkaian baharu. Jika pelayaran masih bermasalah, buka <cite>Pilihan › Penyekat iklan berasaskan VPN › Set semula VPN</cite> untuk membina semula sambungan dari awal. Jika masalah ini berulang, rakam log diagnostik (lihat di bawah) dan laporkannya.</p>
 
 <h2>Bagaimana untuk mengeksport log diagnostik?</h2>
-<p>Buka <cite>Pilihan › Penyekat iklan berasaskan VPN › Log diagnostik</cite>. Log ini merakam ralat dan peristiwa VPN yang terkini (pertukaran rangkaian, sambungan semula, kegagalan), bukan sejarah pelayaran anda, hanya peristiwa teknikal. Log kekal kosong sehingga anda menghidupkan <cite>Rakam log diagnostik</cite> tepat di atasnya. Gunakan <cite>Salin</cite> atau <cite>Kongsi</cite> untuk menghantarnya semasa melaporkan masalah. Petua: <cite>Kosongkan</cite> log terlebih dahulu, kemudian hasilkan semula masalah itu supaya log lebih tertumpu.</p>
+<p>Buka <cite>Pilihan › Penyekat iklan berasaskan VPN › Log diagnostik</cite>. Log ini merakam ralat dan peristiwa VPN yang terkini (pertukaran rangkaian, sambungan semula, kegagalan), bukan sejarah pelayaran anda, hanya peristiwa teknikal. Log kekal kosong sehingga anda menghidupkan <cite>Rakam log diagnostik</cite> tepat di atasnya. Gunakan <cite>Salin</cite>, <cite>Kongsi</cite> atau <cite>Simpan</cite> untuk menghantarnya semasa melaporkan masalah. Petua: <cite>Kosongkan</cite> log terlebih dahulu, kemudian hasilkan semula masalah itu supaya log lebih tertumpu.</p>
 
 <h2>Chrome masih memaparkan iklan</h2>
 <p>Chrome boleh menggunakan <cite>DNS selamat</cite> sendiri (DNS-over-HTTPS) yang memintas AdAway. Dalam Chrome, buka <cite>Tetapan › Privasi dan keselamatan › Gunakan DNS selamat</cite> dan matikannya. Perkara yang sama berlaku untuk mana-mana apl atau tetapan <cite>DNS Peribadi</cite> sistem. Dalam mod VPN, AdAway boleh menyulitkan DNS sendiri: lihat <cite>Pelayan DNS manakah yang digunakan oleh VPN?</cite> dalam Soalan lazim.</p>
@@ -29,6 +29,12 @@
 
 <h2>Apl berhenti berfungsi selepas AdAway didayakan</h2>
 <p>Sesetengah apl enggan berfungsi apabila nama hos yang diperlukannya disekat. Gunakan <cite>Log DNS</cite> untuk mengetahui nama hos yang diperlukan oleh apl itu, tambahkannya ke senarai <cite>Dibenarkan</cite> anda, dan apl itu seharusnya berfungsi semula.</p>
+
+<h2>Nama hos dalam senarai Dibenarkan masih disekat</h2>
+<p>AdAway membenarkannya, tetapi penapis lain selepas AdAway masih boleh menyekatnya: pelayan DNS penapis yang dipilih dalam <cite>Pilihan › Penyekat iklan berasaskan VPN › Pelayan DNS</cite> (seperti HaGeZi, AdGuard DNS atau NextDNS), penghala atau kotak internet, atau apl lain pada peranti. Tapak yang disekat oleh AdAway gagal dengan ralat "nama tidak diselesaikan", manakala ralat "sambungan ditolak" atau halaman sekatan biasanya datang daripada penapis lain. Untuk menyemak, jedakan penyekatan iklan: jika tapak masih disekat, sekatan itu bukan daripada AdAway.</p>
+
+<h2>Halaman log masuk Wi-Fi awam kekal kosong</h2>
+<p>Hotel, stesen dan kedai selalunya memaparkan halaman log masuk sebelum memberikan akses internet. Android membukanya dalam apl log masuknya sendiri, yang dikecualikan oleh AdAway daripada VPN-nya. Jika halaman masih kekal kosong, jedakan penyekatan iklan, log masuk, kemudian hidupkannya semula. Jika rangkaian kemudian menyekat pelayan DNS over HTTPS yang dipilih, AdAway menawarkan untuk menggunakan pelayan DNS lain sebagai gantinya.</p>
 
 <h2>Fail hosts gagal digunakan (mod root)</h2>
 <p>Versi Android terkini menggunakan partition <code>/system</code> baca sahaja, jadi AdAway tidak boleh menulis di sana secara terus. Jika anda menggunakan Magisk, dayakan modul <cite>systemless hosts</cite>, mulakan semula peranti dan gunakan semula. Jika anda tidak menggunakan root, beralihlah ke mod VPN yang tidak memerlukan sebarang pengubahsuaian sistem.</p>

@@ -19,7 +19,7 @@
 <p>Quan canvia la xarxa activa, cal reconstruir el túnel perquè el DNS es resolgui des de la nova xarxa. Si la navegació continua sense funcionar, obre <cite>Preferències › VPN › Restableix la VPN</cite> per reconstruir la connexió des de zero. Si continua passant, captura un registre de diagnòstic (més avall) i informa’n.</p>
 
 <h2>Com exporto un registre de diagnòstic?</h2>
-<p>Obre <cite>Preferències › VPN › Registre de diagnòstic</cite>. Hi trobaràs els errors i els esdeveniments recents de la VPN (canvis de xarxa, reconnexions, errors), però no l’historial de navegació: només esdeveniments tècnics. Es manté buit fins que activis <cite>Grava el registre de diagnòstic</cite>, just a sobre. Fes servir <cite>Copia</cite> o <cite>Comparteix</cite> per enviar-lo quan informis d’un problema. Consell: fes primer <cite>Esborra el registre de diagnòstic</cite> i reprodueix després la incidència, perquè el registre sigui més concret.</p>
+<p>Obre <cite>Preferències › VPN › Registre de diagnòstic</cite>. Hi trobaràs els errors i els esdeveniments recents de la VPN (canvis de xarxa, reconnexions, errors), però no l’historial de navegació: només esdeveniments tècnics. Es manté buit fins que activis <cite>Grava el registre de diagnòstic</cite>, just a sobre. Fes servir <cite>Copia</cite>, <cite>Comparteix</cite> o <cite>Desa</cite> per enviar-lo quan informis d’un problema. Consell: fes primer <cite>Esborra el registre de diagnòstic</cite> i reprodueix després la incidència, perquè el registre sigui més concret.</p>
 
 <h2>Chrome continua mostrant anuncis</h2>
 <p>Chrome pot utilitzar el seu propi <cite>DNS segur</cite> (DNS over HTTPS), que se salta AdAway. A Chrome, obre <cite>Configuració › Privadesa i seguretat › Utilitza un DNS segur</cite> i desactiva’l. El mateix val per a qualsevol aplicació o per a l’opció <cite>DNS privat</cite> del sistema. En mode VPN, AdAway mateix pot xifrar el DNS: consulta <cite>Quins servidors DNS utilitza la VPN?</cite> a la FAQ.</p>
@@ -29,6 +29,12 @@
 
 <h2>Una aplicació ha deixat de funcionar després d’activar AdAway</h2>
 <p>Algunes aplicacions es neguen a funcionar quan es bloqueja un nom d’amfitrió que necessiten. Fes servir el <cite>Registre DNS</cite> per esbrinar quin nom d’amfitrió necessita l’aplicació i afegeix-lo a la teva llista <cite>Permesos</cite>: l’aplicació hauria de tornar a funcionar.</p>
+
+<h2>Un nom d’amfitrió de la llista Permesos continua bloquejat</h2>
+<p>AdAway el deixa passar, però un altre filtre posterior a AdAway pot continuar bloquejant-lo: un servidor DNS amb filtratge triat a <cite>Preferències › Bloquejador d’anuncis amb VPN › Servidors DNS</cite> (com HaGeZi, AdGuard DNS o NextDNS), el router o la caixa d’internet, o una altra aplicació del dispositiu. Un lloc bloquejat per AdAway falla amb un error de «nom no resolt», mentre que un error de «connexió rebutjada» o una pàgina de bloqueig sol venir d’un altre filtre. Per comprovar-ho, convé posar en pausa el bloqueig d’anuncis: si el lloc continua bloquejat, el bloqueig no ve d’AdAway.</p>
+
+<h2>La pàgina d’inici de sessió d’una Wi-Fi pública es queda en blanc</h2>
+<p>Els hotels, les estacions i les botigues solen mostrar una pàgina d’inici de sessió abans de donar accés a internet. Android l’obre en la seva pròpia aplicació d’inici de sessió, que AdAway deixa fora de la seva VPN. Si la pàgina continua en blanc, convé posar en pausa el bloqueig d’anuncis, iniciar la sessió i tornar-lo a activar. Si la xarxa bloqueja després el servidor DNS sobre HTTPS triat, AdAway proposa utilitzar-ne altres en el seu lloc.</p>
 
 <h2>Falla l’aplicació del fitxer hosts (mode root)</h2>
 <p>Les versions recents d’Android utilitzen una partició <code>/system</code> de només lectura, de manera que AdAway no hi pot escriure directament. Si fas servir Magisk, activa el mòdul <cite>systemless hosts</cite>, reinicia i torna a aplicar. Si no fas servir root, passa al mode VPN, que no requereix cap modificació del sistema.</p>

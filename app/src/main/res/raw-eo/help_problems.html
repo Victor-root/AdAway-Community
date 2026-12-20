@@ -19,7 +19,7 @@
 <p>Kiam la aktiva reto ŝanĝiĝas, la tunelo devas esti rekonstruita, por ke DNS estu solvata el la nova reto. Se la retumo restas difektita, malfermu <cite>Preferoj › Reklamblokilo bazita sur VPN › Restarigi VPN</cite> por rekonstrui la konekton ekde nulo. Se tio daŭre okazas, kaptu diagnozan protokolon (vidu sube) kaj raportu ĝin.</p>
 
 <h2>Kiel eksporti diagnozan protokolon?</h2>
-<p>Malfermu <cite>Preferoj › Reklamblokilo bazita sur VPN › Diagnoza protokolo</cite>. Ĝi registras lastatempajn erarojn kaj eventojn de la VPN (retŝanĝojn, rekonektojn, malsukcesojn), ne vian retumhistorion, nur teknikajn eventojn. Ĝi restas malplena, ĝis vi ŝaltas <cite>Registri diagnozan protokolon</cite> ĝuste supre. Uzu <cite>Kopii</cite> aŭ <cite>Kunhavigi</cite> por sendi ĝin, kiam vi raportas problemon. Konsilo: unue premu <cite>Vakigi</cite>, poste reproduktu la problemon, por ke la protokolo enhavu nur la gravajn eventojn.</p>
+<p>Malfermu <cite>Preferoj › Reklamblokilo bazita sur VPN › Diagnoza protokolo</cite>. Ĝi registras lastatempajn erarojn kaj eventojn de la VPN (retŝanĝojn, rekonektojn, malsukcesojn), ne vian retumhistorion, nur teknikajn eventojn. Ĝi restas malplena, ĝis vi ŝaltas <cite>Registri diagnozan protokolon</cite> ĝuste supre. Uzu <cite>Kopii</cite>, <cite>Kunhavigi</cite> aŭ <cite>Konservi</cite> por sendi ĝin, kiam vi raportas problemon. Konsilo: unue premu <cite>Vakigi</cite>, poste reproduktu la problemon, por ke la protokolo enhavu nur la gravajn eventojn.</p>
 
 <h2>Chrome ankoraŭ montras reklamojn</h2>
 <p>Chrome povas uzi sian propran <cite>Sekura DNS</cite> (DNS over HTTPS), kiu preterpasas AdAway. En Chrome malfermu <cite>Agordoj › Privateco kaj sekureco › Uzi sekuran DNS</cite> kaj malŝaltu ĝin. Same validas por ĉiu agordo <cite>Privata DNS</cite> de aplikaĵo aŭ de la sistemo. En VPN-reĝimo AdAway mem povas ĉifri DNS: vidu <cite>Kiujn DNS-servilojn uzas la VPN?</cite> en la Oftaj demandoj.</p>
@@ -29,6 +29,12 @@
 
 <h2>Aplikaĵo ĉesis funkcii post la ŝalto de AdAway</h2>
 <p>Kelkaj aplikaĵoj rifuzas funkcii, kiam gastigonomo, kiun ili bezonas, estas blokita. Uzu la <cite>DNS-protokolo</cite> por trovi, kiun gastigonomon la aplikaĵo bezonas, aldonu ĝin al via listo <cite>Permesitaj</cite>, kaj la aplikaĵo devus denove funkcii.</p>
+
+<h2>Gastigonomo el mia listo Permesitaj ankoraŭ estas blokita</h2>
+<p>AdAway lasas ĝin pasi, sed alia filtrilo post AdAway ankoraŭ povas bloki ĝin: filtra DNS-servilo elektita en <cite>Preferoj › Reklamblokilo bazita sur VPN › DNS-serviloj</cite> (kiel HaGeZi, AdGuard DNS aŭ NextDNS), la enkursigilo aŭ la interreta skatolo, aŭ alia aplikaĵo de la aparato. Retejo blokita de AdAway malsukcesas per eraro «nomo ne solvita», dum eraro «konekto rifuzita» aŭ blokpaĝo kutime venas de alia filtrilo. Por kontroli, paŭzigu la reklamblokadon: se la retejo restas blokita, la blokado ne venas de AdAway.</p>
+
+<h2>La ensalutpaĝo de publika Wi-Fi restas blanka</h2>
+<p>Hoteloj, stacidomoj kaj vendejoj ofte montras ensalutpaĝon antaŭ ol doni aliron al interreto. Android malfermas ĝin en sia propra ensaluta aplikaĵo, kiun AdAway tenas ekster sia VPN. Se la paĝo malgraŭe restas blanka, paŭzigu la reklamblokadon, ensalutu, poste reŝaltu ĝin. Se la reto poste blokas la elektitan DNS-servilon super HTTPS, AdAway proponas uzi aliajn DNS-servilojn anstataŭe.</p>
 
 <h2>Apliko de la hosts-dosiero malsukcesas (root-reĝimo)</h2>
 <p>Lastaj versioj de Android uzas nurlegeblan subdiskon <code>/system</code>, do AdAway ne povas rekte skribi tie. Se vi uzas Magisk, ŝaltu la modulon <cite>systemless hosts</cite>, restartigu la aparaton kaj apliku denove. Se vi ne uzas root, ŝanĝu anstataŭe al VPN-reĝimo, kiu postulas neniun modifon de la sistemo.</p>

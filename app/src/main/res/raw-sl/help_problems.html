@@ -19,7 +19,7 @@
 <p>Ko se aktivno omrežje spremeni, je treba tunel zgraditi znova, da se DNS razreši iz novega omrežja. Če brskanje ostane okvarjeno, odprite <cite>Nastavitve › Blokator oglasov na osnovi VPN › Ponastavi VPN</cite>, da povezavo zgradite znova od začetka. Če se to ponavlja, zajemite diagnostični dnevnik (spodaj) in težavo prijavite.</p>
 
 <h2>Kako izvozim diagnostični dnevnik?</h2>
-<p>Odprite <cite>Nastavitve › Blokator oglasov na osnovi VPN › Diagnostični dnevnik</cite>. Beleži nedavne napake in dogodke VPN-ja (preklope omrežja, ponovna povezovanja, napake), ne pa vaše zgodovine brskanja, samo tehnične dogodke. Prazen ostane, dokler tik nad njim ne vklopite <cite>Beleži diagnostični dnevnik</cite>. Za pošiljanje ob prijavi težave uporabite <cite>Kopiraj</cite> ali <cite>Deli</cite>. Namig: najprej uporabite <cite>Počisti diagnostični dnevnik</cite>, nato znova sprožite težavo, da bo dnevnik osredotočen.</p>
+<p>Odprite <cite>Nastavitve › Blokator oglasov na osnovi VPN › Diagnostični dnevnik</cite>. Beleži nedavne napake in dogodke VPN-ja (preklope omrežja, ponovna povezovanja, napake), ne pa vaše zgodovine brskanja, samo tehnične dogodke. Prazen ostane, dokler tik nad njim ne vklopite <cite>Beleži diagnostični dnevnik</cite>. Za pošiljanje ob prijavi težave uporabite <cite>Kopiraj</cite>, <cite>Deli</cite> ali <cite>Shrani</cite>. Namig: najprej uporabite <cite>Počisti diagnostični dnevnik</cite>, nato znova sprožite težavo, da bo dnevnik osredotočen.</p>
 
 <h2>Chrome še vedno prikazuje oglase</h2>
 <p>Chrome lahko uporablja lasten <cite>Varni DNS</cite> (DNS over HTTPS), ki obide AdAway. V Chromu odprite <cite>Nastavitve › Zasebnost in varnost › Uporabi varni DNS</cite> in ga izklopite. Enako velja za vsako aplikacijo ali sistemsko nastavitev <cite>Zasebni DNS</cite>. V načinu VPN lahko AdAway DNS šifrira sam: glejte <cite>Kateri strežniki DNS uporablja VPN?</cite> v pogostih vprašanjih.</p>
@@ -29,6 +29,12 @@
 
 <h2>Aplikacija je po vklopu AdAway prenehala delovati</h2>
 <p>Nekatere aplikacije ne delujejo, če je blokirano ime gostitelja, ki ga potrebujejo. Odprite <cite>Dnevnik DNS</cite>, poiščite, katero ime gostitelja aplikacija potrebuje, ga dodajte na seznam <cite>Dovoljeni</cite> in aplikacija bi morala spet delovati.</p>
+
+<h2>Ime gostitelja z mojega seznama Dovoljeni je še vedno blokirano</h2>
+<p>AdAway ga spusti skozi, vendar ga lahko še vedno blokira drug filter za AdAway: filtrirni strežnik DNS, izbran v <cite>Nastavitve › Blokator oglasov na osnovi VPN › Strežniki DNS</cite> (na primer HaGeZi, AdGuard DNS ali NextDNS), usmerjevalnik ali internetna omarica ali druga aplikacija v napravi. Spletno mesto, ki ga blokira AdAway, odpove z napako »ime ni razrešeno«, napaka »povezava zavrnjena« ali stran z obvestilom o blokadi pa običajno prihaja od drugega filtra. Za preverjanje začasno ustavite blokiranje oglasov: če je mesto še vedno blokirano, blokada ne prihaja iz AdAway.</p>
+
+<h2>Prijavna stran javnega omrežja Wi-Fi ostane prazna</h2>
+<p>Hoteli, postaje in trgovine pogosto prikažejo prijavno stran, preden omogočijo dostop do interneta. Android jo odpre v svoji prijavni aplikaciji, ki jo AdAway izloči iz svojega VPN-ja. Če stran kljub temu ostane prazna, začasno ustavite blokiranje oglasov, se prijavite in ga nato znova vklopite. Če omrežje nato blokira izbrani strežnik DNS prek HTTPS, AdAway ponudi uporabo drugih strežnikov DNS namesto njega.</p>
 
 <h2>Datoteke hosts ni mogoče uporabiti (način root)</h2>
 <p>Nedavne različice Androida uporabljajo sistemsko particijo <code>/system</code> samo za branje, zato AdAway tja ne more pisati neposredno. Če uporabljate Magisk, omogočite modul <cite>systemless hosts</cite>, znova zaženite napravo in poskusite znova. Če root ne uporabljate, raje preklopite na način VPN, ki ne zahteva sprememb sistema.</p>

@@ -19,7 +19,7 @@
 <p>Faol tarmoq oʻzgarganda, DNS yangi tarmoqdan hal qilinishi uchun tunnel qayta qurilishi kerak. Internet baribir ishlamasa, ulanishni noldan qayta qurish uchun <cite>Sozlamalar › VPN › VPNni qayta qurish</cite> boʻlimini oching. Bu takrorlanaversa, diagnostika jurnalini (quyida) yozib oling va xabar bering.</p>
 
 <h2>Diagnostika jurnalini qanday eksport qilaman?</h2>
-<p><cite>Sozlamalar › VPN › Diagnostika jurnali</cite> boʻlimini oching. U soʻnggi xatolarni va VPN hodisalarini (tarmoq almashishlari, qayta ulanishlar, nosozliklar) yozib boradi, koʻrish tarixingizni emas, faqat texnik hodisalarni. Yuqoridagi <cite>Diagnostika jurnalini yozib borish</cite> yoqilmaguncha u boʻsh qoladi. Muammo haqida xabar berganda jurnalni yuborish uchun <cite>Nusxalash</cite> yoki <cite>Ulashish</cite> tugmasidan foydalaning. Maslahat: avval <cite>Diagnostika jurnalini tozalash</cite> tugmasini bosing, soʻng muammoni takrorlang, shunda jurnal aniqroq boʻladi.</p>
+<p><cite>Sozlamalar › VPN › Diagnostika jurnali</cite> boʻlimini oching. U soʻnggi xatolarni va VPN hodisalarini (tarmoq almashishlari, qayta ulanishlar, nosozliklar) yozib boradi, koʻrish tarixingizni emas, faqat texnik hodisalarni. Yuqoridagi <cite>Diagnostika jurnalini yozib borish</cite> yoqilmaguncha u boʻsh qoladi. Muammo haqida xabar berganda jurnalni yuborish uchun <cite>Nusxalash</cite>, <cite>Ulashish</cite> yoki <cite>Saqlash</cite> tugmasidan foydalaning. Maslahat: avval <cite>Diagnostika jurnalini tozalash</cite> tugmasini bosing, soʻng muammoni takrorlang, shunda jurnal aniqroq boʻladi.</p>
 
 <h2>Chrome hamon reklamalarni koʻrsatyapti</h2>
 <p>Chrome AdAway ilovasini chetlab oʻtadigan oʻzining <cite>Xavfsiz DNS</cite> (DNS-over-HTTPS) funksiyasidan foydalanishi mumkin. Chrome ichida <cite>Sozlamalar › Maxfiylik va xavfsizlik › Xavfsiz DNSdan foydalanish</cite> boʻlimini oching va uni oʻchiring. Bu har qanday ilovaning yoki tizimning <cite>Shaxsiy DNS</cite> sozlamasiga ham taalluqli. VPN rejimida AdAway DNSni oʻzi shifrlay oladi: «Savol-javob» yorligʻidagi <cite>VPN qaysi DNS serverlardan foydalanadi?</cite> boʻlimiga qarang.</p>
@@ -29,6 +29,12 @@
 
 <h2>AdAway yoqilgandan keyin ilova ishlamay qoldi</h2>
 <p>Baʼzi ilovalar kerakli host nomi bloklangan boʻlsa, ishlashdan bosh tortadi. Ilovaga qaysi host nomi kerakligini topish uchun <cite>DNS jurnali</cite>dan foydalaning, uni <cite>Ruxsat etilgan</cite> roʻyxatingizga qoʻshing, shunda ilova yana ishlashi kerak.</p>
+
+<h2>Ruxsat etilgan roʻyxatimdagi host nomi hamon bloklanyapti</h2>
+<p>AdAway uni oʻtkazib yuboradi, lekin AdAwaydan keyingi boshqa filtr uni baribir bloklashi mumkin: <cite>Sozlamalar › VPN asosidagi reklama bloklagich › DNS serverlar</cite> boʻlimida tanlangan filtrlovchi DNS server (masalan, HaGeZi, AdGuard DNS yoki NextDNS), router yoki internet-quti, yoki qurilmadagi boshqa ilova. AdAway bloklagan sayt "nom aniqlanmadi" xatosi bilan ochilmaydi, "ulanish rad etildi" xatosi yoki bloklash sahifasi esa odatda boshqa filtrdan keladi. Tekshirish uchun reklama bloklashni pauza qiling: sayt hamon bloklangan boʻlsa, blok AdAwaydan kelmayapti.</p>
+
+<h2>Ommaviy Wi-Fi kirish sahifasi boʻsh qolmoqda</h2>
+<p>Mehmonxonalar, bekatlar va doʻkonlar internetga ulanishdan oldin koʻpincha kirish sahifasini koʻrsatadi. Android uni oʻzining kirish ilovasida ochadi, AdAway esa bu ilovani oʻz VPNidan tashqarida qoldiradi. Sahifa baribir boʻsh qolsa, reklama bloklashni pauza qiling, tizimga kiring, soʻng uni qayta yoqing. Agar tarmoq keyin tanlangan HTTPS orqali DNS serverni bloklasa, AdAway uning oʻrniga boshqa DNS serverlardan foydalanishni taklif qiladi.</p>
 
 <h2>Hosts faylini qoʻllash amalga oshmayapti (root rejimi)</h2>
 <p>Androidning yangi versiyalarida <code>/system</code> boʻlimi faqat oʻqish uchun moʻljallangan, shuning uchun AdAway unga bevosita yoza olmaydi. Magisk ishlatsangiz, <cite>systemless hosts</cite> modulini yoqing, qurilmani qayta ishga tushiring va yana qoʻllang. Root ishlatmasangiz, tizimni oʻzgartirishni talab qilmaydigan VPN rejimiga oʻting.</p>

@@ -19,7 +19,7 @@
 <p>Þegar virka netið breytist þarf að byggja göngin upp aftur svo DNS-fyrirspurnir séu leystar af nýja netinu. Ef vefskoðun virkar enn ekki skaltu opna <cite>Stillingar › VPN › Endurstilla VPN</cite> til að byggja tenginguna upp frá grunni. Ef þetta gerist aftur og aftur skaltu skrá greiningarannál (sjá hér fyrir neðan) og tilkynna vandamálið.</p>
 
 <h2>Hvernig flyt ég út greiningarannál?</h2>
-<p>Opnaðu <cite>Stillingar › VPN › Greiningarannáll</cite>. Hann skráir nýlegar villur og VPN-atburði (netskipti, endurtengingar, bilanir), ekki vafrasöguna þína, aðeins tæknilega atburði. Hann helst tómur þar til þú kveikir á valkostinum <cite>Skrá greiningarannál</cite> rétt fyrir ofan. Notaðu <cite>Afrita</cite> eða <cite>Deila</cite> til að senda hann þegar þú tilkynnir vandamál. Ábending: notaðu fyrst <cite>Hreinsa</cite> og endurskapaðu svo vandamálið, þá verður annállinn markvissari.</p>
+<p>Opnaðu <cite>Stillingar › VPN › Greiningarannáll</cite>. Hann skráir nýlegar villur og VPN-atburði (netskipti, endurtengingar, bilanir), ekki vafrasöguna þína, aðeins tæknilega atburði. Hann helst tómur þar til þú kveikir á valkostinum <cite>Skrá greiningarannál</cite> rétt fyrir ofan. Notaðu <cite>Afrita</cite>, <cite>Deila</cite> eða <cite>Vista</cite> til að senda hann þegar þú tilkynnir vandamál. Ábending: notaðu fyrst <cite>Hreinsa</cite> og endurskapaðu svo vandamálið, þá verður annállinn markvissari.</p>
 
 <h2>Chrome sýnir enn auglýsingar</h2>
 <p>Chrome getur notað sitt eigið <cite>Öruggt DNS</cite> (DNS over HTTPS) sem fer fram hjá AdAway. Opnaðu í Chrome <cite>Stillingar › Persónuvernd og öryggi › Nota öruggt DNS</cite> og slökktu á því. Hið sama gildir um allar <cite>Einka-DNS</cite> stillingar í forritum eða kerfinu. Í VPN-stillingu getur AdAway sjálft dulkóðað DNS: sjá <cite>Hvaða DNS-þjóna notar VPN?</cite> í algengum spurningum.</p>
@@ -29,6 +29,12 @@
 
 <h2>Forrit hætti að virka eftir að AdAway var virkjað</h2>
 <p>Sum forrit neita að virka þegar lokað er á hýsilheiti sem þau þurfa. Notaðu skjáinn <cite>DNS-annáll</cite> til að finna hvaða hýsilheiti forritið þarf, bættu því á <cite>Leyft</cite> listann þinn og forritið ætti að virka aftur.</p>
+
+<h2>Hýsilheiti á Leyft listanum mínum er enn lokað</h2>
+<p>AdAway hleypir því í gegn, en önnur sía á eftir AdAway getur samt lokað á það: síandi DNS-þjónn sem valinn er í <cite>Stillingar › Auglýsingalokari byggður á VPN › DNS-þjónar</cite> (eins og HaGeZi, AdGuard DNS eða NextDNS), beinirinn eða netboxið, eða annað forrit í tækinu. Vefsvæði sem AdAway lokar á bilar með villunni „nafn ekki leyst“, en villan „tengingu hafnað“ eða lokunarsíða kemur yfirleitt frá annarri síu. Til að ganga úr skugga um það þarf að gera hlé á auglýsingalokun: ef vefsvæðinu er enn lokað kemur lokunin ekki frá AdAway.</p>
+
+<h2>Innskráningarsíða almenns Wi-Fi netkerfis helst auð</h2>
+<p>Hótel, stöðvar og verslanir sýna oft innskráningarsíðu áður en netaðgangur er veittur. Android opnar hana í sínu eigin innskráningarforriti, sem AdAway heldur utan við VPN sitt. Ef síðan helst samt auð þarf að gera hlé á auglýsingalokun, skrá sig inn og kveikja svo aftur á henni. Ef netið lokar síðan á valinn DNS over HTTPS þjón býðst AdAway til að nota aðra DNS-þjóna í staðinn.</p>
 
 <h2>Ekki tekst að virkja hosts-skrána (root-stilling)</h2>
 <p>Nýlegar Android-útgáfur nota <code>/system</code>-disksneið sem er aðeins lesanleg, svo AdAway getur ekki skrifað beint á hana. Ef þú notar Magisk skaltu kveikja á einingunni <cite>systemless hosts</cite>, endurræsa og nota breytingarnar aftur. Ef þú ert ekki með root skaltu nota VPN-stillingu í staðinn, en hún krefst engra breytinga á kerfinu.</p>

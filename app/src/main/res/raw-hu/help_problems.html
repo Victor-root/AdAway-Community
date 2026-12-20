@@ -19,7 +19,7 @@
 <p>Amikor az aktív hálózat megváltozik, az alagutat újra kell építeni, hogy a DNS-feloldás az új hálózatról történjen. Ha a böngészés továbbra sem működik, nyissa meg a <cite>Beállítások › VPN-alapú hirdetésblokkoló › VPN alaphelyzetbe állítása</cite> menüpontot a kapcsolat teljes újraépítéséhez. Ha ez gyakran előfordul, készítsen diagnosztikai naplót (lásd lent), és jelentse a hibát.</p>
 
 <h2>Hogyan exportálhatok diagnosztikai naplót?</h2>
-<p>Nyissa meg a <cite>Beállítások › VPN-alapú hirdetésblokkoló › Diagnosztikai napló</cite> menüpontot. A napló a legutóbbi hibákat és VPN-eseményeket rögzíti (hálózatváltások, újracsatlakozások, hibák), a böngészési előzményeit nem, kizárólag technikai eseményeket. Üres marad, amíg be nem kapcsolja a közvetlenül fölötte lévő <cite>Diagnosztikai napló rögzítése</cite> beállítást. A <cite>Másolás</cite> vagy a <cite>Megosztás</cite> gombbal küldheti el hibajelentéskor. Tipp: előbb törölje a naplót (<cite>Diagnosztikai napló törlése</cite>), majd idézze elő a hibát, így a napló csak a lényegre fókuszál.</p>
+<p>Nyissa meg a <cite>Beállítások › VPN-alapú hirdetésblokkoló › Diagnosztikai napló</cite> menüpontot. A napló a legutóbbi hibákat és VPN-eseményeket rögzíti (hálózatváltások, újracsatlakozások, hibák), a böngészési előzményeit nem, kizárólag technikai eseményeket. Üres marad, amíg be nem kapcsolja a közvetlenül fölötte lévő <cite>Diagnosztikai napló rögzítése</cite> beállítást. A <cite>Másolás</cite>, a <cite>Megosztás</cite> vagy a <cite>Mentés</cite> gombbal küldheti el hibajelentéskor. Tipp: előbb törölje a naplót (<cite>Diagnosztikai napló törlése</cite>), majd idézze elő a hibát, így a napló csak a lényegre fókuszál.</p>
 
 <h2>A Chrome még mindig mutat hirdetéseket</h2>
 <p>A Chrome használhatja a saját <cite>Biztonságos DNS</cite> funkcióját (DNS over HTTPS), amely megkerüli az AdAway-t. A Chrome-ban nyissa meg a <cite>Beállítások › Adatvédelem és biztonság › Biztonságos DNS használata</cite> menüpontot, és kapcsolja ki. Ugyanez vonatkozik minden alkalmazás- vagy rendszerszintű <cite>Privát DNS</cite> beállításra. VPN-módban az AdAway maga is képes titkosítani a DNS-t: lásd a GYIK <cite>Milyen DNS-kiszolgálókat használ a VPN?</cite> kérdését.</p>
@@ -29,6 +29,12 @@
 
 <h2>Egy alkalmazás nem működik az AdAway bekapcsolása után</h2>
 <p>Egyes alkalmazások nem hajlandók működni, ha egy általuk használt gazdagépnév blokkolva van. A <cite>DNS-napló</cite> segítségével derítse ki, melyik gazdagépnévre van szüksége az alkalmazásnak, adja hozzá az <cite>Engedélyezett</cite> listához, és az alkalmazásnak újra működnie kell.</p>
+
+<h2>Az Engedélyezett lista egyik gazdagépneve még mindig blokkolva van</h2>
+<p>Az AdAway átengedi, de egy másik, az AdAway után következő szűrő még blokkolhatja: a <cite>Beállítások › VPN-alapú hirdetésblokkoló › DNS-kiszolgálók</cite> alatt kiválasztott szűrő DNS-kiszolgáló (például HaGeZi, AdGuard DNS vagy NextDNS), az útválasztó vagy az internetdoboz, illetve az eszköz egy másik alkalmazása. Az AdAway által blokkolt webhely „a név nem oldható fel” hibával hiúsul meg, míg a „a kapcsolat megtagadva” hiba vagy egy blokkolási oldal általában másik szűrőtől származik. Az ellenőrzéshez függessze fel a hirdetésblokkolást: ha a webhely továbbra is blokkolva van, a blokkolás nem az AdAwaytől ered.</p>
+
+<h2>Egy nyilvános Wi-Fi bejelentkezési oldala üres marad</h2>
+<p>A szállodák, pályaudvarok és üzletek gyakran bejelentkezési oldalt jelenítenek meg, mielőtt hozzáférést adnak az internethez. Az Android ezt a saját bejelentkezési alkalmazásában nyitja meg, amelyet az AdAway kihagy a VPN-jéből. Ha az oldal ennek ellenére üres marad, függessze fel a hirdetésblokkolást, jelentkezzen be, majd kapcsolja vissza. Ha a hálózat ezután blokkolja a kiválasztott DNS over HTTPS kiszolgálót, az AdAway felajánlja más DNS-kiszolgálók használatát helyette.</p>
 
 <h2>A hosts fájl alkalmazása sikertelen (root mód)</h2>
 <p>Az Android újabb verziói csak olvasható <code>/system</code> partíciót használnak, ezért az AdAway nem tud közvetlenül írni rá. Ha Magiskot használ, kapcsolja be a <cite>systemless hosts</cite> modult, indítsa újra az eszközt, és alkalmazza újra. Ha nem használ rootot, váltson inkább VPN-módra, amely nem igényel rendszermódosítást.</p>

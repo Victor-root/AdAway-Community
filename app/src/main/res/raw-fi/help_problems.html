@@ -19,7 +19,7 @@
 <p>Kun aktiivinen verkko vaihtuu, tunneli on rakennettava uudelleen, jotta DNS-haut tehdään uuden verkon kautta. Jos selaus ei vieläkään toimi, avaa <cite>Asetukset › VPN-pohjainen mainosten esto › Nollaa VPN</cite>, jolloin yhteys rakennetaan alusta alkaen uudelleen. Jos ongelma toistuu, tallenna diagnostiikkaloki (katso alla) ja ilmoita siitä.</p>
 
 <h2>Miten diagnostiikkaloki viedään?</h2>
-<p>Avaa <cite>Asetukset › VPN-pohjainen mainosten esto › Diagnostiikkaloki</cite>. Se tallentaa viimeisimmät virheet ja VPN-tapahtumat (verkon vaihdot, uudelleenyhdistämiset, virheet), ei selaushistoriaasi, vaan pelkästään teknisiä tapahtumia. Loki pysyy tyhjänä, kunnes otat käyttöön juuri sen yläpuolella olevan asetuksen <cite>Tallenna diagnostiikkaloki</cite>. Lähetä loki ongelmaa ilmoittaessasi painamalla <cite>Kopioi</cite> tai <cite>Jaa</cite>. Vinkki: <cite>Tyhjennä diagnostiikkaloki</cite> ensin ja toista ongelma vasta sitten, jolloin loki sisältää vain olennaisen.</p>
+<p>Avaa <cite>Asetukset › VPN-pohjainen mainosten esto › Diagnostiikkaloki</cite>. Se tallentaa viimeisimmät virheet ja VPN-tapahtumat (verkon vaihdot, uudelleenyhdistämiset, virheet), ei selaushistoriaasi, vaan pelkästään teknisiä tapahtumia. Loki pysyy tyhjänä, kunnes otat käyttöön juuri sen yläpuolella olevan asetuksen <cite>Tallenna diagnostiikkaloki</cite>. Lähetä loki ongelmaa ilmoittaessasi painamalla <cite>Kopioi</cite>, <cite>Jaa</cite> tai <cite>Tallenna</cite>. Vinkki: <cite>Tyhjennä diagnostiikkaloki</cite> ensin ja toista ongelma vasta sitten, jolloin loki sisältää vain olennaisen.</p>
 
 <h2>Chrome näyttää edelleen mainoksia</h2>
 <p>Chrome voi käyttää omaa <cite>Suojattu DNS</cite> -toimintoaan (DNS over HTTPS), joka ohittaa AdAwayn. Avaa Chromessa <cite>Asetukset › Tietosuoja ja turvallisuus › Käytä suojattua DNS:ää</cite> ja poista se käytöstä. Sama koskee kaikkia sovelluksia ja järjestelmän <cite>Yksityinen DNS</cite> -asetusta. VPN-tilassa AdAway voi salata DNS-liikenteen itse: katso UKK-välilehdeltä kohta <cite>Mitä DNS-palvelimia VPN käyttää?</cite></p>
@@ -29,6 +29,12 @@
 
 <h2>Sovellus lakkasi toimimasta AdAwayn käyttöönoton jälkeen</h2>
 <p>Jotkin sovellukset eivät toimi, jos niiden tarvitsema isäntänimi on estetty. Selvitä <cite>DNS-loki</cite>n avulla, mitä isäntänimeä sovellus tarvitsee, ja lisää se <cite>Sallitut</cite>-luetteloosi, jolloin sovelluksen pitäisi toimia taas.</p>
+
+<h2>Sallitut-luettelon isäntänimi on edelleen estetty</h2>
+<p>AdAway päästää sen läpi, mutta jokin AdAwayn jälkeinen toinen suodatin voi silti estää sen: kohdassa <cite>Asetukset › VPN-pohjainen mainosten esto › DNS-palvelimet</cite> valittu suodattava DNS-palvelin (kuten HaGeZi, AdGuard DNS tai NextDNS), reititin tai internet-liittymän laite tai jokin laitteen toinen sovellus. AdAwayn estämä sivusto epäonnistuu virheeseen ”nimeä ei voitu selvittää”, kun taas virhe ”yhteys evättiin” tai estosivu tulee yleensä toisesta suodattimesta. Tarkistamiseksi mainosten esto kannattaa keskeyttää: jos sivusto on edelleen estetty, esto ei tule AdAwaysta.</p>
+
+<h2>Julkisen Wi-Fi-verkon kirjautumissivu pysyy tyhjänä</h2>
+<p>Hotellit, asemat ja kaupat näyttävät usein kirjautumissivun ennen internetyhteyden antamista. Android avaa sen omassa kirjautumissovelluksessaan, jonka AdAway pitää VPN:nsä ulkopuolella. Jos sivu pysyy silti tyhjänä, mainosten esto keskeytetään, kirjaudutaan sisään ja esto otetaan sitten takaisin käyttöön. Jos verkko tämän jälkeen estää valitun DNS over HTTPS -palvelimen, AdAway tarjoaa sen tilalle muita DNS-palvelimia.</p>
 
 <h2>Hosts-tiedoston käyttöönotto epäonnistuu (root-tila)</h2>
 <p>Uudemmissa Android-versioissa <code>/system</code>-osio on vain luku -tilassa, joten AdAway ei voi kirjoittaa siihen suoraan. Jos käytät Magiskia, ota käyttöön <cite>systemless hosts</cite> -moduuli, käynnistä laite uudelleen ja ota muutokset käyttöön uudelleen. Jos et käytä rootia, siirry VPN-tilaan, joka ei vaadi muutoksia järjestelmään.</p>

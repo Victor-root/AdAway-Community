@@ -19,7 +19,7 @@
 <p>Aktiv şəbəkə dəyişəndə DNS sorğularının yeni şəbəkədən həll olunması üçün tunel yenidən qurulmalıdır. Gəzinti hələ də işləmirsə, bağlantını sıfırdan yenidən qurmaq üçün <cite>Tənzimləmələr › VPN əsaslı reklam bloklayıcı › VPN-i sıfırlayın</cite> bölməsini açın. Bu, təkrar-təkrar baş verirsə, diaqnostika jurnalı toplayın (aşağıda) və problemi bildirin.</p>
 
 <h2>Diaqnostika jurnalını necə ixrac edim?</h2>
-<p><cite>Tənzimləmələr › VPN əsaslı reklam bloklayıcı › Diaqnostika jurnalı</cite> bölməsini açın. Jurnalda son xətalar və VPN hadisələri (şəbəkə dəyişmələri, yenidən qoşulmalar, uğursuzluqlar) qeyd olunur, gəzinti tarixçəniz isə yox, yalnız texniki hadisələr. Birbaşa yuxarıdakı <cite>Diaqnostika jurnalını qeyd edin</cite> seçimini aktiv etməyincə jurnal boş qalır. Problem bildirərkən jurnalı göndərmək üçün <cite>Kopyalayın</cite> və ya <cite>Paylaşın</cite> seçimindən istifadə edin. Məsləhət: əvvəlcə <cite>Diaqnostika jurnalını təmizləyin</cite> seçimindən istifadə edin, sonra problemi təkrarlayın ki, jurnal dəqiq olsun.</p>
+<p><cite>Tənzimləmələr › VPN əsaslı reklam bloklayıcı › Diaqnostika jurnalı</cite> bölməsini açın. Jurnalda son xətalar və VPN hadisələri (şəbəkə dəyişmələri, yenidən qoşulmalar, uğursuzluqlar) qeyd olunur, gəzinti tarixçəniz isə yox, yalnız texniki hadisələr. Birbaşa yuxarıdakı <cite>Diaqnostika jurnalını qeyd edin</cite> seçimini aktiv etməyincə jurnal boş qalır. Problem bildirərkən jurnalı göndərmək üçün <cite>Kopyalayın</cite>, <cite>Paylaşın</cite> və ya <cite>Saxlayın</cite> seçimindən istifadə edin. Məsləhət: əvvəlcə <cite>Diaqnostika jurnalını təmizləyin</cite> seçimindən istifadə edin, sonra problemi təkrarlayın ki, jurnal dəqiq olsun.</p>
 
 <h2>Chrome hələ də reklam göstərir</h2>
 <p>Chrome AdAway tətbiqini yan keçən öz <cite>Təhlükəsiz DNS</cite> funksiyasından (DNS-over-HTTPS) istifadə edə bilər. Chrome-da <cite>Ayarlar › Məxfilik və təhlükəsizlik › Təhlükəsiz DNS-dən istifadə edin</cite> bölməsini açın və onu söndürün. Bu, istənilən tətbiqin və ya sistemin <cite>Şəxsi DNS</cite> ayarına da aiddir. VPN rejimində AdAway DNS-i özü şifrələyə bilər: FAQ-dakı <cite>VPN hansı DNS serverlərindən istifadə edir?</cite> bölməsinə baxın.</p>
@@ -29,6 +29,12 @@
 
 <h2>AdAway aktiv ediləndən sonra bir tətbiq işləmir</h2>
 <p>Bəzi tətbiqlər ehtiyac duyduqları host adı bloklandıqda işləməkdən imtina edir. Tətbiqin hansı host adına ehtiyac duyduğunu tapmaq üçün <cite>DNS jurnalı</cite> bölməsindən istifadə edin, onu <cite>İcazə verilənlər</cite> siyahınıza əlavə edin və tətbiq yenidən işləməlidir.</p>
+
+<h2>İcazə verilənlər siyahısındakı host adı hələ də bloklanır</h2>
+<p>AdAway onu buraxır, lakin AdAway-dən sonra gələn başqa süzgəc onu yenə bloklaya bilər: <cite>Tənzimləmələr › VPN əsaslı reklam bloklayıcı › DNS serverləri</cite> bölməsində seçilmiş süzən DNS serveri (məsələn, HaGeZi, AdGuard DNS və ya NextDNS), router və ya internet qutusu, yaxud cihazdakı başqa tətbiq. AdAway-in blokladığı sayt “ad həll edilmədi” xətası ilə açılmır, “bağlantı rədd edildi” xətası və ya bloklama səhifəsi isə adətən başqa süzgəcdən gəlir. Yoxlamaq üçün reklam bloklamanı dayandırın: sayt hələ də bloklanırsa, blok AdAway-dən gəlmir.</p>
+
+<h2>Ümumi Wi-Fi şəbəkəsinin giriş səhifəsi boş qalır</h2>
+<p>Otellər, vağzallar və mağazalar internetə çıxış verməzdən əvvəl çox vaxt giriş səhifəsi göstərir. Android onu öz giriş tətbiqində açır, AdAway isə bu tətbiqi VPN-dən kənarda saxlayır. Səhifə yenə də boş qalırsa, reklam bloklamanı dayandırın, daxil olun, sonra yenidən aktiv edin. Şəbəkə bundan sonra seçilmiş HTTPS üzərindən DNS serverini bloklayarsa, AdAway onun əvəzinə başqa DNS serverlərindən istifadə etməyi təklif edir.</p>
 
 <h2>Hosts faylını tətbiq etmək alınmır (root rejimi)</h2>
 <p>Android-in son versiyaları yalnız oxunan <code>/system</code> bölməsindən istifadə edir, ona görə AdAway oraya birbaşa yaza bilmir. Magisk istifadə edirsinizsə, <cite>systemless hosts</cite> modulunu aktiv edin, cihazı yenidən başladın və yenidən tətbiq edin. Root yoxdursa, əvəzində sistemə dəyişiklik tələb etməyən VPN rejimindən istifadə edin.</p>

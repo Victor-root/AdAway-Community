@@ -19,7 +19,7 @@
 <p>Wanneer het actieve netwerk verandert, moet de tunnel opnieuw worden opgebouwd zodat DNS via het nieuwe netwerk wordt opgelost. Als surfen niet lukt, open dan <cite>Voorkeuren › Adblocker via VPN › VPN resetten</cite> om de verbinding helemaal opnieuw op te bouwen. Gebeurt het steeds opnieuw, leg dan een diagnostisch logboek vast (zie hieronder) en meld het probleem.</p>
 
 <h2>Hoe exporteer ik een diagnostisch logboek?</h2>
-<p>Open <cite>Voorkeuren › Adblocker via VPN › Diagnostisch logboek</cite>. Daarin staan recente fouten en VPN-gebeurtenissen (netwerkwissels, herverbindingen, storingen), niet je browsegeschiedenis, alleen technische gebeurtenissen. Het logboek blijft leeg zolang je <cite>Diagnostisch logboek bijhouden</cite> er vlak boven niet hebt ingeschakeld. Gebruik <cite>Kopiëren</cite> of <cite>Delen</cite> om het te versturen bij een melding. Tip: gebruik eerst <cite>Diagnostisch logboek wissen</cite> en boots daarna het probleem na, zodat het logboek overzichtelijk blijft.</p>
+<p>Open <cite>Voorkeuren › Adblocker via VPN › Diagnostisch logboek</cite>. Daarin staan recente fouten en VPN-gebeurtenissen (netwerkwissels, herverbindingen, storingen), niet je browsegeschiedenis, alleen technische gebeurtenissen. Het logboek blijft leeg zolang je <cite>Diagnostisch logboek bijhouden</cite> er vlak boven niet hebt ingeschakeld. Gebruik <cite>Kopiëren</cite>, <cite>Delen</cite> of <cite>Opslaan</cite> om het te versturen bij een melding. Tip: gebruik eerst <cite>Diagnostisch logboek wissen</cite> en boots daarna het probleem na, zodat het logboek overzichtelijk blijft.</p>
 
 <h2>Chrome toont nog steeds advertenties</h2>
 <p>Chrome kan een eigen <cite>Beveiligde DNS</cite> gebruiken (DNS over HTTPS), waardoor AdAway wordt omzeild. Open in Chrome <cite>Instellingen › Privacy en beveiliging › Beveiligde DNS gebruiken</cite> en schakel dit uit. Hetzelfde geldt voor elke instelling <cite>Privé-DNS</cite> van een app of van het systeem. In VPN-modus kan AdAway DNS zelf versleutelen: zie <cite>Welke DNS-servers gebruikt de VPN?</cite> in de FAQ.</p>
@@ -29,6 +29,12 @@
 
 <h2>Een app werkt niet meer nadat ik AdAway heb ingeschakeld</h2>
 <p>Sommige apps weigeren te werken als een hostnaam die ze nodig hebben, is geblokkeerd. Zoek met het <cite>DNS-logboek</cite> uit welke hostnaam de app nodig heeft, voeg die toe aan je lijst <cite>Toegestaan</cite> en de app zou weer moeten werken.</p>
+
+<h2>Een hostnaam uit mijn lijst Toegestaan wordt nog steeds geblokkeerd</h2>
+<p>AdAway laat de hostnaam door, maar een ander filter na AdAway kan hem nog steeds blokkeren: een filterende DNS-server die is gekozen bij <cite>Voorkeuren › Adblocker via VPN › DNS-servers</cite> (zoals HaGeZi, AdGuard DNS of NextDNS), de router of de internetbox, of een andere app op het apparaat. Een site die door AdAway wordt geblokkeerd, mislukt met de fout "naam niet omgezet", terwijl de fout "verbinding geweigerd" of een blokkadepagina meestal van een ander filter komt. Pauzeer ter controle de advertentieblokkering: als de site nog steeds is geblokkeerd, komt de blokkade niet van AdAway.</p>
+
+<h2>De aanmeldpagina van een openbaar Wi-Fi-netwerk blijft leeg</h2>
+<p>Hotels, stations en winkels tonen vaak een aanmeldpagina voordat internettoegang wordt gegeven. Android opent die in een eigen aanmeld-app, die AdAway buiten zijn VPN houdt. Blijft de pagina toch leeg, pauzeer dan de advertentieblokkering, meld u aan en schakel de blokkering daarna weer in. Blokkeert het netwerk vervolgens de gekozen DNS over HTTPS-server, dan biedt AdAway aan om in plaats daarvan andere DNS-servers te gebruiken.</p>
 
 <h2>Het hostsbestand toepassen mislukt (rootmodus)</h2>
 <p>Recente Android-versies gebruiken een alleen-lezen <code>/system</code>-partitie, dus AdAway kan daar niet rechtstreeks naar schrijven. Als je Magisk gebruikt, schakel dan de module <cite>systemless hosts</cite> in, start het apparaat opnieuw op en pas daarna opnieuw toe. Gebruik je geen root, schakel dan over op de VPN-modus, waarvoor het systeem niet hoeft te worden aangepast.</p>

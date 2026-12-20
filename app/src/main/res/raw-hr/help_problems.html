@@ -19,7 +19,7 @@
 <p>Kad se aktivna mreža promijeni, tunel se mora ponovno izgraditi da bi se DNS razrješavao s nove mreže. Ako pregledavanje i dalje ne radi, otvorite <cite>Postavke › Blokator oglasa temeljen na VPN-u › Resetiraj VPN</cite> da biste vezu uspostavili ispočetka. Ako se problem ponavlja, snimite dijagnostički zapisnik (u nastavku) i prijavite ga.</p>
 
 <h2>Kako izvesti dijagnostički zapisnik?</h2>
-<p>Otvorite <cite>Postavke › Blokator oglasa temeljen na VPN-u › Dijagnostički zapisnik</cite>. Bilježi nedavne pogreške i događaje VPN-a (promjene mreže, ponovna povezivanja, kvarove), a ne vašu povijest pregledavanja, samo tehničke događaje. Ostaje prazan dok ne uključite <cite>Bilježi dijagnostički zapisnik</cite> neposredno iznad. Upotrijebite <cite>Kopiraj</cite> ili <cite>Podijeli</cite> da ga pošaljete pri prijavi problema. Savjet: najprije upotrijebite <cite>Očisti dijagnostički zapisnik</cite>, a zatim ponovite problem, tako da zapisnik sadrži samo bitne događaje.</p>
+<p>Otvorite <cite>Postavke › Blokator oglasa temeljen na VPN-u › Dijagnostički zapisnik</cite>. Bilježi nedavne pogreške i događaje VPN-a (promjene mreže, ponovna povezivanja, kvarove), a ne vašu povijest pregledavanja, samo tehničke događaje. Ostaje prazan dok ne uključite <cite>Bilježi dijagnostički zapisnik</cite> neposredno iznad. Upotrijebite <cite>Kopiraj</cite>, <cite>Podijeli</cite> ili <cite>Spremi</cite> da ga pošaljete pri prijavi problema. Savjet: najprije upotrijebite <cite>Očisti dijagnostički zapisnik</cite>, a zatim ponovite problem, tako da zapisnik sadrži samo bitne događaje.</p>
 
 <h2>Chrome i dalje prikazuje oglase</h2>
 <p>Chrome može koristiti vlastiti <cite>Sigurni DNS</cite> (DNS over HTTPS), koji zaobilazi AdAway. U Chromeu otvorite <cite>Postavke › Privatnost i sigurnost › Upotreba sigurnog DNS-a</cite> i isključite ga. Isto vrijedi za svaku postavku <cite>Privatni DNS</cite> neke aplikacije ili sustava. U VPN načinu rada AdAway sam može šifrirati DNS: pogledajte <cite>Koje DNS poslužitelje koristi VPN?</cite> u odjeljku Česta pitanja.</p>
@@ -29,6 +29,12 @@
 
 <h2>Aplikacija je prestala raditi nakon uključivanja aplikacije AdAway</h2>
 <p>Neke aplikacije ne rade kad je blokiran host koji im je potreban. Otvorite <cite>DNS zapisnik</cite> da biste pronašli koji host aplikacija treba, dodajte ga na popis <cite>Dopušteni</cite> i aplikacija bi trebala ponovno raditi.</p>
+
+<h2>Naziv hosta s mog popisa Dopušteni i dalje je blokiran</h2>
+<p>AdAway ga propušta, ali ga može blokirati drugi filtar iza AdAwaya: DNS poslužitelj s filtriranjem odabran u <cite>Postavke › Blokator oglasa temeljen na VPN-u › DNS poslužitelji</cite> (primjerice HaGeZi, AdGuard DNS ili NextDNS), usmjerivač ili internetska kutija, ili druga aplikacija na uređaju. Web-mjesto koje blokira AdAway ne uspijeva s pogreškom „naziv nije razriješen”, dok pogreška „veza odbijena” ili stranica o blokadi obično dolazi od drugog filtra. Za provjeru pauzirajte blokiranje oglasa: ako je web-mjesto i dalje blokirano, blokada ne dolazi od AdAwaya.</p>
+
+<h2>Prijavna stranica javne Wi-Fi mreže ostaje prazna</h2>
+<p>Hoteli, kolodvori i trgovine često prikazuju prijavnu stranicu prije nego što odobre pristup internetu. Android je otvara u vlastitoj aplikaciji za prijavu, koju AdAway drži izvan svog VPN-a. Ako stranica ipak ostane prazna, pauzirajte blokiranje oglasa, prijavite se, a zatim ga ponovno uključite. Ako mreža nakon toga blokira odabrani DNS over HTTPS poslužitelj, AdAway nudi korištenje drugih DNS poslužitelja umjesto njega.</p>
 
 <h2>Primjena datoteke hosts ne uspijeva (root način rada)</h2>
 <p>Novije inačice Androida koriste particiju <code>/system</code> samo za čitanje, pa AdAway ne može izravno pisati na nju. Ako koristite Magisk, omogućite modul <cite>systemless hosts</cite>, ponovno pokrenite uređaj i ponovno primijenite promjene. Ako ne koristite root, umjesto toga prijeđite na VPN način rada, koji ne mijenja sustav.</p>

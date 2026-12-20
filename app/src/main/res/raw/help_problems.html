@@ -21,7 +21,7 @@ Keep structure simple: h2 headings and p paragraphs, links via <a href>. -->
 <p>When the active network changes, the tunnel has to be rebuilt so DNS is resolved from the new network. If browsing stays broken, open <cite>Preferences, VPN, Reset VPN</cite> to rebuild the connection from scratch. If it keeps happening, capture a diagnostic log (below) and report it.</p>
 
 <h2>How do I export a diagnostic log?</h2>
-<p>Open <cite>Preferences, VPN, Diagnostic log</cite>. It records recent errors and VPN events (network switches, reconnections, failures), not your browsing history, just technical events. It stays empty until you turn on <cite>Record diagnostic log</cite> just above. Use <cite>Copy</cite> or <cite>Share</cite> to send it when reporting a problem. Tip: <cite>Clear</cite> it first, then reproduce the issue, so the log is focused.</p>
+<p>Open <cite>Preferences, VPN, Diagnostic log</cite>. It records recent errors and VPN events (network switches, reconnections, failures), not your browsing history, just technical events. It stays empty until you turn on <cite>Record diagnostic log</cite> just above. Use <cite>Copy</cite>, <cite>Share</cite> or <cite>Save</cite> to send it when reporting a problem. Tip: <cite>Clear</cite> it first, then reproduce the issue, so the log is focused.</p>
 
 <h2>Chrome still shows ads</h2>
 <p>Chrome can use its own <cite>Secure DNS</cite> (DNS-over-HTTPS), which bypasses AdAway. In Chrome, open <cite>Settings, Privacy and security, Use secure DNS</cite> and turn it off. The same applies to any app or system <cite>Private DNS</cite> setting. In VPN mode, AdAway can encrypt DNS itself: see <cite>Which DNS servers does the VPN use?</cite> in the FAQ.</p>
@@ -31,6 +31,12 @@ Keep structure simple: h2 headings and p paragraphs, links via <a href>. -->
 
 <h2>An app stopped working after enabling AdAway</h2>
 <p>Some apps refuse to work when a hostname they need is blocked. Use the <cite>DNS log</cite> to find which hostname the app needs, add it to your <cite>Allowed</cite> list, and the app should work again.</p>
+
+<h2>A hostname of my Allowed list is still blocked</h2>
+<p>AdAway lets it through, but another filter after AdAway can still block it: a filtering DNS server chosen in <cite>Preferences, VPN based ad blocker, DNS servers</cite> (such as HaGeZi, AdGuard DNS or NextDNS), the router or the internet box, or another app of the device. A site blocked by AdAway fails with a "name not resolved" error, while a "connection refused" error or a block page usually comes from another filter. To check, pause ad blocking: if the site is still blocked, the block does not come from AdAway.</p>
+
+<h2>The sign-in page of a public Wi-Fi stays blank</h2>
+<p>Hotels, stations and shops often show a sign-in page before giving access to the internet. Android opens it in its own sign-in app, which AdAway keeps out of its VPN. If the page still stays blank, pause ad blocking, sign in, then turn it back on. If the network then blocks the chosen DNS over HTTPS server, AdAway offers to use other DNS servers in its place.</p>
 
 <h2>Applying the hosts file fails (root mode)</h2>
 <p>Recent Android versions use a read-only <code>/system</code> partition, so AdAway cannot write there directly. If you use Magisk, enable the <cite>systemless hosts</cite> module, reboot, and apply again. If you do not use root, switch to VPN mode instead, which needs no system modification.</p>

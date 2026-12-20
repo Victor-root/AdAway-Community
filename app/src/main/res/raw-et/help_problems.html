@@ -19,7 +19,7 @@
 <p>Kui aktiivne võrk muutub, tuleb tunnel uuesti üles ehitada, et DNS-päringud lahendataks uues võrgus. Kui sirvimine jääb rikki, ava <cite>Seaded › VPN-il põhinev reklaamiblokeerija › Lähtesta VPN</cite>, et ühendus nullist uuesti üles ehitada. Kui see kordub, jäädvusta diagnostikalogi (allpool) ja teata probleemist.</p>
 
 <h2>Kuidas diagnostikalogi eksportida?</h2>
-<p>Ava <cite>Seaded › VPN-il põhinev reklaamiblokeerija › Diagnostikalogi</cite>. See salvestab viimased vead ja VPN-i sündmused (võrgu vahetused, taasühendused, tõrked), mitte sinu sirvimisajalugu, ainult tehnilisi sündmusi. See jääb tühjaks, kuni lülitad kohe selle kohal sisse valiku <cite>Salvesta diagnostikalogi</cite>. Probleemist teatamisel saada logi edasi nuppudega <cite>Kopeeri</cite> või <cite>Jaga</cite>. Nipp: vajuta esmalt <cite>Tühjenda diagnostikalogi</cite>, seejärel taasloo probleem, et logi oleks sihipärane.</p>
+<p>Ava <cite>Seaded › VPN-il põhinev reklaamiblokeerija › Diagnostikalogi</cite>. See salvestab viimased vead ja VPN-i sündmused (võrgu vahetused, taasühendused, tõrked), mitte sinu sirvimisajalugu, ainult tehnilisi sündmusi. See jääb tühjaks, kuni lülitad kohe selle kohal sisse valiku <cite>Salvesta diagnostikalogi</cite>. Probleemist teatamisel saada logi edasi nuppudega <cite>Kopeeri</cite>, <cite>Jaga</cite> või <cite>Salvesta</cite>. Nipp: vajuta esmalt <cite>Tühjenda diagnostikalogi</cite>, seejärel taasloo probleem, et logi oleks sihipärane.</p>
 
 <h2>Chrome näitab endiselt reklaame</h2>
 <p>Chrome võib kasutada oma <cite>Turvalist DNS-i</cite> (DNS over HTTPS), mis möödub AdAway’st. Ava Chrome’is <cite>Seaded › Privaatsus ja turve › Kasuta turvalist DNS-i</cite> ja lülita see välja. Sama kehtib iga rakenduse või süsteemi <cite>Privaatne DNS</cite> sätte kohta. VPN-režiimis saab AdAway DNS-i ise krüptida: vaata KKK-st küsimust <cite>Milliseid DNS-servereid VPN kasutab?</cite>.</p>
@@ -29,6 +29,12 @@
 
 <h2>Rakendus lakkas töötamast pärast AdAway sisselülitamist</h2>
 <p>Mõned rakendused keelduvad töötamast, kui neile vajalik hostinimi on blokeeritud. Leia <cite>DNS-logi</cite> abil, millist hostinime rakendus vajab, lisa see oma loendisse <cite>Lubatud</cite> ja rakendus peaks uuesti töötama.</p>
+
+<h2>Minu loendi Lubatud hostinimi on endiselt blokeeritud</h2>
+<p>AdAway laseb selle läbi, kuid blokeerida võib seda siiski mõni teine AdAway’st järgmine filter: filtreeriv DNS-server, mis on valitud jaotises <cite>Seaded › VPN-il põhinev reklaamiblokeerija › DNS-serverid</cite> (näiteks HaGeZi, AdGuard DNS või NextDNS), ruuter või kodune internetiboks või seadme mõni muu rakendus. AdAway’i blokeeritud sait annab tõrke „nime ei lahendatud“, samas tõrge „ühendus lükati tagasi“ või blokeerimisleht tuleb tavaliselt mõnelt teiselt filtrilt. Kontrollimiseks tuleb reklaamiblokeerimine peatada: kui sait on endiselt blokeeritud, ei pärine blokeering AdAway’st.</p>
+
+<h2>Avaliku Wi-Fi sisselogimisleht jääb tühjaks</h2>
+<p>Hotellid, jaamad ja kauplused kuvavad sageli enne internetiühendust sisselogimislehe. Android avab selle oma sisselogimisrakenduses, mille AdAway jätab oma VPN-ist välja. Kui leht jääb siiski tühjaks, tuleb reklaamiblokeerimine peatada, sisse logida ja see seejärel uuesti sisse lülitada. Kui võrk blokeerib pärast seda valitud DNS over HTTPS serveri, pakub AdAway selle asemel kasutada muid DNS-servereid.</p>
 
 <h2>Hosts-faili rakendamine ebaõnnestub (root-režiim)</h2>
 <p>Androidi uuemad versioonid kasutavad kirjutuskaitstud partitsiooni <code>/system</code>, seega ei saa AdAway sinna otse kirjutada. Kui kasutad rakendust Magisk, lülita sisse moodul <cite>systemless hosts</cite>, taaskäivita seade ja rakenda uuesti. Kui sul root-õigusi pole, lülitu hoopis VPN-režiimile, mis ei vaja süsteemi muutmist.</p>

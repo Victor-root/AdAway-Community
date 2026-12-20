@@ -44,6 +44,7 @@
 * 🕒 Date the names of the backup files
 * 🗂️ Back up the settings too, and ask on restore whether the backup replaces the hosts sources, lists and settings, or adds its sources and lists
 * 📄 Refresh, copy and save the DNS log as shown from its menu, which now tells the sort in use, and save the diagnostic log to a file
+* ❓ Tell in the help why an allowed hostname can still be blocked by another filter, and what to do when the sign-in page of a public Wi-Fi stays blank
 
 ### 🐛 Fixed
 

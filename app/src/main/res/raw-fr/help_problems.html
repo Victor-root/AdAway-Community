@@ -21,7 +21,7 @@ Garder une structure simple : titres h2 et paragraphes p, liens via <a href>. --
 <p>Quand le réseau actif change, le tunnel doit être reconstruit pour que le DNS soit résolu depuis le nouveau réseau. Si la navigation reste cassée, ouvrez <cite>Préférences › VPN › Réinitialiser le RPV/VPN</cite> pour reconstruire la connexion. Si cela se reproduit, capturez un journal de diagnostic (ci-dessous) et signalez-le.</p>
 
 <h2>Comment exporter un journal de diagnostic ?</h2>
-<p>Ouvrez <cite>Préférences › VPN › Journal de diagnostic</cite>. Il enregistre les erreurs et événements RPV/VPN récents (changements de réseau, reconnexions, échecs), pas votre historique de navigation, seulement des événements techniques. Il reste vide tant que <cite>Enregistrer le journal de diagnostic</cite>, juste au-dessus, n'est pas activé. Utilisez <cite>Copier</cite> ou <cite>Partager</cite> pour l'envoyer lors d'un signalement. Astuce : <cite>Effacez</cite>-le d'abord, puis reproduisez le problème, pour un journal ciblé.</p>
+<p>Ouvrez <cite>Préférences › VPN › Journal de diagnostic</cite>. Il enregistre les erreurs et événements RPV/VPN récents (changements de réseau, reconnexions, échecs), pas votre historique de navigation, seulement des événements techniques. Il reste vide tant que <cite>Enregistrer le journal de diagnostic</cite>, juste au-dessus, n'est pas activé. Utilisez <cite>Copier</cite>, <cite>Partager</cite> ou <cite>Enregistrer</cite> pour l'envoyer lors d'un signalement. Astuce : <cite>Effacez</cite>-le d'abord, puis reproduisez le problème, pour un journal ciblé.</p>
 
 <h2>Chrome affiche encore des publicités</h2>
 <p>Chrome peut utiliser son propre <cite>DNS sécurisé</cite> (DNS-over-HTTPS), qui contourne AdAway. Dans Chrome, ouvrez <cite>Paramètres › Confidentialité et sécurité › Utiliser un DNS sécurisé</cite> et désactivez-le. Cela vaut aussi pour tout paramètre <cite>DNS privé</cite> d'une application ou du système. En mode RPV/VPN, AdAway peut chiffrer lui-même le DNS : voir <cite>Quels serveurs DNS le RPV/VPN utilise-t-il ?</cite> dans la FAQ.</p>
@@ -31,6 +31,12 @@ Garder une structure simple : titres h2 et paragraphes p, liens via <a href>. --
 
 <h2>Une application ne fonctionne plus après l'activation d'AdAway</h2>
 <p>Certaines applications refusent de fonctionner quand un domaine dont elles ont besoin est bloqué. Utilisez le <cite>journal DNS</cite> pour trouver ce domaine, ajoutez-le à votre liste <cite>Autorisés</cite>, et l'application devrait refonctionner.</p>
+
+<h2>Un nom d'hôte de ma liste Autorisés reste bloqué</h2>
+<p>AdAway le laisse passer, mais un autre filtre placé après AdAway peut encore le bloquer : un serveur DNS filtrant choisi dans <cite>Préférences › Bloqueur de publicités fondé sur un RPV/VPN › Serveurs DNS</cite> (comme HaGeZi, AdGuard DNS ou NextDNS), le routeur ou la box internet, ou une autre application de l'appareil. Un site bloqué par AdAway échoue avec une erreur « nom introuvable », alors qu'une erreur « connexion refusée » ou une page de blocage vient en général d'un autre filtre. Pour vérifier, mettez le blocage des publicités en pause : si le site reste bloqué, le blocage ne vient pas d'AdAway.</p>
+
+<h2>La page de connexion d'un Wi-Fi public reste blanche</h2>
+<p>Les hôtels, gares et magasins affichent souvent une page de connexion avant de donner accès à internet. Android l'ouvre dans sa propre application de connexion, qu'AdAway laisse en dehors de son RPV/VPN. Si la page reste malgré tout blanche, mettez le blocage des publicités en pause, connectez-vous, puis réactivez-le. Si le réseau bloque ensuite le serveur DNS sur HTTPS choisi, AdAway propose d'utiliser d'autres serveurs DNS à sa place.</p>
 
 <h2>L'application du fichier hosts échoue (mode root)</h2>
 <p>Les versions récentes d'Android utilisent une partition <code>/system</code> en lecture seule, donc AdAway ne peut pas y écrire directement. Si vous utilisez Magisk, activez le module <cite>systemless hosts</cite>, redémarrez, puis réappliquez. Sans root, utilisez plutôt le mode RPV/VPN, qui ne modifie pas le système.</p>

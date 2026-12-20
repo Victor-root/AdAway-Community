@@ -19,7 +19,7 @@
 <p>När det aktiva nätverket byts måste tunneln byggas upp på nytt, så att DNS slås upp via det nya nätverket. Om surfningen fortfarande inte fungerar öppnar du <cite>Inställningar › VPN-baserad annonsblockerare › Återställ VPN</cite> för att bygga upp anslutningen från grunden. Om det händer igen kan du spela in en diagnostiklogg (se nedan) och rapportera det.</p>
 
 <h2>Hur exporterar jag en diagnostiklogg?</h2>
-<p>Öppna <cite>Inställningar › VPN-baserad annonsblockerare › Diagnostiklogg</cite>. Den registrerar de senaste felen och VPN-händelserna (nätverksbyten, återanslutningar, fel), inte din surfhistorik, bara tekniska händelser. Den förblir tom tills du aktiverar <cite>Registrera diagnostiklogg</cite> strax ovanför. Använd <cite>Kopiera</cite> eller <cite>Dela</cite> för att skicka den när du rapporterar ett problem. Tips: välj <cite>Rensa diagnostikloggen</cite> först och återskapa sedan problemet, så blir loggen mer användbar.</p>
+<p>Öppna <cite>Inställningar › VPN-baserad annonsblockerare › Diagnostiklogg</cite>. Den registrerar de senaste felen och VPN-händelserna (nätverksbyten, återanslutningar, fel), inte din surfhistorik, bara tekniska händelser. Den förblir tom tills du aktiverar <cite>Registrera diagnostiklogg</cite> strax ovanför. Använd <cite>Kopiera</cite>, <cite>Dela</cite> eller <cite>Spara</cite> för att skicka den när du rapporterar ett problem. Tips: välj <cite>Rensa diagnostikloggen</cite> först och återskapa sedan problemet, så blir loggen mer användbar.</p>
 
 <h2>Chrome visar fortfarande annonser</h2>
 <p>Chrome kan använda sin egen <cite>Säker DNS</cite> (DNS over HTTPS), som kringgår AdAway. Öppna <cite>Inställningar › Sekretess och säkerhet › Använd säker DNS</cite> i Chrome och stäng av den. Detsamma gäller varje inställning för <cite>Privat DNS</cite> i en app eller i systemet. I VPN-läge kan AdAway kryptera DNS själv: se <cite>Vilka DNS-servrar använder VPN?</cite> i FAQ.</p>
@@ -29,6 +29,12 @@
 
 <h2>En app slutade fungera efter att AdAway aktiverades</h2>
 <p>Vissa appar vägrar fungera när ett värdnamn de behöver är blockerat. Använd <cite>DNS-logg</cite> för att ta reda på vilket värdnamn appen behöver och lägg det i din lista <cite>Tillåtna</cite>, så bör appen fungera igen.</p>
+
+<h2>Ett värdnamn i min lista Tillåtna blockeras fortfarande</h2>
+<p>AdAway släpper igenom det, men ett annat filter efter AdAway kan fortfarande blockera det: en filtrerande DNS-server som valts i <cite>Inställningar › VPN-baserad annonsblockerare › DNS-servrar</cite> (till exempel HaGeZi, AdGuard DNS eller NextDNS), routern eller bredbandsboxen, eller en annan app på enheten. En webbplats som blockeras av AdAway misslyckas med felet "namnet kunde inte matchas", medan felet "anslutningen nekades" eller en blockeringssida oftast kommer från ett annat filter. Kontrollera genom att pausa annonsblockeringen: om webbplatsen fortfarande är blockerad kommer blockeringen inte från AdAway.</p>
+
+<h2>Inloggningssidan för ett publikt Wi-Fi förblir tom</h2>
+<p>Hotell, stationer och butiker visar ofta en inloggningssida innan de ger tillgång till internet. Android öppnar den i sin egen inloggningsapp, som AdAway håller utanför sitt VPN. Om sidan ändå förblir tom, pausa annonsblockeringen, logga in och aktivera den sedan igen. Om nätverket därefter blockerar den valda DNS-över-HTTPS-servern erbjuder AdAway att använda andra DNS-servrar i stället.</p>
 
 <h2>Det går inte att tillämpa hosts-filen (root-läge)</h2>
 <p>Nya Android-versioner använder en skrivskyddad partition <code>/system</code>, så AdAway kan inte skriva där direkt. Om du använder Magisk aktiverar du modulen <cite>systemless hosts</cite>, startar om och tillämpar igen. Om du inte använder root kan du i stället byta till VPN-läge, som inte kräver några ändringar i systemet.</p>

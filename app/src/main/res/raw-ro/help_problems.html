@@ -19,7 +19,7 @@
 <p>Când rețeaua activă se schimbă, tunelul trebuie reconstruit pentru ca DNS-ul să fie rezolvat din noua rețea. Dacă navigarea rămâne defectă, deschideți <cite>Setări › VPN › Resetați VPN-ul</cite> pentru a reconstrui conexiunea de la zero. Dacă problema se repetă, înregistrați un jurnal de diagnosticare (mai jos) și raportați-o.</p>
 
 <h2>Cum export un jurnal de diagnosticare?</h2>
-<p>Deschideți <cite>Setări › VPN › Jurnal de diagnosticare</cite>. Acesta înregistrează erorile și evenimentele recente ale VPN-ului (schimbări de rețea, reconectări, eșecuri), nu istoricul dvs. de navigare, ci doar evenimente tehnice. Rămâne gol până când activați opțiunea <cite>Înregistrare jurnal de diagnosticare</cite>, chiar deasupra. Folosiți <cite>Copiați</cite> sau <cite>Distribuiți</cite> pentru a-l trimite când raportați o problemă. Sfat: <cite>Ștergeți</cite> mai întâi jurnalul, apoi reproduceți problema, pentru ca jurnalul să fie concentrat pe ea.</p>
+<p>Deschideți <cite>Setări › VPN › Jurnal de diagnosticare</cite>. Acesta înregistrează erorile și evenimentele recente ale VPN-ului (schimbări de rețea, reconectări, eșecuri), nu istoricul dvs. de navigare, ci doar evenimente tehnice. Rămâne gol până când activați opțiunea <cite>Înregistrare jurnal de diagnosticare</cite>, chiar deasupra. Folosiți <cite>Copiați</cite>, <cite>Distribuiți</cite> sau <cite>Salvați</cite> pentru a-l trimite când raportați o problemă. Sfat: <cite>Ștergeți</cite> mai întâi jurnalul, apoi reproduceți problema, pentru ca jurnalul să fie concentrat pe ea.</p>
 
 <h2>Chrome afișează în continuare reclame</h2>
 <p>Chrome poate folosi propriul <cite>DNS securizat</cite> (DNS over HTTPS), care ocolește AdAway. În Chrome, deschideți <cite>Setări › Confidențialitate și securitate › Utilizați DNS securizat</cite> și dezactivați-l. Același lucru este valabil pentru orice setare <cite>DNS privat</cite> a unei aplicații sau a sistemului. În modul VPN, AdAway poate cripta singur DNS-ul: consultați <cite>Ce servere DNS folosește VPN-ul?</cite> din FAQ.</p>
@@ -29,6 +29,12 @@
 
 <h2>O aplicație a încetat să funcționeze după activarea AdAway</h2>
 <p>Unele aplicații refuză să funcționeze atunci când un nume de gazdă de care au nevoie este blocat. Folosiți <cite>Jurnal DNS</cite> pentru a afla de ce nume de gazdă are nevoie aplicația, adăugați-l în lista <cite>Permise</cite> și aplicația ar trebui să funcționeze din nou.</p>
+
+<h2>Un nume de gazdă din lista Permise este încă blocat</h2>
+<p>AdAway îl lasă să treacă, dar un alt filtru de după AdAway îl poate bloca în continuare: un server DNS de filtrare ales în <cite>Setări › Blocator de reclame bazat pe VPN › Servere DNS</cite> (precum HaGeZi, AdGuard DNS sau NextDNS), routerul sau modemul de internet ori o altă aplicație a dispozitivului. Un site blocat de AdAway eșuează cu eroarea „numele nu a fost rezolvat”, în timp ce eroarea „conexiune refuzată” sau o pagină de blocare provine de obicei de la un alt filtru. Pentru verificare, puneți blocarea reclamelor în pauză: dacă site-ul este tot blocat, blocarea nu provine de la AdAway.</p>
+
+<h2>Pagina de autentificare a unei rețele Wi-Fi publice rămâne goală</h2>
+<p>Hotelurile, gările și magazinele afișează adesea o pagină de autentificare înainte de a oferi acces la internet. Android o deschide în propria aplicație de autentificare, pe care AdAway o ține în afara VPN-ului său. Dacă pagina rămâne goală, puneți blocarea reclamelor în pauză, autentificați-vă, apoi reactivați-o. Dacă rețeaua blochează apoi serverul DNS over HTTPS ales, AdAway propune utilizarea altor servere DNS în locul acestuia.</p>
 
 <h2>Aplicarea fișierului hosts eșuează (modul root)</h2>
 <p>Versiunile recente de Android folosesc o partiție <code>/system</code> numai în citire, deci AdAway nu poate scrie direct în ea. Dacă folosiți Magisk, activați modulul <cite>systemless hosts</cite>, reporniți dispozitivul și aplicați din nou. Dacă nu folosiți root, treceți în schimb la modul VPN, care nu necesită nicio modificare a sistemului.</p>
