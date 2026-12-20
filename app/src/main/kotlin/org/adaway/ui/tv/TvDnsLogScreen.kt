@@ -41,10 +41,13 @@ import androidx.lifecycle.repeatOnLifecycle
 import kotlinx.coroutines.delay
 import org.adaway.R
 import org.adaway.data.db.RuleType
+import org.adaway.system.FileExport
 import org.adaway.system.copyHost
 import org.adaway.ui.common.ApplyProgressSnackbar
 import org.adaway.ui.common.DialogButton
+import org.adaway.ui.common.SavedFileDialog
 import org.adaway.ui.common.appViewModel
+import org.adaway.ui.common.rememberFileSaver
 import org.adaway.ui.common.ruleTypeIcon
 import org.adaway.ui.log.DnsLogEntry
 import org.adaway.ui.log.DnsLogErrorDialog
@@ -76,6 +79,7 @@ fun TvDnsLogScreen() {
     var selected by remember { mutableStateOf<DnsLogEntry?>(null) }
     val refreshFocus = remember { FocusRequester() }
     val pendingApply = isApplyPending(viewModel.applier)
+    val saver = rememberFileSaver(FileExport.TEXT_MIME_TYPE, R.string.file_save_failed, viewModel::saveShown)
     LifecycleResumeEffect(Unit) {
         viewModel.refresh()
         onPauseOrDispose {}
@@ -132,6 +136,13 @@ fun TvDnsLogScreen() {
                     modifier = Modifier.padding(end = 8.dp),
                 )
                 TvHeaderButton(
+                    stringResource(R.string.log_save),
+                    painterResource(R.drawable.ic_save_24dp),
+                    onClick = { saver.save(DnsLogViewModel.logFileName()) },
+                    modifier = Modifier.padding(end = 8.dp),
+                    enabled = !entries.isNullOrEmpty(),
+                )
+                TvHeaderButton(
                     stringResource(R.string.log_clear),
                     painterResource(R.drawable.baseline_clear_all_24),
                     onClick = viewModel::clear,
@@ -180,6 +191,7 @@ fun TvDnsLogScreen() {
     }
     if (searching) TvSearchDialog(filter, onSearch = viewModel::search, onDismiss = { searching = false })
     error?.let { DnsLogErrorDialog(it, onDismiss = viewModel::dismissError) }
+    SavedFileDialog(saver, stringResource(R.string.shortcut_dns_requests), R.string.file_saved)
     LaunchedEffect(Unit) { refreshFocus.requestFocus() }
 }
 

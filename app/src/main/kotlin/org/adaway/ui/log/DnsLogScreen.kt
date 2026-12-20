@@ -50,6 +50,8 @@ import org.adaway.R
 import org.adaway.data.db.RuleType
 import org.adaway.dnslog.DnsLogError
 import org.adaway.engine.Engine
+import org.adaway.system.FileExport
+import org.adaway.system.copyAndTell
 import org.adaway.system.copyHost
 import org.adaway.system.openWebPage
 import org.adaway.ui.common.AdAwayAlertDialog
@@ -63,7 +65,9 @@ import org.adaway.ui.common.AppBarSearchField
 import org.adaway.ui.common.AppBarTitle
 import org.adaway.ui.common.ApplyConfigurationSnackbar
 import org.adaway.ui.common.DialogButton
+import org.adaway.ui.common.SavedFileDialog
 import org.adaway.ui.common.appViewModel
+import org.adaway.ui.common.rememberFileSaver
 import org.adaway.ui.common.ruleTypeIcon
 import org.adaway.ui.theme.AdAwayType
 import org.adaway.ui.theme.LocalAdAwayColors
@@ -86,6 +90,7 @@ fun DnsLogScreen(onBack: () -> Unit) {
     val hasEntries by viewModel.hasEntries.collectAsStateWithLifecycle()
     val filter by viewModel.filter.collectAsStateWithLifecycle()
     val hideBlocked by viewModel.hideBlocked.collectAsStateWithLifecycle()
+    val sort by viewModel.sort.collectAsStateWithLifecycle()
     var searching by rememberSaveable { mutableStateOf(filter.isNotEmpty()) }
     val closeSearch = {
         searching = false
@@ -96,6 +101,7 @@ fun DnsLogScreen(onBack: () -> Unit) {
     val context = LocalContext.current
     var redirecting by rememberSaveable { mutableStateOf<String?>(null) }
     val resources = LocalResources.current
+    val saver = rememberFileSaver(FileExport.TEXT_MIME_TYPE, R.string.file_save_failed, viewModel::saveShown)
     LifecycleResumeEffect(Unit) {
         viewModel.refresh()
         onPauseOrDispose {}
@@ -115,11 +121,16 @@ fun DnsLogScreen(onBack: () -> Unit) {
                         AppBarAction(painterResource(R.drawable.baseline_search_24), stringResource(R.string.lists_search)) { searching = true }
                         LogMenu(
                             hideBlocked,
+                            sort,
+                            shown = !entries.isNullOrEmpty(),
+                            onRefresh = viewModel::refresh,
                             onToggleHideBlocked = {
                                 val hidden = viewModel.toggleHideBlocked()
                                 Toast.makeText(context, resources.getString(if (hidden) R.string.log_blocked_hidden else R.string.log_blocked_shown), Toast.LENGTH_SHORT).show()
                             },
                             onSort = { Toast.makeText(context, resources.getString(viewModel.toggleSort().label), Toast.LENGTH_SHORT).show() },
+                            onCopy = { context.copyAndTell(viewModel.shownText(), R.string.log_copied) },
+                            onSave = { saver.save(DnsLogViewModel.logFileName()) },
                             onClear = viewModel::clear,
                         )
                     },
@@ -168,25 +179,55 @@ fun DnsLogScreen(onBack: () -> Unit) {
         RedirectDialog(onRedirect = { address -> viewModel.putHost(host, RuleType.REDIRECTED, address) }, onDismiss = { redirecting = null })
     }
     error?.let { DnsLogErrorDialog(it, onDismiss = viewModel::dismissError) }
+    SavedFileDialog(saver, stringResource(R.string.shortcut_dns_requests), R.string.file_saved)
 }
 
 /** The actions on the shown names, in a menu that leaves room for the title. */
 @Composable
-private fun LogMenu(hideBlocked: Boolean, onToggleHideBlocked: () -> Unit, onSort: () -> Unit, onClear: () -> Unit) {
+private fun LogMenu(
+    hideBlocked: Boolean,
+    sort: DnsLogSort,
+    shown: Boolean,
+    onRefresh: () -> Unit,
+    onToggleHideBlocked: () -> Unit,
+    onSort: () -> Unit,
+    onCopy: () -> Unit,
+    onSave: () -> Unit,
+    onClear: () -> Unit,
+) {
     var menuOpen by remember { mutableStateOf(false) }
+    val colors = LocalAdAwayColors.current
+    @Composable
+    fun Item(@DrawableRes icon: Int, @StringRes label: Int, onClick: () -> Unit, enabled: Boolean = true, @StringRes detail: Int? = null) {
+        DropdownMenuItem(
+            text = {
+                Column {
+                    Text(stringResource(label))
+                    detail?.let { Text(stringResource(it), style = AdAwayType.body2, color = colors.textSecondary) }
+                }
+            },
+            leadingIcon = { Icon(painterResource(icon), contentDescription = null) },
+            enabled = enabled,
+            onClick = {
+                menuOpen = false
+                onClick()
+            },
+        )
+    }
     Box {
         AppBarAction(painterResource(R.drawable.ic_more_vert_24dp), stringResource(R.string.log_more_options)) { menuOpen = true }
         DropdownMenu(expanded = menuOpen, onDismissRequest = { menuOpen = false }) {
-            listOf(
-                (if (hideBlocked) R.string.log_show_blocked else R.string.log_hide_blocked) to onToggleHideBlocked,
-                R.string.log_sort to onSort,
-                R.string.log_clear to onClear,
-            ).forEach { (label, action) ->
-                DropdownMenuItem(text = { Text(stringResource(label)) }, onClick = {
-                    menuOpen = false
-                    action()
-                })
-            }
+            Item(R.drawable.ic_refresh_24dp, R.string.menu_refresh, onRefresh)
+            Item(
+                if (hideBlocked) R.drawable.baseline_visibility_24 else R.drawable.baseline_visibility_off_24,
+                if (hideBlocked) R.string.log_show_blocked else R.string.log_hide_blocked,
+                onToggleHideBlocked,
+            )
+            // The icon and the line below tell the sort in use.
+            Item(sort.icon, R.string.log_sort, onSort, detail = sort.label)
+            Item(R.drawable.ic_content_copy_24dp, R.string.log_copy, onCopy, enabled = shown)
+            Item(R.drawable.ic_save_24dp, R.string.log_save, onSave, enabled = shown)
+            Item(R.drawable.baseline_clear_all_24, R.string.log_clear, onClear)
         }
     }
 }

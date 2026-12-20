@@ -14,6 +14,7 @@ import org.adaway.vpn.VpnStatus
 import org.adaway.data.settings.BlockingMethod
 import org.adaway.data.settings.Settings
 import org.adaway.update.AppRelease
+import java.io.OutputStream
 
 class PreferencesViewModel(private val container: AppContainer) : ViewModel() {
     val settings: StateFlow<Settings?> = container.settingsRepository.current
@@ -43,6 +44,9 @@ class PreferencesViewModel(private val container: AppContainer) : ViewModel() {
     fun hideDiagnosticLog() {
         mutableDiagnosticLog.value = null
     }
+
+    /** Saves the whole log, read again in case it grew since shown. */
+    suspend fun saveDiagnosticLog(output: OutputStream) = output.write(container.diagnosticLog.read().toByteArray())
 
     fun clearDiagnosticLog() {
         container.applicationScope.launch { container.diagnosticLog.clear() }

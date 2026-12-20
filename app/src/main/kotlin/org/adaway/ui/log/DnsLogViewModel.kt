@@ -1,5 +1,6 @@
 package org.adaway.ui.log
 
+import androidx.annotation.DrawableRes
 import androidx.annotation.StringRes
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
@@ -20,8 +21,10 @@ import org.adaway.data.db.RuleType
 import org.adaway.data.settings.BlockingMethod
 import org.adaway.dnslog.DnsLogError
 import org.adaway.engine.Engine
+import org.adaway.system.FileExport
 import org.adaway.ui.common.ConfigurationApplier
 import org.adaway.vpn.VpnStatus
+import java.io.OutputStream
 
 /** A name asked for, with the rule of the user for it, if any, and what the final list decides. */
 data class DnsLogEntry(val host: String, val userType: RuleType?, val verdict: Int) {
@@ -35,12 +38,12 @@ data class DnsLogEntry(val host: String, val userType: RuleType?, val verdict: I
 }
 
 /** The order of the names; [comparator] is null for the order in which they were first asked. */
-enum class DnsLogSort(@StringRes val label: Int, val comparator: Comparator<DnsLogEntry>?) {
-    CHRONOLOGICAL(R.string.log_sort_chronological, null),
-    ALPHABETICAL(R.string.log_sort_alphabetical, compareBy { it.host }),
+enum class DnsLogSort(@StringRes val label: Int, @DrawableRes val icon: Int, val comparator: Comparator<DnsLogEntry>?) {
+    CHRONOLOGICAL(R.string.log_sort_chronological, R.drawable.ic_schedule_24dp, null),
+    ALPHABETICAL(R.string.log_sort_alphabetical, R.drawable.baseline_sort_by_alpha_24, compareBy { it.host }),
 
     /** By domain, then subdomain: the names of a site stay together. */
-    TOP_LEVEL_DOMAIN(R.string.log_sort_top_level_domain, compareBy<DnsLogEntry> { entry ->
+    TOP_LEVEL_DOMAIN(R.string.log_sort_top_level_domain, R.drawable.ic_language_24dp, compareBy<DnsLogEntry> { entry ->
         entry.host.split('.').asReversed().joinToString("\u0000")
     }),
 }
@@ -70,6 +73,7 @@ class DnsLogViewModel(private val container: AppContainer) : ViewModel() {
     val hasEntries: StateFlow<Boolean> = mutableEntries.map { !it.isNullOrEmpty() }
         .stateIn(viewModelScope, SharingStarted.WhileSubscribed(STOP_TIMEOUT_MILLIS), false)
     val filter: StateFlow<String> = mutableFilter.asStateFlow()
+    val sort: StateFlow<DnsLogSort> = mutableSort.asStateFlow()
 
     /** Leaves out the names the lists block, to see what still goes through. */
     val hideBlocked: StateFlow<Boolean> = mutableHideBlocked.asStateFlow()
@@ -122,6 +126,11 @@ class DnsLogViewModel(private val container: AppContainer) : ViewModel() {
         return sort
     }
 
+    /** The names shown, as sorted and filtered, one per line: to copy or save them. */
+    fun shownText(): String = entries.value.orEmpty().joinToString("\n", postfix = "\n") { it.host }
+
+    fun saveShown(output: OutputStream) = output.write(shownText().toByteArray())
+
     fun search(filter: String) {
         mutableFilter.value = filter
     }
@@ -172,7 +181,9 @@ class DnsLogViewModel(private val container: AppContainer) : ViewModel() {
         }
     }
 
-    private companion object {
-        const val STOP_TIMEOUT_MILLIS = 5_000L
+    companion object {
+        private const val STOP_TIMEOUT_MILLIS = 5_000L
+
+        fun logFileName(): String = FileExport.datedName("adaway-dns-log", "txt")
     }
 }

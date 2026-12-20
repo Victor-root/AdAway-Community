@@ -31,6 +31,7 @@ import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.graphics.painter.Painter
 import androidx.compose.ui.layout.Layout
+import androidx.compose.ui.layout.Placeable
 import androidx.compose.ui.unit.Constraints
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.Dialog
@@ -73,7 +74,7 @@ fun AdAwayAlertDialog(
     neutralButton: DialogButton? = null,
     content: @Composable ColumnScope.() -> Unit,
 ) {
-    AdAwayDialog(onDismissRequest, title, confirmButton, dismissButton, icon, neutralButton) {
+    AdAwayDialog(onDismissRequest, title, confirmButton, dismissButton, icon, listOfNotNull(neutralButton)) {
         val scroll = rememberScrollState()
         val messageFocus = remember { FocusRequester() }
         Column(
@@ -95,7 +96,7 @@ fun DialogMessage(text: String) {
     Text(text, style = AdAwayType.body2, color = LocalAdAwayColors.current.textPrimary.copy(alpha = 0.6f))
 }
 
-/** The rounded dialog of the app around any [content], placed under the title. [neutralButton] stands apart, at the start. */
+/** The rounded dialog of the app around any [content], placed under the title. [neutralButtons] stand apart, at the start. */
 @Composable
 fun AdAwayDialog(
     onDismissRequest: () -> Unit,
@@ -103,7 +104,7 @@ fun AdAwayDialog(
     confirmButton: DialogButton,
     dismissButton: DialogButton? = null,
     icon: Painter? = null,
-    neutralButton: DialogButton? = null,
+    neutralButtons: List<DialogButton> = emptyList(),
     content: @Composable () -> Unit,
 ) {
     val colors = LocalAdAwayColors.current
@@ -130,7 +131,7 @@ fun AdAwayDialog(
                     Text(title, style = AdAwayType.headline6, color = colors.textPrimary)
                 }
                 Box(modifier = Modifier.weight(1f, fill = false).onFocusChanged { contentFocused = it.hasFocus }) { content() }
-                DialogButtons(neutralButton, listOfNotNull(dismissButton, confirmButton), Modifier.fillMaxWidth().padding(8.dp)) { button ->
+                DialogButtons(neutralButtons, listOfNotNull(dismissButton, confirmButton), Modifier.fillMaxWidth().padding(8.dp)) { button ->
                     if (button === initialButton) Modifier.focusRequester(buttonFocus) else Modifier
                 }
             }
@@ -140,37 +141,47 @@ fun AdAwayDialog(
 }
 
 /**
- * Buttons on one line, the confirming one last and the [neutral] one at the start; stacked under
- * each other, confirming first, when too wide.
+ * Buttons on one line, the confirming one last and the [neutral] ones at the start. When too wide,
+ * the [neutral] ones go on a line above the others; when still too wide, all are stacked under each
+ * other, confirming first.
  */
 @Composable
-private fun DialogButtons(neutral: DialogButton?, buttons: List<DialogButton>, modifier: Modifier, buttonModifier: (DialogButton) -> Modifier) {
+private fun DialogButtons(neutral: List<DialogButton>, buttons: List<DialogButton>, modifier: Modifier, buttonModifier: (DialogButton) -> Modifier) {
     Layout(
-        content = { (listOfNotNull(neutral) + buttons).forEach { DialogTextButton(it, buttonModifier(it)) } },
+        content = { (neutral + buttons).forEach { DialogTextButton(it, buttonModifier(it)) } },
         modifier = modifier,
     ) { measurables, constraints ->
         val gap = 8.dp.roundToPx()
         val all = measurables.map { it.measure(Constraints(maxWidth = constraints.maxWidth)) }
-        val start = if (neutral != null) all.first() else null
-        val placeables = if (start != null) all.drop(1) else all
-        val endWidth = placeables.sumOf { it.width } + gap * (placeables.size - 1)
+        val start = all.take(neutral.size)
+        val end = all.drop(neutral.size)
         val width = constraints.maxWidth
-        if (endWidth + (start?.let { it.width + gap } ?: 0) <= width) {
-            layout(width, all.maxOf { it.height }) {
-                start?.placeRelative(0, 0)
-                var x = width - endWidth
-                placeables.forEach {
-                    it.placeRelative(x, 0)
-                    x += it.width + gap
-                }
+        fun List<Placeable>.rowWidth() = sumOf { it.width } + gap * (size - 1).coerceAtLeast(0)
+        fun List<Placeable>.rowHeight() = maxOfOrNull { it.height } ?: 0
+        fun Placeable.PlacementScope.row(row: List<Placeable>, x: Int, y: Int) {
+            var left = x
+            row.forEach {
+                it.placeRelative(left, y)
+                left += it.width + gap
             }
-        } else {
-            val stacked = placeables.reversed() + listOfNotNull(start)
-            layout(width, stacked.sumOf { it.height }) {
-                var y = 0
-                stacked.forEach {
-                    it.placeRelative(width - it.width, y)
-                    y += it.height
+        }
+        when {
+            (start + end).rowWidth() <= width -> layout(width, all.rowHeight()) {
+                row(start, 0, 0)
+                row(end, width - end.rowWidth(), 0)
+            }
+            start.isNotEmpty() && start.rowWidth() <= width && end.rowWidth() <= width -> layout(width, start.rowHeight() + end.rowHeight()) {
+                row(start, 0, 0)
+                row(end, width - end.rowWidth(), start.rowHeight())
+            }
+            else -> {
+                val stacked = end.reversed() + start
+                layout(width, stacked.sumOf { it.height }) {
+                    var y = 0
+                    stacked.forEach {
+                        it.placeRelative(width - it.width, y)
+                        y += it.height
+                    }
                 }
             }
         }

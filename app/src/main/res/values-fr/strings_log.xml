@@ -24,4 +24,7 @@
     <string name="log_blocked_shown">Requêtes bloquées affichées</string>
     <string name="log_no_match">Aucune requête à afficher avec cette recherche ou ce filtre.</string>
     <string name="log_more_options">Plus d’options</string>
+    <string name="log_copy">Copier la liste</string>
+    <string name="log_save">Enregistrer la liste</string>
+    <string name="log_copied">Liste copiée dans le presse-papiers.</string>
 </resources>

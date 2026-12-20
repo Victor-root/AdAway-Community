@@ -18,6 +18,9 @@ import androidx.compose.ui.res.stringArrayResource
 import androidx.compose.ui.res.stringResource
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import org.adaway.R
+import org.adaway.ui.common.rememberFileSaver
+import org.adaway.ui.common.SavedFileDialog
+import org.adaway.system.FileExport
 import org.adaway.data.settings.BlockingMethod
 import org.adaway.data.settings.ThemeMode
 import org.adaway.engine.Engine
@@ -64,6 +67,7 @@ fun PreferencesScreen(navigation: PreferencesNavigation) {
     val resetDone = stringResource(R.string.pref_vpn_reset_done)
     val resetNotRunning = stringResource(R.string.pref_vpn_reset_not_running)
     val diagnosticLogCleared = stringResource(R.string.pref_vpn_diagnostic_log_cleared)
+    val diagnosticLogSaver = rememberFileSaver(FileExport.TEXT_MIME_TYPE, R.string.file_save_failed, viewModel::saveDiagnosticLog)
     val themeChoices = stringArrayResource(R.array.pref_dark_theme_modes).toList()
     AdAwayScreen(title = stringResource(R.string.pref_main_title), onBack = navigation.back) { padding ->
         Column(modifier = Modifier.verticalScroll(rememberScrollState()).padding(padding)) {
@@ -159,7 +163,14 @@ fun PreferencesScreen(navigation: PreferencesNavigation) {
             Preference(R.drawable.ic_sd_storage_24dp, stringResource(R.string.pref_backup_restore), onClick = navigation.openBackupRestore)
         }
     }
-    diagnosticLog?.let { DiagnosticLogDialog(it, onDismiss = viewModel::hideDiagnosticLog) }
+    diagnosticLog?.let { log ->
+        DiagnosticLogDialog(
+            log,
+            onSave = { diagnosticLogSaver.save(FileExport.datedName("adaway-diagnostic-log", "txt")) },
+            onDismiss = viewModel::hideDiagnosticLog,
+        )
+    }
+    SavedFileDialog(diagnosticLogSaver, stringResource(R.string.pref_vpn_diagnostic_log), R.string.file_saved)
     when (choice) {
         PreferenceChoice.THEME -> ChoiceDialog(
             title = stringResource(R.string.pref_dark_theme),

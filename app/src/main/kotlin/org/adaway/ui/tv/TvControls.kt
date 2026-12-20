@@ -246,10 +246,12 @@ fun TvSearchDialog(filter: String, onSearch: (String) -> Unit, onDismiss: () -> 
         title = stringResource(R.string.lists_search),
         confirmButton = search,
         dismissButton = DialogButton(stringResource(R.string.cancel), onClick = onDismiss),
-        neutralButton = DialogButton(stringResource(R.string.lists_search_clear), onClick = {
-            onDismiss()
-            onSearch("")
-        }),
+        neutralButtons = listOf(
+            DialogButton(stringResource(R.string.lists_search_clear), onClick = {
+                onDismiss()
+                onSearch("")
+            }),
+        ),
     ) {
         Box(modifier = Modifier.fillMaxWidth().padding(16.dp)) {
             AdAwayEditText(

@@ -1,6 +1,5 @@
 package org.adaway.ui.prefs
 
-import android.Manifest
 import android.net.Uri
 import android.os.Build
 import android.widget.Toast
@@ -25,8 +24,11 @@ import org.adaway.system.launchOr
 import org.adaway.system.launchOrTell
 import org.adaway.ui.common.AdAwayAlertDialog
 import org.adaway.ui.common.AdAwayScreen
+import org.adaway.ui.common.ApplyProgressSnackbar
 import org.adaway.ui.common.DialogButton
+import org.adaway.ui.common.SavedFileDialog
 import org.adaway.ui.common.appViewModel
+import org.adaway.ui.common.rememberFileSaver
 import org.adaway.ui.prefs.BackupRestoreViewModel.Companion.backupFileName
 import org.adaway.ui.prefs.BackupRestoreViewModel.Companion.JSON_MIME_TYPE
 
@@ -41,51 +43,23 @@ fun BackupRestoreScreen(onBack: () -> Unit) {
     val context = LocalContext.current
     val resources = LocalResources.current
     val scope = rememberCoroutineScope()
-    // Where the last backup went, told in a dialog that stays until read.
-    var savedTo by rememberSaveable { mutableStateOf<String?>(null) }
-    val exportFailed = { name: String ->
-        Toast.makeText(context, resources.getString(R.string.export_failed, name), Toast.LENGTH_LONG).show()
-    }
-    val export = rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument(JSON_MIME_TYPE)) { uri ->
-        if (uri == null) return@rememberLauncherForActivityResult
-        scope.launch {
-            val name = viewModel.displayName(uri)
-            if (viewModel.export(uri)) savedTo = name else exportFailed(name)
-        }
-    }
-    val exportToDownloads = {
-        scope.launch {
-            val path = viewModel.exportToDownloads()
-            if (path != null) savedTo = path else exportFailed(backupFileName())
-        }
-    }
-    val storagePermission = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
-        if (granted) {
-            exportToDownloads()
-        } else {
-            exportFailed(backupFileName())
-        }
-    }
+    val saver = rememberFileSaver(JSON_MIME_TYPE, R.string.export_failed, viewModel::export)
     // The file picked, until the user says whether it replaces or adds to what the app has.
     var restoring by rememberSaveable { mutableStateOf<Uri?>(null) }
     val restoreFrom = { uri: Uri? -> restoring = uri }
     val restore = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument(), restoreFrom)
     val restoreWithFileManager = rememberLauncherForActivityResult(ActivityResultContracts.GetContent(), restoreFrom)
-    AdAwayScreen(title = stringResource(R.string.pref_backup_restore_title), onBack = onBack) { padding ->
+    AdAwayScreen(
+        title = stringResource(R.string.pref_backup_restore_title),
+        onBack = onBack,
+        snackbar = { ApplyProgressSnackbar(viewModel.applier) },
+    ) { padding ->
         Column(modifier = Modifier.padding(padding)) {
             Preference(
                 R.drawable.ic_save_24dp,
                 stringResource(R.string.pref_backup),
                 stringResource(R.string.pref_backup_summary),
-                onClick = {
-                    export.launchOr(backupFileName(), context) {
-                        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
-                            exportToDownloads()
-                        } else {
-                            storagePermission.launch(Manifest.permission.WRITE_EXTERNAL_STORAGE)
-                        }
-                    }
-                },
+                onClick = { saver.save(backupFileName()) },
             )
             Preference(
                 R.drawable.ic_settings_backup_restore_24dp,
@@ -112,14 +86,7 @@ fun BackupRestoreScreen(onBack: () -> Unit) {
             neutralButton = DialogButton(stringResource(R.string.restore_mode_add), onClick = { restoreAs(RestoreMode.ADD) }),
         )
     }
-    savedTo?.let { path ->
-        AdAwayAlertDialog(
-            onDismissRequest = { savedTo = null },
-            title = stringResource(R.string.pref_backup),
-            message = stringResource(R.string.export_success, path),
-            confirmButton = DialogButton(stringResource(android.R.string.ok), onClick = { savedTo = null }),
-        )
-    }
+    SavedFileDialog(saver, stringResource(R.string.pref_backup), R.string.export_success)
 }
 
 /**

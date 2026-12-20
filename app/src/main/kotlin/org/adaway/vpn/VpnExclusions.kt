@@ -23,11 +23,16 @@ object VpnExclusions {
         "com.google.android.gsf",
     )
 
+    /** The apps showing the sign-in page of a public Wi-Fi, always kept out so that page loads. */
+    private val CAPTIVE_PORTAL_APPS = setOf(
+        "com.android.captiveportallogin",
+        "com.google.android.captiveportallogin",
+    )
+
     fun packages(context: Context, settings: Settings): Set<String> {
         val packageManager = context.packageManager
-        val (system, user) = installedApplications(packageManager)
-            .filter { it.packageName != context.packageName }
-            .partition { it.flags and ApplicationInfo.FLAG_SYSTEM != 0 }
+        val installed = installedApplications(packageManager).filter { it.packageName != context.packageName }
+        val (system, user) = installed.partition { it.flags and ApplicationInfo.FLAG_SYSTEM != 0 }
         val browsers by lazy { browsers(packageManager) + WEB_SYSTEM_APPS }
         fun excluded(apps: List<ApplicationInfo>, exclusion: AppExclusion): List<String> {
             val packages = apps.map { it.packageName }
@@ -38,7 +43,8 @@ object VpnExclusions {
                 AppExclusion.CHOSEN -> packages.filter { it in settings.vpnExcludedApps }
             }
         }
-        return (excluded(system, settings.vpnSystemAppExclusion) + excluded(user, settings.vpnUserAppExclusion)).toSet()
+        val captivePortal = installed.map { it.packageName }.filter { it in CAPTIVE_PORTAL_APPS }
+        return (excluded(system, settings.vpnSystemAppExclusion) + excluded(user, settings.vpnUserAppExclusion) + captivePortal).toSet()
     }
 
     fun installedApplications(packageManager: PackageManager): List<ApplicationInfo> =

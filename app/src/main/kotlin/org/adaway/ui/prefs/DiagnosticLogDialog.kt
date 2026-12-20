@@ -16,6 +16,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.unit.dp
 import org.adaway.R
+import org.adaway.system.FileExport
 import org.adaway.system.copyToClipboard
 import org.adaway.ui.common.AdAwayDialog
 import org.adaway.ui.common.DialogButton
@@ -23,12 +24,12 @@ import org.adaway.ui.theme.AdAwayType
 import org.adaway.ui.theme.LocalAdAwayColors
 import org.adaway.ui.theme.LocalTelevision
 
-/** Beyond, only the end of the log is shown, to keep the dialog fluid. It is still copied and shared whole. */
+/** Beyond, only the end of the log is shown, to keep the dialog fluid. It is still copied, shared and saved whole. */
 private const val PREVIEW_CHARS = 20_000
 
-/** The recorded log, to copy or share. Only its text scrolls, the buttons stay in view. */
+/** The recorded log, to copy, share or save. Only its text scrolls, the buttons stay in view. */
 @Composable
-fun DiagnosticLogDialog(log: String, onDismiss: () -> Unit) {
+fun DiagnosticLogDialog(log: String, onSave: () -> Unit, onDismiss: () -> Unit) {
     val context = LocalContext.current
     val empty = log.isBlank()
     val copied = stringResource(R.string.pref_vpn_diagnostic_log_copied)
@@ -40,21 +41,27 @@ fun DiagnosticLogDialog(log: String, onDismiss: () -> Unit) {
         confirmButton = if (empty) {
             ok
         } else {
-            DialogButton(stringResource(R.string.pref_vpn_diagnostic_log_share), onClick = {
+            DialogButton(stringResource(R.string.pref_vpn_diagnostic_log_save), onClick = {
                 onDismiss()
-                val share = Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_SUBJECT, shareTitle).putExtra(Intent.EXTRA_TEXT, log)
-                context.startActivity(Intent.createChooser(share, shareTitle))
+                onSave()
             })
         },
         dismissButton = if (empty) null else ok,
-        neutralButton = if (empty) {
-            null
+        neutralButtons = if (empty) {
+            emptyList()
         } else {
-            DialogButton(stringResource(R.string.pref_vpn_diagnostic_log_copy), onClick = {
-                onDismiss()
-                context.copyToClipboard(log)
-                Toast.makeText(context, copied, Toast.LENGTH_SHORT).show()
-            })
+            listOf(
+                DialogButton(stringResource(R.string.pref_vpn_diagnostic_log_copy), onClick = {
+                    onDismiss()
+                    context.copyToClipboard(log)
+                    Toast.makeText(context, copied, Toast.LENGTH_SHORT).show()
+                }),
+                DialogButton(stringResource(R.string.pref_vpn_diagnostic_log_share), onClick = {
+                    onDismiss()
+                    val share = Intent(Intent.ACTION_SEND).setType(FileExport.TEXT_MIME_TYPE).putExtra(Intent.EXTRA_SUBJECT, shareTitle).putExtra(Intent.EXTRA_TEXT, log)
+                    context.startActivity(Intent.createChooser(share, shareTitle))
+                }),
+            )
         },
     ) {
         val text = @Composable {
