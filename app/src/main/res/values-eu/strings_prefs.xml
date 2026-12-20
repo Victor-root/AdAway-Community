@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">Grabatu diagnostiko-erregistroa</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">Gaitu arazoa erreproduzitu aurretik, eta ondoren esportatu behean. Gailu zaharrak apur bat moteltzea ekar dezake. VPNaren gertaera teknikoak soilik grabatzen ditu, inoiz ez nabigatzeko historia edo datu pertsonalik.</string>
     <string name="pref_vpn_diagnostic_log">Diagnostiko-erregistroa</string>
-    <string name="pref_vpn_diagnostic_log_description">Ikusi, kopiatu edo partekatu azken erroreak eta VPNaren gertaerak. Erabilgarria da arazo bat jakinarazteko.</string>
+    <string name="pref_vpn_diagnostic_log_description">Ikusi, kopiatu, partekatu edo gorde azken erroreak eta VPNaren gertaerak. Erabilgarria da arazo bat jakinarazteko.</string>
     <string name="pref_vpn_diagnostic_log_empty">Oraindik ez da gertaerarik grabatu. Gaitu goiko «Grabatu diagnostiko-erregistroa» aukera eta saiatu arazoa erreproduzitzen.</string>
     <string name="pref_vpn_diagnostic_log_share">Partekatu</string>
     <string name="pref_vpn_diagnostic_log_share_title">Partekatu diagnostiko-erregistroa</string>
     <string name="pref_vpn_diagnostic_log_copy">Kopiatu</string>
     <string name="pref_vpn_diagnostic_log_copied">Diagnostiko-erregistroa arbelera kopiatu da.</string>
+    <string name="pref_vpn_diagnostic_log_save">Gorde</string>
+    <string name="file_saved">Fitxategia hemen gorde da: «%s».</string>
+    <string name="file_save_failed">Ezin izan da fitxategia gorde: «%s».</string>
     <string name="pref_vpn_diagnostic_log_clear">Garbitu diagnostiko-erregistroa</string>
     <string name="pref_vpn_diagnostic_log_clear_description">Ezabatu grabatutako gertaerak. Egin hau arazoa erreproduzitu aurretik, arrasto garbia lortzeko.</string>
     <string name="pref_vpn_diagnostic_log_cleared">Diagnostiko-erregistroa garbitu da.</string>

@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">Registri diagnozan protokolon</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">Ŝaltu tion antaŭ ol reprodukti problemon, poste eksportu la protokolon ĉi-sube. Povas iomete malrapidigi pli malnovajn aparatojn. Registras nur teknikajn eventojn de la VPN, neniam retumhistorion nek personajn datumojn.</string>
     <string name="pref_vpn_diagnostic_log">Diagnoza protokolo</string>
-    <string name="pref_vpn_diagnostic_log_description">Rigardi, kopii aŭ kunhavigi la lastatempajn erarojn kaj eventojn de la VPN. Utila por raporti problemon.</string>
+    <string name="pref_vpn_diagnostic_log_description">Rigardi, kopii, kunhavigi aŭ konservi la lastatempajn erarojn kaj eventojn de la VPN. Utila por raporti problemon.</string>
     <string name="pref_vpn_diagnostic_log_empty">Ankoraŭ neniu evento estis registrita. Ŝaltu «Registri diagnozan protokolon» supre, poste provu reprodukti la problemon.</string>
     <string name="pref_vpn_diagnostic_log_share">Kunhavigi</string>
     <string name="pref_vpn_diagnostic_log_share_title">Kunhavigi diagnozan protokolon</string>
     <string name="pref_vpn_diagnostic_log_copy">Kopii</string>
     <string name="pref_vpn_diagnostic_log_copied">La diagnoza protokolo estas kopiita al la tondujo.</string>
+    <string name="pref_vpn_diagnostic_log_save">Konservi</string>
+    <string name="file_saved">La dosiero estis konservita en «%s».</string>
+    <string name="file_save_failed">La dosiero «%s» ne povis esti konservita.</string>
     <string name="pref_vpn_diagnostic_log_clear">Vakigi diagnozan protokolon</string>
     <string name="pref_vpn_diagnostic_log_clear_description">Forigi la registritajn eventojn. Faru tion antaŭ ol reprodukti problemon, por ricevi puran spuron.</string>
     <string name="pref_vpn_diagnostic_log_cleared">La diagnoza protokolo estas vakigita.</string>

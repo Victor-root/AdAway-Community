@@ -24,4 +24,7 @@
     <string name="log_blocked_shown">Заблокированные запросы показаны</string>
     <string name="log_no_match">Нет запросов для этого поиска или фильтра.</string>
     <string name="log_more_options">Дополнительные параметры</string>
+    <string name="log_copy">Копировать</string>
+    <string name="log_save">Сохранить</string>
+    <string name="log_copied">Список скопирован в буфер обмена.</string>
 </resources>

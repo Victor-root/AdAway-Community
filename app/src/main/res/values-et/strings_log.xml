@@ -24,4 +24,7 @@
     <string name="log_blocked_shown">Blokeeritud päringud nähtaval</string>
     <string name="log_no_match">Selle otsingu või filtriga pole ühtegi päringut, mida kuvada.</string>
     <string name="log_more_options">Rohkem valikuid</string>
+    <string name="log_copy">Kopeeri</string>
+    <string name="log_save">Salvesta</string>
+    <string name="log_copied">Loend kopeeriti lõikelauale.</string>
 </resources>

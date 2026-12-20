@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">Înregistrare jurnal de diagnosticare</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">Activați înainte de a reproduce o problemă, apoi exportați jurnalul mai jos. Poate încetini ușor dispozitivele mai vechi. Înregistrează doar evenimente tehnice ale VPN-ului, niciodată istoricul de navigare sau date personale.</string>
     <string name="pref_vpn_diagnostic_log">Jurnal de diagnosticare</string>
-    <string name="pref_vpn_diagnostic_log_description">Vizualizați, copiați sau distribuiți ultimele erori și evenimente ale VPN-ului. Util atunci când raportați o problemă.</string>
+    <string name="pref_vpn_diagnostic_log_description">Vizualizați, copiați, distribuiți sau salvați ultimele erori și evenimente ale VPN-ului. Util atunci când raportați o problemă.</string>
     <string name="pref_vpn_diagnostic_log_empty">Niciun eveniment nu a fost înregistrat încă. Activați mai sus opțiunea „Înregistrare jurnal de diagnosticare”, apoi încercați să reproduceți problema.</string>
     <string name="pref_vpn_diagnostic_log_share">Distribuiți</string>
     <string name="pref_vpn_diagnostic_log_share_title">Distribuiți jurnalul de diagnosticare</string>
     <string name="pref_vpn_diagnostic_log_copy">Copiați</string>
     <string name="pref_vpn_diagnostic_log_copied">Jurnalul de diagnosticare a fost copiat în clipboard.</string>
+    <string name="pref_vpn_diagnostic_log_save">Salvați</string>
+    <string name="file_saved">Fișierul a fost salvat în „%s”.</string>
+    <string name="file_save_failed">Fișierul „%s” nu a putut fi salvat.</string>
     <string name="pref_vpn_diagnostic_log_clear">Ștergeți jurnalul de diagnosticare</string>
     <string name="pref_vpn_diagnostic_log_clear_description">Șterge evenimentele înregistrate. Faceți acest lucru înainte de a reproduce o problemă, pentru a obține un jurnal curat.</string>
     <string name="pref_vpn_diagnostic_log_cleared">Jurnalul de diagnosticare a fost șters.</string>

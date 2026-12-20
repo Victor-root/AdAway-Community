@@ -24,4 +24,7 @@
     <string name="log_blocked_shown">សំណើដែលត្រូវបានទប់ស្កាត់ត្រូវបានបង្ហាញ</string>
     <string name="log_no_match">គ្មានសំណើត្រូវបង្ហាញជាមួយការស្វែងរក ឬតម្រងនេះទេ។</string>
     <string name="log_more_options">ជម្រើសបន្ថែម</string>
+    <string name="log_copy">ចម្លងបញ្ជី</string>
+    <string name="log_save">រក្សាទុកបញ្ជី</string>
+    <string name="log_copied">បានចម្លងបញ្ជីទៅក្តារតម្បៀតខ្ទាស់។</string>
 </resources>

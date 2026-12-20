@@ -24,4 +24,7 @@
     <string name="log_blocked_shown">தடுக்கப்பட்ட கோரிக்கைகள் காட்டப்படுகின்றன</string>
     <string name="log_no_match">இந்தத் தேடல் அல்லது வடிகட்டியில் காட்டுவதற்குக் கோரிக்கைகள் இல்லை.</string>
     <string name="log_more_options">கூடுதல் விருப்பங்கள்</string>
+    <string name="log_copy">நகலெடு</string>
+    <string name="log_save">சேமி</string>
+    <string name="log_copied">பட்டியல் கிளிப்போர்டுக்கு நகலெடுக்கப்பட்டது.</string>
 </resources>

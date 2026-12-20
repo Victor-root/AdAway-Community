@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">Tallenna diagnostiikkaloki</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">Ota käyttöön ennen ongelman toistamista ja vie loki sitten alta. Voi hidastaa hieman vanhoja laitteita. Tallentaa vain VPN:n teknisiä tapahtumia, ei koskaan selaushistoriaa tai henkilötietoja.</string>
     <string name="pref_vpn_diagnostic_log">Diagnostiikkaloki</string>
-    <string name="pref_vpn_diagnostic_log_description">Katso, kopioi tai jaa viimeisimmät virheet ja VPN-tapahtumat. Hyödyllinen ongelmaa ilmoitettaessa.</string>
+    <string name="pref_vpn_diagnostic_log_description">Katso, kopioi, jaa tai tallenna viimeisimmät virheet ja VPN-tapahtumat. Hyödyllinen ongelmaa ilmoitettaessa.</string>
     <string name="pref_vpn_diagnostic_log_empty">Tapahtumia ei ole vielä tallennettu. Ota yllä oleva ”Tallenna diagnostiikkaloki” käyttöön ja yritä sitten toistaa ongelma.</string>
     <string name="pref_vpn_diagnostic_log_share">Jaa</string>
     <string name="pref_vpn_diagnostic_log_share_title">Jaa diagnostiikkaloki</string>
     <string name="pref_vpn_diagnostic_log_copy">Kopioi</string>
     <string name="pref_vpn_diagnostic_log_copied">Diagnostiikkaloki kopioitu leikepöydälle.</string>
+    <string name="pref_vpn_diagnostic_log_save">Tallenna</string>
+    <string name="file_saved">Tiedosto tallennettiin kohteeseen ”%s”.</string>
+    <string name="file_save_failed">Tiedostoa ”%s” ei voitu tallentaa.</string>
     <string name="pref_vpn_diagnostic_log_clear">Tyhjennä diagnostiikkaloki</string>
     <string name="pref_vpn_diagnostic_log_clear_description">Poista tallennetut tapahtumat. Tee tämä ennen ongelman toistamista, jotta loki sisältää vain olennaisen.</string>
     <string name="pref_vpn_diagnostic_log_cleared">Diagnostiikkaloki tyhjennetty.</string>

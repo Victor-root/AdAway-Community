@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">Skrá greiningarannál</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">Kveiktu á þessu áður en þú endurskapar vandamál og deildu annálnum svo hér fyrir neðan. Getur hægt lítillega á eldri tækjum. Skráir aðeins tæknilega VPN-atburði, aldrei vafrasögu eða persónuupplýsingar.</string>
     <string name="pref_vpn_diagnostic_log">Greiningarannáll</string>
-    <string name="pref_vpn_diagnostic_log_description">Skoðaðu, afritaðu eða deildu nýlegum villum og VPN-atburðum. Gagnlegt þegar þú tilkynnir vandamál.</string>
+    <string name="pref_vpn_diagnostic_log_description">Skoða, afrita, deila eða vista nýlegar villur og VPN-atburði. Gagnlegt við tilkynningu vandamála.</string>
     <string name="pref_vpn_diagnostic_log_empty">Engir atburðir hafa verið skráðir enn. Kveiktu á „Skrá greiningarannál“ hér fyrir ofan og reyndu svo að endurskapa vandamálið.</string>
     <string name="pref_vpn_diagnostic_log_share">Deila</string>
     <string name="pref_vpn_diagnostic_log_share_title">Deila greiningarannál</string>
     <string name="pref_vpn_diagnostic_log_copy">Afrita</string>
     <string name="pref_vpn_diagnostic_log_copied">Greiningarannáll afritaður á klippiborðið.</string>
+    <string name="pref_vpn_diagnostic_log_save">Vista</string>
+    <string name="file_saved">Skráin var vistuð í „%s“.</string>
+    <string name="file_save_failed">Ekki tókst að vista skrána „%s“.</string>
     <string name="pref_vpn_diagnostic_log_clear">Hreinsa greiningarannál</string>
     <string name="pref_vpn_diagnostic_log_clear_description">Eyða skráðum atburðum. Gerðu þetta áður en þú endurskapar vandamál til að fá hreinan annál.</string>
     <string name="pref_vpn_diagnostic_log_cleared">Greiningarannáll hreinsaður.</string>

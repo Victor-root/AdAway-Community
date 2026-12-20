@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">डायग्नोस्टिक लग रेकर्ड गर्नुहोस्</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">समस्या दोहोर्‍याउनुअघि यसलाई सुरु गर्नुहोस्, त्यसपछि तल निर्यात गर्नुहोस्। पुराना उपकरणहरू अलि ढिला हुन सक्छन्। VPN का प्राविधिक घटनाहरू मात्र रेकर्ड हुन्छन्, ब्राउजिङ इतिहास वा व्यक्तिगत डेटा कहिल्यै होइन।</string>
     <string name="pref_vpn_diagnostic_log">डायग्नोस्टिक लग</string>
-    <string name="pref_vpn_diagnostic_log_description">हालका त्रुटि र VPN का घटनाहरू हेर्नुहोस्, कपी गर्नुहोस् वा सेयर गर्नुहोस्। समस्या रिपोर्ट गर्दा उपयोगी हुन्छ।</string>
+    <string name="pref_vpn_diagnostic_log_description">हालका त्रुटि र VPN का घटनाहरू हेर्नुहोस्, कपी गर्नुहोस्, सेयर गर्नुहोस् वा सुरक्षित गर्नुहोस्। समस्या रिपोर्ट गर्दा उपयोगी हुन्छ।</string>
     <string name="pref_vpn_diagnostic_log_empty">अहिलेसम्म कुनै घटना रेकर्ड भएको छैन। माथि “डायग्नोस्टिक लग रेकर्ड गर्नुहोस्” सुरु गर्नुहोस्, त्यसपछि समस्या दोहोर्‍याउने प्रयास गर्नुहोस्।</string>
     <string name="pref_vpn_diagnostic_log_share">सेयर गर्नुहोस्</string>
     <string name="pref_vpn_diagnostic_log_share_title">डायग्नोस्टिक लग सेयर गर्नुहोस्</string>
     <string name="pref_vpn_diagnostic_log_copy">कपी गर्नुहोस्</string>
     <string name="pref_vpn_diagnostic_log_copied">डायग्नोस्टिक लग क्लिपबोर्डमा कपी गरियो।</string>
+    <string name="pref_vpn_diagnostic_log_save">सुरक्षित गर्नुहोस्</string>
+    <string name="file_saved">फाइल “%s” मा सुरक्षित गरियो।</string>
+    <string name="file_save_failed">फाइल “%s” सुरक्षित गर्न सकिएन।</string>
     <string name="pref_vpn_diagnostic_log_clear">डायग्नोस्टिक लग खाली गर्नुहोस्</string>
     <string name="pref_vpn_diagnostic_log_clear_description">रेकर्ड गरिएका घटनाहरू मेटाउनुहोस्। स्पष्ट विवरण पाउन समस्या दोहोर्‍याउनुअघि यसो गर्नुहोस्।</string>
     <string name="pref_vpn_diagnostic_log_cleared">डायग्नोस्टिक लग खाली गरियो।</string>

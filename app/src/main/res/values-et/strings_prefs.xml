@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">Salvesta diagnostikalogi</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">Lülita sisse enne probleemi taasloomist ja ekspordi logi seejärel allpool. Võib vanemate seadmete tööd veidi aeglustada. Salvestab ainult tehnilisi VPN-i sündmusi, mitte kunagi sirvimisajalugu ega isikuandmeid.</string>
     <string name="pref_vpn_diagnostic_log">Diagnostikalogi</string>
-    <string name="pref_vpn_diagnostic_log_description">Vaata, kopeeri või jaga viimaseid vigu ja VPN-i sündmusi. Kasulik probleemist teatamisel.</string>
+    <string name="pref_vpn_diagnostic_log_description">Vaata, kopeeri, jaga või salvesta viimaseid vigu ja VPN-i sündmusi. Kasulik probleemist teatamisel.</string>
     <string name="pref_vpn_diagnostic_log_empty">Sündmusi pole veel salvestatud. Lülita ülal sisse „Salvesta diagnostikalogi“ ja proovi siis probleemi taasluua.</string>
     <string name="pref_vpn_diagnostic_log_share">Jaga</string>
     <string name="pref_vpn_diagnostic_log_share_title">Jaga diagnostikalogi</string>
     <string name="pref_vpn_diagnostic_log_copy">Kopeeri</string>
     <string name="pref_vpn_diagnostic_log_copied">Diagnostikalogi kopeeriti lõikelauale.</string>
+    <string name="pref_vpn_diagnostic_log_save">Salvesta</string>
+    <string name="file_saved">Fail salvestati asukohta „%s“.</string>
+    <string name="file_save_failed">Faili „%s“ ei õnnestunud salvestada.</string>
     <string name="pref_vpn_diagnostic_log_clear">Tühjenda diagnostikalogi</string>
     <string name="pref_vpn_diagnostic_log_clear_description">Kustuta salvestatud sündmused. Tee seda enne probleemi taasloomist, et saada puhas jälg.</string>
     <string name="pref_vpn_diagnostic_log_cleared">Diagnostikalogi tühjendati.</string>

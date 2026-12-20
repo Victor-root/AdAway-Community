@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">진단 로그 기록</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">문제를 재현하기 전에 켠 다음, 아래에서 내보내세요. 오래된 기기에서는 속도가 약간 느려질 수 있습니다. VPN과 관련된 기술적인 이벤트만 기록하며, 인터넷 사용 기록이나 개인 정보는 기록하지 않습니다.</string>
     <string name="pref_vpn_diagnostic_log">진단 로그</string>
-    <string name="pref_vpn_diagnostic_log_description">최근 오류와 VPN 이벤트를 확인, 복사하거나 공유합니다. 문제를 신고할 때 유용합니다.</string>
+    <string name="pref_vpn_diagnostic_log_description">최근 오류와 VPN 이벤트를 확인, 복사, 공유하거나 저장합니다. 문제를 신고할 때 유용합니다.</string>
     <string name="pref_vpn_diagnostic_log_empty">아직 기록된 이벤트가 없습니다. 위의 “진단 로그 기록”을 켠 다음 문제를 재현해 보세요.</string>
     <string name="pref_vpn_diagnostic_log_share">공유</string>
     <string name="pref_vpn_diagnostic_log_share_title">진단 로그 공유</string>
     <string name="pref_vpn_diagnostic_log_copy">복사</string>
     <string name="pref_vpn_diagnostic_log_copied">진단 로그를 클립보드에 복사했습니다.</string>
+    <string name="pref_vpn_diagnostic_log_save">저장</string>
+    <string name="file_saved">파일을 ‘%s’에 저장했습니다.</string>
+    <string name="file_save_failed">파일 ‘%s’을(를) 저장하지 못했습니다.</string>
     <string name="pref_vpn_diagnostic_log_clear">진단 로그 삭제</string>
     <string name="pref_vpn_diagnostic_log_clear_description">기록된 이벤트를 삭제합니다. 문제를 재현하기 전에 삭제하면 필요한 기록만 깔끔하게 남길 수 있습니다.</string>
     <string name="pref_vpn_diagnostic_log_cleared">진단 로그를 삭제했습니다.</string>

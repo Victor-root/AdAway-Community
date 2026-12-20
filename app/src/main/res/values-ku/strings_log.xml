@@ -24,4 +24,7 @@
     <string name="log_blocked_shown">Daxwazên astengkirî tên nîşandan</string>
     <string name="log_no_match">Bi vê lêgerîn an parzûnê re tu daxwaz tune ye ku were nîşandan.</string>
     <string name="log_more_options">Vebijarkên din</string>
+    <string name="log_copy">Lîsteyê kopî bike</string>
+    <string name="log_save">Lîsteyê tomar bike</string>
+    <string name="log_copied">Lîste li panoyê hate kopîkirin.</string>
 </resources>

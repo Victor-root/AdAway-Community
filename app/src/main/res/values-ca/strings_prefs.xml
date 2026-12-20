@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">Grava el registre de diagnòstic</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">Activa-ho abans de reproduir un problema i exporta’l després amb l’opció següent. Pot alentir una mica els dispositius antics. Només grava esdeveniments tècnics de la VPN, mai l’historial de navegació ni dades personals.</string>
     <string name="pref_vpn_diagnostic_log">Registre de diagnòstic</string>
-    <string name="pref_vpn_diagnostic_log_description">Consulta, copia o comparteix els errors i els esdeveniments recents de la VPN. És útil per informar d’un problema.</string>
+    <string name="pref_vpn_diagnostic_log_description">Consulteu, copieu, compartiu o deseu els errors i els esdeveniments recents de la VPN. És útil per informar d’un problema.</string>
     <string name="pref_vpn_diagnostic_log_empty">Encara no s’ha gravat cap esdeveniment. Activa «Grava el registre de diagnòstic» més amunt i prova de reproduir el problema.</string>
     <string name="pref_vpn_diagnostic_log_share">Comparteix</string>
     <string name="pref_vpn_diagnostic_log_share_title">Comparteix el registre de diagnòstic</string>
     <string name="pref_vpn_diagnostic_log_copy">Copia</string>
     <string name="pref_vpn_diagnostic_log_copied">S’ha copiat el registre de diagnòstic al porta-retalls.</string>
+    <string name="pref_vpn_diagnostic_log_save">Desa</string>
+    <string name="file_saved">El fitxer s’ha desat a «%s».</string>
+    <string name="file_save_failed">No s’ha pogut desar el fitxer «%s».</string>
     <string name="pref_vpn_diagnostic_log_clear">Esborra el registre de diagnòstic</string>
     <string name="pref_vpn_diagnostic_log_clear_description">Suprimeix els esdeveniments gravats. Fes-ho abans de reproduir un problema per obtenir un registre net.</string>
     <string name="pref_vpn_diagnostic_log_cleared">S’ha esborrat el registre de diagnòstic.</string>

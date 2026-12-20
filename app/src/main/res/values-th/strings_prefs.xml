@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">เก็บบันทึกการวินิจฉัย</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">เปิดไว้ก่อนทำให้เกิดปัญหาซ้ำ แล้วส่งออกบันทึกด้านล่าง อาจทำให้อุปกรณ์รุ่นเก่าช้าลงเล็กน้อย บันทึกเฉพาะเหตุการณ์ทางเทคนิคของ VPN ไม่บันทึกประวัติการท่องเว็บหรือข้อมูลส่วนบุคคล</string>
     <string name="pref_vpn_diagnostic_log">บันทึกการวินิจฉัย</string>
-    <string name="pref_vpn_diagnostic_log_description">ดู คัดลอก หรือแชร์ข้อผิดพลาดและเหตุการณ์ของ VPN ล่าสุด มีประโยชน์เมื่อต้องแจ้งปัญหา</string>
+    <string name="pref_vpn_diagnostic_log_description">ดู คัดลอก แชร์ หรือบันทึกข้อผิดพลาดและเหตุการณ์ของ VPN ล่าสุด มีประโยชน์เมื่อต้องแจ้งปัญหา</string>
     <string name="pref_vpn_diagnostic_log_empty">ยังไม่มีการบันทึกเหตุการณ์ใด เปิด “เก็บบันทึกการวินิจฉัย” ด้านบน แล้วลองทำให้เกิดปัญหาซ้ำ</string>
     <string name="pref_vpn_diagnostic_log_share">แชร์</string>
     <string name="pref_vpn_diagnostic_log_share_title">แชร์บันทึกการวินิจฉัย</string>
     <string name="pref_vpn_diagnostic_log_copy">คัดลอก</string>
     <string name="pref_vpn_diagnostic_log_copied">คัดลอกบันทึกการวินิจฉัยไปยังคลิปบอร์ดแล้ว</string>
+    <string name="pref_vpn_diagnostic_log_save">บันทึก</string>
+    <string name="file_saved">บันทึกไฟล์ไปยัง “%s” แล้ว</string>
+    <string name="file_save_failed">ไม่สามารถบันทึกไฟล์ “%s” ได้</string>
     <string name="pref_vpn_diagnostic_log_clear">ล้างบันทึกการวินิจฉัย</string>
     <string name="pref_vpn_diagnostic_log_clear_description">ลบเหตุการณ์ที่บันทึกไว้ ควรทำก่อนทำให้เกิดปัญหาซ้ำ เพื่อให้ได้บันทึกที่สะอาด</string>
     <string name="pref_vpn_diagnostic_log_cleared">ล้างบันทึกการวินิจฉัยแล้ว</string>

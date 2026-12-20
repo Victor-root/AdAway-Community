@@ -24,4 +24,7 @@
     <string name="log_blocked_shown">แสดงคำขอที่ถูกบล็อกแล้ว</string>
     <string name="log_no_match">ไม่มีคำขอที่จะแสดงสำหรับการค้นหาหรือตัวกรองนี้</string>
     <string name="log_more_options">ตัวเลือกเพิ่มเติม</string>
+    <string name="log_copy">คัดลอก</string>
+    <string name="log_save">บันทึก</string>
+    <string name="log_copied">คัดลอกรายการไปยังคลิปบอร์ดแล้ว</string>
 </resources>

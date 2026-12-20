@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">Teken diagnostiese logboek aan</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">Skakel dit aan voordat jy ’n probleem weer laat gebeur, en voer dit dan hieronder uit. Dit kan ouer toestelle effens stadiger maak. Dit teken net tegniese VPN-gebeure aan, nooit blaaigeskiedenis of persoonlike data nie.</string>
     <string name="pref_vpn_diagnostic_log">Diagnostiese logboek</string>
-    <string name="pref_vpn_diagnostic_log_description">Bekyk, kopieer of deel die onlangse foute en VPN-gebeure. Nuttig wanneer jy ’n probleem rapporteer.</string>
+    <string name="pref_vpn_diagnostic_log_description">Bekyk, kopieer, deel of stoor die onlangse foute en VPN-gebeure. Nuttig wanneer ’n probleem gerapporteer word.</string>
     <string name="pref_vpn_diagnostic_log_empty">Nog geen gebeure is aangeteken nie. Skakel “Teken diagnostiese logboek aan” hierbo aan en probeer dan om die probleem weer te laat gebeur.</string>
     <string name="pref_vpn_diagnostic_log_share">Deel</string>
     <string name="pref_vpn_diagnostic_log_share_title">Deel diagnostiese logboek</string>
     <string name="pref_vpn_diagnostic_log_copy">Kopieer</string>
     <string name="pref_vpn_diagnostic_log_copied">Diagnostiese logboek na knipbord gekopieer.</string>
+    <string name="pref_vpn_diagnostic_log_save">Stoor</string>
+    <string name="file_saved">Die lêer is in “%s” gestoor.</string>
+    <string name="file_save_failed">Die lêer “%s” kon nie gestoor word nie.</string>
     <string name="pref_vpn_diagnostic_log_clear">Vee diagnostiese logboek uit</string>
     <string name="pref_vpn_diagnostic_log_clear_description">Vee die aangetekende gebeure uit. Doen dit voordat jy ’n probleem weer laat gebeur, om ’n skoon spoor vas te lê.</string>
     <string name="pref_vpn_diagnostic_log_cleared">Diagnostiese logboek uitgevee.</string>

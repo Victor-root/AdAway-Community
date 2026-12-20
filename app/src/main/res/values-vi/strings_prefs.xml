@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">Ghi nhật ký chẩn đoán</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">Hãy bật trước khi tái hiện sự cố, rồi xuất nhật ký ở bên dưới. Có thể làm chậm nhẹ các thiết bị cũ. Chỉ ghi các sự kiện kỹ thuật của VPN, không bao giờ ghi lịch sử duyệt web hay dữ liệu cá nhân.</string>
     <string name="pref_vpn_diagnostic_log">Nhật ký chẩn đoán</string>
-    <string name="pref_vpn_diagnostic_log_description">Xem, sao chép hoặc chia sẻ các lỗi và sự kiện VPN gần đây. Hữu ích khi báo cáo sự cố.</string>
+    <string name="pref_vpn_diagnostic_log_description">Xem, sao chép, chia sẻ hoặc lưu các lỗi và sự kiện VPN gần đây. Hữu ích khi báo cáo sự cố.</string>
     <string name="pref_vpn_diagnostic_log_empty">Chưa ghi nhận sự kiện nào. Hãy bật “Ghi nhật ký chẩn đoán” ở trên, rồi thử tái hiện sự cố.</string>
     <string name="pref_vpn_diagnostic_log_share">Chia sẻ</string>
     <string name="pref_vpn_diagnostic_log_share_title">Chia sẻ nhật ký chẩn đoán</string>
     <string name="pref_vpn_diagnostic_log_copy">Sao chép</string>
     <string name="pref_vpn_diagnostic_log_copied">Đã sao chép nhật ký chẩn đoán vào bộ nhớ tạm.</string>
+    <string name="pref_vpn_diagnostic_log_save">Lưu</string>
+    <string name="file_saved">Đã lưu tệp vào “%s”.</string>
+    <string name="file_save_failed">Không thể lưu tệp “%s”.</string>
     <string name="pref_vpn_diagnostic_log_clear">Xóa nhật ký chẩn đoán</string>
     <string name="pref_vpn_diagnostic_log_clear_description">Xóa các sự kiện đã ghi. Hãy làm việc này trước khi tái hiện sự cố để có một bản ghi sạch.</string>
     <string name="pref_vpn_diagnostic_log_cleared">Đã xóa nhật ký chẩn đoán.</string>

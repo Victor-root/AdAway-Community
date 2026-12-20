@@ -24,4 +24,7 @@
     <string name="log_blocked_shown">Bloklanmış sorğular göstərildi</string>
     <string name="log_no_match">Bu axtarış və ya filtrlə göstəriləcək sorğu yoxdur.</string>
     <string name="log_more_options">Digər seçimlər</string>
+    <string name="log_copy">Kopyalayın</string>
+    <string name="log_save">Saxlayın</string>
+    <string name="log_copied">Siyahı mübadilə buferinə kopyalandı.</string>
 </resources>

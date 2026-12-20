@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">கண்டறிதல் பதிவைச் சேகரி</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">சிக்கலை மீண்டும் உருவாக்கும் முன் இதை இயக்கவும், பிறகு கீழே ஏற்றுமதி செய்யவும். பழைய சாதனங்களில் சற்று வேகம் குறையலாம். VPN தொடர்பான தொழில்நுட்ப நிகழ்வுகளை மட்டுமே பதிவு செய்கிறது, உலாவல் வரலாற்றையோ தனிப்பட்ட தரவையோ ஒருபோதும் பதிவு செய்யாது.</string>
     <string name="pref_vpn_diagnostic_log">கண்டறிதல் பதிவு</string>
-    <string name="pref_vpn_diagnostic_log_description">சமீபத்திய பிழைகள் மற்றும் VPN நிகழ்வுகளைப் பார்க்கவும், நகலெடுக்கவும் அல்லது பகிரவும். சிக்கலைப் புகாரளிக்கும்போது பயனுள்ளதாக இருக்கும்.</string>
+    <string name="pref_vpn_diagnostic_log_description">சமீபத்திய பிழைகள் மற்றும் VPN நிகழ்வுகளைப் பார்க்கவும், நகலெடுக்கவும், பகிரவும் அல்லது சேமிக்கவும். சிக்கலைப் புகாரளிக்கும்போது பயனுள்ளதாக இருக்கும்.</string>
     <string name="pref_vpn_diagnostic_log_empty">இதுவரை எந்த நிகழ்வும் பதிவு செய்யப்படவில்லை. மேலே உள்ள “கண்டறிதல் பதிவைச் சேகரி” என்பதை இயக்கி, சிக்கலை மீண்டும் உருவாக்கிப் பாருங்கள்.</string>
     <string name="pref_vpn_diagnostic_log_share">பகிர்</string>
     <string name="pref_vpn_diagnostic_log_share_title">கண்டறிதல் பதிவைப் பகிர்</string>
     <string name="pref_vpn_diagnostic_log_copy">நகலெடு</string>
     <string name="pref_vpn_diagnostic_log_copied">கண்டறிதல் பதிவு கிளிப்போர்டுக்கு நகலெடுக்கப்பட்டது.</string>
+    <string name="pref_vpn_diagnostic_log_save">சேமி</string>
+    <string name="file_saved">கோப்பு “%s” இல் சேமிக்கப்பட்டது.</string>
+    <string name="file_save_failed">“%s” கோப்பைச் சேமிக்க முடியவில்லை.</string>
     <string name="pref_vpn_diagnostic_log_clear">கண்டறிதல் பதிவை அழி</string>
     <string name="pref_vpn_diagnostic_log_clear_description">பதிவு செய்யப்பட்ட நிகழ்வுகளை நீக்கவும். தெளிவான பதிவு கிடைக்க, சிக்கலை மீண்டும் உருவாக்கும் முன் இதைச் செய்யவும்.</string>
     <string name="pref_vpn_diagnostic_log_cleared">கண்டறிதல் பதிவு அழிக்கப்பட்டது.</string>

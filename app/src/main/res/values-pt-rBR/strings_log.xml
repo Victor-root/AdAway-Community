@@ -24,4 +24,7 @@
     <string name="log_blocked_shown">Solicitações bloqueadas visíveis</string>
     <string name="log_no_match">Nenhuma solicitação para mostrar com esta busca ou filtro.</string>
     <string name="log_more_options">Mais opções</string>
+    <string name="log_copy">Copiar</string>
+    <string name="log_save">Salvar</string>
+    <string name="log_copied">Lista copiada para a área de transferência.</string>
 </resources>

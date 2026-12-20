@@ -24,4 +24,7 @@
     <string name="log_blocked_shown">بلاک شدہ درخواستیں دکھا دی گئیں</string>
     <string name="log_no_match">اس تلاش یا فلٹر کے ساتھ دکھانے کے لیے کوئی درخواست نہیں۔</string>
     <string name="log_more_options">مزید اختیارات</string>
+    <string name="log_copy">کاپی کریں</string>
+    <string name="log_save">محفوظ کریں</string>
+    <string name="log_copied">فہرست کلپ بورڈ پر کاپی ہو گئی۔</string>
 </resources>

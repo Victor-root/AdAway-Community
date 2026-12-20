@@ -24,4 +24,7 @@
     <string name="log_blocked_shown">Заблакіраваныя запыты паказаны</string>
     <string name="log_no_match">Няма запытаў для паказу з гэтым пошукам або фільтрам.</string>
     <string name="log_more_options">Іншыя параметры</string>
+    <string name="log_copy">Скапіраваць</string>
+    <string name="log_save">Захаваць</string>
+    <string name="log_copied">Спіс скапіяваны ў буфер абмену.</string>
 </resources>

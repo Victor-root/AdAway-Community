@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">啟用診斷記錄</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">請在重現問題前開啟，再到下方匯出。舊款裝置的速度可能會稍微變慢。僅記錄 VPN 的技術事件，絕不會記錄瀏覽記錄或個人資料。</string>
     <string name="pref_vpn_diagnostic_log">診斷記錄</string>
-    <string name="pref_vpn_diagnostic_log_description">檢視、複製或分享近期的錯誤與 VPN 事件，回報問題時很有幫助。</string>
+    <string name="pref_vpn_diagnostic_log_description">檢視、複製、分享或儲存近期的錯誤與 VPN 事件，回報問題時很有幫助。</string>
     <string name="pref_vpn_diagnostic_log_empty">尚未記錄任何事件。請開啟上方的「啟用診斷記錄」，然後嘗試重現問題。</string>
     <string name="pref_vpn_diagnostic_log_share">分享</string>
     <string name="pref_vpn_diagnostic_log_share_title">分享診斷記錄</string>
     <string name="pref_vpn_diagnostic_log_copy">複製</string>
     <string name="pref_vpn_diagnostic_log_copied">診斷記錄已複製到剪貼簿。</string>
+    <string name="pref_vpn_diagnostic_log_save">儲存</string>
+    <string name="file_saved">已將檔案儲存至「%s」。</string>
+    <string name="file_save_failed">無法儲存檔案「%s」。</string>
     <string name="pref_vpn_diagnostic_log_clear">清除診斷記錄</string>
     <string name="pref_vpn_diagnostic_log_clear_description">刪除已記錄的事件。建議在重現問題前先清除，才能取得乾淨的記錄。</string>
     <string name="pref_vpn_diagnostic_log_cleared">已清除診斷記錄。</string>

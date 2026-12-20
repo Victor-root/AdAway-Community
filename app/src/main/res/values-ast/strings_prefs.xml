@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">Grabar el rexistru de diagnósticu</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">Activa esta opción enantes de reproducir un problema y esporta’l darréu. Pue ralentizar un poco los preseos más vieyos. Namás graba eventos téunicos de la VPN, nunca l’historial de navegación nin datos personales.</string>
     <string name="pref_vpn_diagnostic_log">Rexistru de diagnósticu</string>
-    <string name="pref_vpn_diagnostic_log_description">Mira, copia o comparte los errores y eventos recientes de la VPN. Ye útil al informar d’un problema.</string>
+    <string name="pref_vpn_diagnostic_log_description">Mira, copia, comparte o guarda los errores y eventos recientes de la VPN. Ye útil al informar d’un problema.</string>
     <string name="pref_vpn_diagnostic_log_empty">Entá nun se grabó nengún eventu. Activa «Grabar el rexistru de diagnósticu» más arriba y intenta reproducir el problema.</string>
     <string name="pref_vpn_diagnostic_log_share">Compartir</string>
     <string name="pref_vpn_diagnostic_log_share_title">Compartir el rexistru de diagnósticu</string>
     <string name="pref_vpn_diagnostic_log_copy">Copiar</string>
     <string name="pref_vpn_diagnostic_log_copied">Copióse’l rexistru de diagnósticu nel cartafueyu.</string>
+    <string name="pref_vpn_diagnostic_log_save">Guardar</string>
+    <string name="file_saved">El ficheru guardóse en «%s».</string>
+    <string name="file_save_failed">Nun se pudo guardar el ficheru «%s».</string>
     <string name="pref_vpn_diagnostic_log_clear">Llimpiar el rexistru de diagnósticu</string>
     <string name="pref_vpn_diagnostic_log_clear_description">Desanicia los eventos grabaos. Faelo enantes de reproducir un problema pa capturar un rastru llimpiu.</string>
     <string name="pref_vpn_diagnostic_log_cleared">Llimpióse’l rexistru de diagnósticu.</string>

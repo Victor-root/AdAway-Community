@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">診断ログを記録</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">問題を再現する前にオンにし、その後、下の項目からエクスポートしてください。古い端末では動作がわずかに遅くなることがあります。記録されるのはVPNの技術的なイベントのみで、閲覧履歴や個人データは記録されません。</string>
     <string name="pref_vpn_diagnostic_log">診断ログ</string>
-    <string name="pref_vpn_diagnostic_log_description">最近のエラーやVPNのイベントを表示、コピー、共有できます。問題を報告するときに役立ちます。</string>
+    <string name="pref_vpn_diagnostic_log_description">最近のエラーやVPNのイベントを表示、コピー、共有、保存できます。問題を報告するときに役立ちます。</string>
     <string name="pref_vpn_diagnostic_log_empty">まだイベントは記録されていません。上の「診断ログを記録」をオンにしてから、問題の再現をお試しください。</string>
     <string name="pref_vpn_diagnostic_log_share">共有</string>
     <string name="pref_vpn_diagnostic_log_share_title">診断ログを共有</string>
     <string name="pref_vpn_diagnostic_log_copy">コピー</string>
     <string name="pref_vpn_diagnostic_log_copied">診断ログをクリップボードにコピーしました。</string>
+    <string name="pref_vpn_diagnostic_log_save">保存</string>
+    <string name="file_saved">ファイルを「%s」に保存しました。</string>
+    <string name="file_save_failed">ファイル「%s」を保存できませんでした。</string>
     <string name="pref_vpn_diagnostic_log_clear">診断ログを消去</string>
     <string name="pref_vpn_diagnostic_log_clear_description">記録されたイベントを削除します。問題を再現する前に実行すると、余計な記録のないログを取得できます。</string>
     <string name="pref_vpn_diagnostic_log_cleared">診断ログを消去しました。</string>

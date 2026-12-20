@@ -24,4 +24,7 @@
     <string name="log_blocked_shown">차단된 요청을 표시합니다</string>
     <string name="log_no_match">이 검색어 또는 필터로 표시할 요청이 없습니다.</string>
     <string name="log_more_options">옵션 더보기</string>
+    <string name="log_copy">목록 복사</string>
+    <string name="log_save">목록 저장</string>
+    <string name="log_copied">목록을 클립보드에 복사했습니다.</string>
 </resources>

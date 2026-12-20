@@ -24,4 +24,7 @@
     <string name="log_blocked_shown">已显示被拦截的请求</string>
     <string name="log_no_match">此搜索或筛选条件下没有可显示的请求。</string>
     <string name="log_more_options">更多选项</string>
+    <string name="log_copy">复制</string>
+    <string name="log_save">保存</string>
+    <string name="log_copied">列表已复制到剪贴板。</string>
 </resources>

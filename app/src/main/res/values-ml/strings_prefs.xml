@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">ഡയഗ്നോസ്റ്റിക് ലോഗ് റെക്കോർഡ് ചെയ്യുക</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">ഒരു പ്രശ്നം വീണ്ടും ഉണ്ടാക്കിനോക്കുന്നതിന് മുമ്പ് ഇത് ഓണാക്കുക, തുടർന്ന് താഴെ നിന്ന് ലോഗ് പങ്കിടുക. പഴയ ഉപകരണങ്ങളുടെ വേഗത അല്പം കുറഞ്ഞേക്കാം. സാങ്കേതികമായ VPN ഇവന്റുകൾ മാത്രമാണ് രേഖപ്പെടുത്തുന്നത്, ബ്രൗസിങ് ചരിത്രമോ വ്യക്തിഗത വിവരങ്ങളോ ഒരിക്കലും രേഖപ്പെടുത്തില്ല.</string>
     <string name="pref_vpn_diagnostic_log">ഡയഗ്നോസ്റ്റിക് ലോഗ്</string>
-    <string name="pref_vpn_diagnostic_log_description">സമീപകാല പിശകുകളും VPN ഇവന്റുകളും കാണുക, പകർത്തുക അല്ലെങ്കിൽ പങ്കിടുക. ഒരു പ്രശ്നം റിപ്പോർട്ട് ചെയ്യുമ്പോൾ ഉപകാരപ്പെടും.</string>
+    <string name="pref_vpn_diagnostic_log_description">സമീപകാല പിശകുകളും VPN ഇവന്റുകളും കാണുക, പകർത്തുക, പങ്കിടുക അല്ലെങ്കിൽ സംരക്ഷിക്കുക. ഒരു പ്രശ്നം റിപ്പോർട്ട് ചെയ്യുമ്പോൾ ഉപകാരപ്പെടും.</string>
     <string name="pref_vpn_diagnostic_log_empty">ഇതുവരെ ഇവന്റുകളൊന്നും രേഖപ്പെടുത്തിയിട്ടില്ല. മുകളിലുള്ള “ഡയഗ്നോസ്റ്റിക് ലോഗ് റെക്കോർഡ് ചെയ്യുക” ഓണാക്കി പ്രശ്നം വീണ്ടും ഉണ്ടാക്കിനോക്കുക.</string>
     <string name="pref_vpn_diagnostic_log_share">പങ്കിടുക</string>
     <string name="pref_vpn_diagnostic_log_share_title">ഡയഗ്നോസ്റ്റിക് ലോഗ് പങ്കിടുക</string>
     <string name="pref_vpn_diagnostic_log_copy">പകർത്തുക</string>
     <string name="pref_vpn_diagnostic_log_copied">ഡയഗ്നോസ്റ്റിക് ലോഗ് ക്ലിപ്പ്ബോർഡിലേക്ക് പകർത്തി.</string>
+    <string name="pref_vpn_diagnostic_log_save">സംരക്ഷിക്കുക</string>
+    <string name="file_saved">ഫയൽ “%s” എന്നതിലേക്ക് സംരക്ഷിച്ചു.</string>
+    <string name="file_save_failed">ഫയൽ “%s” സംരക്ഷിക്കാൻ കഴിഞ്ഞില്ല.</string>
     <string name="pref_vpn_diagnostic_log_clear">ഡയഗ്നോസ്റ്റിക് ലോഗ് മായ്ക്കുക</string>
     <string name="pref_vpn_diagnostic_log_clear_description">രേഖപ്പെടുത്തിയ ഇവന്റുകൾ ഇല്ലാതാക്കുക. വൃത്തിയുള്ള ഒരു ലോഗ് ലഭിക്കാൻ പ്രശ്നം വീണ്ടും ഉണ്ടാക്കിനോക്കുന്നതിന് മുമ്പ് ഇത് ചെയ്യുക.</string>
     <string name="pref_vpn_diagnostic_log_cleared">ഡയഗ്നോസ്റ്റിക് ലോഗ് മായ്ച്ചു.</string>

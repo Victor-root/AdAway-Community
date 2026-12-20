@@ -24,4 +24,7 @@
     <string name="log_blocked_shown">ပိတ်ဆို့ထားသော တောင်းဆိုမှုများကို ပြထားသည်</string>
     <string name="log_no_match">ဤရှာဖွေမှု သို့မဟုတ် စစ်ထုတ်မှုနှင့် ပြရန် တောင်းဆိုမှု မရှိပါ။</string>
     <string name="log_more_options">နောက်ထပ် ရွေးချယ်စရာများ</string>
+    <string name="log_copy">စာရင်းကို ကူးယူရန်</string>
+    <string name="log_save">စာရင်းကို သိမ်းဆည်းရန်</string>
+    <string name="log_copied">စာရင်းကို ကလစ်ဘုတ်သို့ ကူးယူပြီးပါပြီ။</string>
 </resources>

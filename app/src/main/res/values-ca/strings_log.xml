@@ -24,4 +24,7 @@
     <string name="log_blocked_shown">Sol·licituds bloquejades mostrades</string>
     <string name="log_no_match">Cap sol·licitud per mostrar amb aquesta cerca o aquest filtre.</string>
     <string name="log_more_options">Més opcions</string>
+    <string name="log_copy">Copia</string>
+    <string name="log_save">Desa</string>
+    <string name="log_copied">S’ha copiat la llista al porta-retalls.</string>
 </resources>

@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">Zapisuj dziennik diagnostyczny</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">Włącz przed odtworzeniem problemu, a potem wyeksportuj dziennik poniżej. Na starszych urządzeniach może nieznacznie spowalniać działanie. Zapisuje wyłącznie techniczne zdarzenia VPN, nigdy historii przeglądania ani danych osobowych.</string>
     <string name="pref_vpn_diagnostic_log">Dziennik diagnostyczny</string>
-    <string name="pref_vpn_diagnostic_log_description">Wyświetl, skopiuj lub udostępnij ostatnie błędy i zdarzenia VPN. Przydatne przy zgłaszaniu problemu.</string>
+    <string name="pref_vpn_diagnostic_log_description">Wyświetl, skopiuj, udostępnij lub zapisz ostatnie błędy i zdarzenia VPN. Przydatne przy zgłaszaniu problemu.</string>
     <string name="pref_vpn_diagnostic_log_empty">Nie zapisano jeszcze żadnych zdarzeń. Włącz powyżej opcję „Zapisuj dziennik diagnostyczny”, a potem spróbuj odtworzyć problem.</string>
     <string name="pref_vpn_diagnostic_log_share">Udostępnij</string>
     <string name="pref_vpn_diagnostic_log_share_title">Udostępnij dziennik diagnostyczny</string>
     <string name="pref_vpn_diagnostic_log_copy">Kopiuj</string>
     <string name="pref_vpn_diagnostic_log_copied">Skopiowano dziennik diagnostyczny do schowka.</string>
+    <string name="pref_vpn_diagnostic_log_save">Zapisz</string>
+    <string name="file_saved">Plik został zapisany w „%s”.</string>
+    <string name="file_save_failed">Nie udało się zapisać pliku „%s”.</string>
     <string name="pref_vpn_diagnostic_log_clear">Wyczyść dziennik diagnostyczny</string>
     <string name="pref_vpn_diagnostic_log_clear_description">Usuń zapisane zdarzenia. Zrób to przed odtworzeniem problemu, aby uzyskać czysty zapis.</string>
     <string name="pref_vpn_diagnostic_log_cleared">Dziennik diagnostyczny został wyczyszczony.</string>

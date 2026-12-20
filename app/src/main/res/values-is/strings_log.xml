@@ -24,4 +24,7 @@
     <string name="log_blocked_shown">Beiðnir sem lokað er á eru sýndar</string>
     <string name="log_no_match">Engar beiðnir til að sýna með þessari leit eða síu.</string>
     <string name="log_more_options">Fleiri valkostir</string>
+    <string name="log_copy">Afrita listann</string>
+    <string name="log_save">Vista listann</string>
+    <string name="log_copied">Listi afritaður á klippiborðið.</string>
 </resources>

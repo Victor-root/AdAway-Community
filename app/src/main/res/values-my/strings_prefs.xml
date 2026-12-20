@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">စစ်ဆေးရေးမှတ်တမ်းကို မှတ်သားရန်</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">ပြဿနာကို ပြန်ဖြစ်စေမီ ဖွင့်ပါ၊ ထို့နောက် အောက်တွင် ထုတ်ယူပါ။ စက်အဟောင်းများတွင် အနည်းငယ် နှေးကွေးစေနိုင်ပါသည်။ နည်းပညာဆိုင်ရာ VPN ဖြစ်ရပ်များကိုသာ မှတ်သားပြီး ဘရောက်ဇင်းမှတ်တမ်း သို့မဟုတ် ကိုယ်ရေးအချက်အလက်ကို ဘယ်တော့မျှ မမှတ်သားပါ။</string>
     <string name="pref_vpn_diagnostic_log">စစ်ဆေးရေးမှတ်တမ်း</string>
-    <string name="pref_vpn_diagnostic_log_description">မကြာသေးမီက အမှားများနှင့် VPN ဖြစ်ရပ်များကို ကြည့်ရှုရန်၊ ကူးယူရန် သို့မဟုတ် မျှဝေရန် ဖြစ်သည်။ ပြဿနာကို တင်ပြသည့်အခါ အသုံးဝင်ပါသည်။</string>
+    <string name="pref_vpn_diagnostic_log_description">မကြာသေးမီက အမှားများနှင့် VPN ဖြစ်ရပ်များကို ကြည့်ရှုရန်၊ ကူးယူရန်၊ မျှဝေရန် သို့မဟုတ် သိမ်းဆည်းရန် ဖြစ်သည်။ ပြဿနာကို တင်ပြသည့်အခါ အသုံးဝင်ပါသည်။</string>
     <string name="pref_vpn_diagnostic_log_empty">မည်သည့်ဖြစ်ရပ်ကိုမျှ မှတ်သားရသေးပါ။ အထက်ရှိ “စစ်ဆေးရေးမှတ်တမ်းကို မှတ်သားရန်” ကို ဖွင့်ပြီး ပြဿနာကို ပြန်ဖြစ်စေကြည့်ပါ။</string>
     <string name="pref_vpn_diagnostic_log_share">မျှဝေရန်</string>
     <string name="pref_vpn_diagnostic_log_share_title">စစ်ဆေးရေးမှတ်တမ်းကို မျှဝေရန်</string>
     <string name="pref_vpn_diagnostic_log_copy">ကူးယူရန်</string>
     <string name="pref_vpn_diagnostic_log_copied">စစ်ဆေးရေးမှတ်တမ်းကို ကလစ်ဘုတ်သို့ ကူးယူပြီးပါပြီ။</string>
+    <string name="pref_vpn_diagnostic_log_save">သိမ်းဆည်းရန်</string>
+    <string name="file_saved">ဖိုင်ကို ‘%s’ သို့ သိမ်းဆည်းပြီးပါပြီ။</string>
+    <string name="file_save_failed">ဖိုင် ‘%s’ ကို သိမ်းဆည်း၍ မရပါ။</string>
     <string name="pref_vpn_diagnostic_log_clear">စစ်ဆေးရေးမှတ်တမ်းကို ရှင်းလင်းရန်</string>
     <string name="pref_vpn_diagnostic_log_clear_description">မှတ်သားထားသော ဖြစ်ရပ်များကို ဖျက်ပါ။ သန့်ရှင်းသော မှတ်တမ်းရရန် ပြဿနာကို ပြန်ဖြစ်စေမီ ဤလုပ်ဆောင်ချက်ကို လုပ်ပါ။</string>
     <string name="pref_vpn_diagnostic_log_cleared">စစ်ဆေးရေးမှတ်တမ်းကို ရှင်းလင်းပြီးပါပြီ။</string>

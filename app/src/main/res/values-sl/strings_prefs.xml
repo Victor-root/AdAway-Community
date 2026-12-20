@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">Beleži diagnostični dnevnik</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">Vklopite, preden znova sprožite težavo, nato dnevnik izvozite spodaj. Na starejših napravah lahko rahlo upočasni delovanje. Beleži samo tehnične dogodke VPN-ja, nikoli zgodovine brskanja ali osebnih podatkov.</string>
     <string name="pref_vpn_diagnostic_log">Diagnostični dnevnik</string>
-    <string name="pref_vpn_diagnostic_log_description">Oglejte si, kopirajte ali delite nedavne napake in dogodke VPN-ja. Koristno pri prijavi težave.</string>
+    <string name="pref_vpn_diagnostic_log_description">Oglejte si, kopirajte, delite ali shranite nedavne napake in dogodke VPN-ja. Koristno pri prijavi težave.</string>
     <string name="pref_vpn_diagnostic_log_empty">Zabeležen še ni noben dogodek. Zgoraj vklopite „Beleži diagnostični dnevnik“ in poskusite znova sprožiti težavo.</string>
     <string name="pref_vpn_diagnostic_log_share">Deli</string>
     <string name="pref_vpn_diagnostic_log_share_title">Deli diagnostični dnevnik</string>
     <string name="pref_vpn_diagnostic_log_copy">Kopiraj</string>
     <string name="pref_vpn_diagnostic_log_copied">Diagnostični dnevnik je kopiran v odložišče.</string>
+    <string name="pref_vpn_diagnostic_log_save">Shrani</string>
+    <string name="file_saved">Datoteka je bila shranjena v „%s“.</string>
+    <string name="file_save_failed">Datoteke „%s“ ni bilo mogoče shraniti.</string>
     <string name="pref_vpn_diagnostic_log_clear">Počisti diagnostični dnevnik</string>
     <string name="pref_vpn_diagnostic_log_clear_description">Izbriše zabeležene dogodke. Storite to, preden znova sprožite težavo, da dobite čist zapis.</string>
     <string name="pref_vpn_diagnostic_log_cleared">Diagnostični dnevnik je počiščen.</string>

@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">ডায়াগনস্টিক লগ রেকর্ড করুন</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">সমস্যাটি আবার ঘটানোর আগে এটি চালু করুন, তারপর নিচের অংশ থেকে লগটি এক্সপোর্ট করুন। পুরোনো ডিভাইস কিছুটা ধীর হতে পারে। শুধু VPN-এর প্রযুক্তিগত ঘটনা রেকর্ড করা হয়, ব্রাউজিং ইতিহাস বা ব্যক্তিগত তথ্য কখনোই নয়।</string>
     <string name="pref_vpn_diagnostic_log">ডায়াগনস্টিক লগ</string>
-    <string name="pref_vpn_diagnostic_log_description">সাম্প্রতিক ত্রুটি ও VPN ঘটনা দেখুন, কপি করুন বা শেয়ার করুন। সমস্যা জানানোর সময় এটি কাজে লাগে।</string>
+    <string name="pref_vpn_diagnostic_log_description">সাম্প্রতিক ত্রুটি ও VPN ঘটনা দেখুন, কপি করুন, শেয়ার করুন বা সেভ করুন। সমস্যা জানানোর সময় এটি কাজে লাগে।</string>
     <string name="pref_vpn_diagnostic_log_empty">এখনও কোনো ঘটনা রেকর্ড করা হয়নি। উপরের ‘ডায়াগনস্টিক লগ রেকর্ড করুন’ চালু করুন, তারপর সমস্যাটি আবার ঘটানোর চেষ্টা করুন।</string>
     <string name="pref_vpn_diagnostic_log_share">শেয়ার করুন</string>
     <string name="pref_vpn_diagnostic_log_share_title">ডায়াগনস্টিক লগ শেয়ার করুন</string>
     <string name="pref_vpn_diagnostic_log_copy">কপি করুন</string>
     <string name="pref_vpn_diagnostic_log_copied">ডায়াগনস্টিক লগ ক্লিপবোর্ডে কপি করা হয়েছে।</string>
+    <string name="pref_vpn_diagnostic_log_save">সেভ করুন</string>
+    <string name="file_saved">ফাইলটি ‘%s’-এ সেভ করা হয়েছে।</string>
+    <string name="file_save_failed">‘%s’ ফাইলটি সেভ করা যায়নি।</string>
     <string name="pref_vpn_diagnostic_log_clear">ডায়াগনস্টিক লগ মুছুন</string>
     <string name="pref_vpn_diagnostic_log_clear_description">রেকর্ড করা ঘটনাগুলো মুছে ফেলুন। পরিষ্কার তথ্য পেতে সমস্যাটি আবার ঘটানোর আগে এটি করুন।</string>
     <string name="pref_vpn_diagnostic_log_cleared">ডায়াগনস্টিক লগ মুছে ফেলা হয়েছে।</string>

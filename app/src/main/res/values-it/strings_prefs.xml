@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">Registrazione diagnostica</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">Attivala prima di riprodurre un problema, poi esporta il registro qui sotto. Può rallentare leggermente i dispositivi meno recenti. Registra solo eventi tecnici della VPN, mai la cronologia di navigazione né dati personali.</string>
     <string name="pref_vpn_diagnostic_log">Registro di diagnostica</string>
-    <string name="pref_vpn_diagnostic_log_description">Visualizza, copia o condividi gli errori e gli eventi VPN recenti. Utile quando segnali un problema.</string>
+    <string name="pref_vpn_diagnostic_log_description">Visualizzare, copiare, condividere o salvare gli errori e gli eventi VPN recenti. Utile per segnalare un problema.</string>
     <string name="pref_vpn_diagnostic_log_empty">Nessun evento registrato finora. Attiva «Registrazione diagnostica» qui sopra, poi prova a riprodurre il problema.</string>
     <string name="pref_vpn_diagnostic_log_share">Condividi</string>
     <string name="pref_vpn_diagnostic_log_share_title">Condividi registro di diagnostica</string>
     <string name="pref_vpn_diagnostic_log_copy">Copia</string>
     <string name="pref_vpn_diagnostic_log_copied">Registro di diagnostica copiato negli appunti.</string>
+    <string name="pref_vpn_diagnostic_log_save">Salva</string>
+    <string name="file_saved">Il file è stato salvato in «%s».</string>
+    <string name="file_save_failed">Impossibile salvare il file «%s».</string>
     <string name="pref_vpn_diagnostic_log_clear">Cancella registro di diagnostica</string>
     <string name="pref_vpn_diagnostic_log_clear_description">Elimina gli eventi registrati. Fallo prima di riprodurre un problema per ottenere una traccia pulita.</string>
     <string name="pref_vpn_diagnostic_log_cleared">Registro di diagnostica cancellato.</string>

@@ -24,4 +24,7 @@
     <string name="log_blocked_shown">ब्लॉक किए गए अनुरोध दिखाए गए</string>
     <string name="log_no_match">इस खोज या फ़िल्टर के साथ दिखाने के लिए कोई अनुरोध नहीं है।</string>
     <string name="log_more_options">और विकल्प</string>
+    <string name="log_copy">सूची कॉपी करें</string>
+    <string name="log_save">सूची सेव करें</string>
+    <string name="log_copied">सूची क्लिपबोर्ड पर कॉपी हो गई।</string>
 </resources>

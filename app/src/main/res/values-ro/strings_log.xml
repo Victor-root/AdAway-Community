@@ -24,4 +24,7 @@
     <string name="log_blocked_shown">Cererile blocate sunt afișate</string>
     <string name="log_no_match">Nicio cerere de afișat cu această căutare sau cu acest filtru.</string>
     <string name="log_more_options">Mai multe opțiuni</string>
+    <string name="log_copy">Copiați</string>
+    <string name="log_save">Salvați</string>
+    <string name="log_copied">Lista a fost copiată în clipboard.</string>
 </resources>

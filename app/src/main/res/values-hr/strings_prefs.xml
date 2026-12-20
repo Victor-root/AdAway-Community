@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">Bilježi dijagnostički zapisnik</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">Uključite prije nego što ponovite problem, a zatim izvezite zapisnik u nastavku. Može malo usporiti starije uređaje. Bilježi samo tehničke događaje VPN-a, nikad povijest pregledavanja ni osobne podatke.</string>
     <string name="pref_vpn_diagnostic_log">Dijagnostički zapisnik</string>
-    <string name="pref_vpn_diagnostic_log_description">Pregledajte, kopirajte ili podijelite nedavne pogreške i događaje VPN-a. Korisno pri prijavi problema.</string>
+    <string name="pref_vpn_diagnostic_log_description">Pregledajte, kopirajte, podijelite ili spremite nedavne pogreške i događaje VPN-a. Korisno pri prijavi problema.</string>
     <string name="pref_vpn_diagnostic_log_empty">Još nije zabilježen nijedan događaj. Uključite „Bilježi dijagnostički zapisnik“ iznad, a zatim pokušajte ponoviti problem.</string>
     <string name="pref_vpn_diagnostic_log_share">Podijeli</string>
     <string name="pref_vpn_diagnostic_log_share_title">Podijeli dijagnostički zapisnik</string>
     <string name="pref_vpn_diagnostic_log_copy">Kopiraj</string>
     <string name="pref_vpn_diagnostic_log_copied">Dijagnostički zapisnik kopiran je u međuspremnik.</string>
+    <string name="pref_vpn_diagnostic_log_save">Spremi</string>
+    <string name="file_saved">Datoteka je spremljena u „%s“.</string>
+    <string name="file_save_failed">Datoteku „%s“ nije moguće spremiti.</string>
     <string name="pref_vpn_diagnostic_log_clear">Očisti dijagnostički zapisnik</string>
     <string name="pref_vpn_diagnostic_log_clear_description">Briše zabilježene događaje. Učinite to prije nego što ponovite problem kako biste dobili čist zapis.</string>
     <string name="pref_vpn_diagnostic_log_cleared">Dijagnostički zapisnik je očišćen.</string>

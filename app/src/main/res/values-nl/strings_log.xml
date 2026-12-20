@@ -24,4 +24,7 @@
     <string name="log_blocked_shown">Geblokkeerde verzoeken getoond</string>
     <string name="log_no_match">Geen verzoeken om te tonen met deze zoekopdracht of dit filter.</string>
     <string name="log_more_options">Meer opties</string>
+    <string name="log_copy">Lijst kopiëren</string>
+    <string name="log_save">Lijst opslaan</string>
+    <string name="log_copied">Lijst gekopieerd naar het klembord.</string>
 </resources>

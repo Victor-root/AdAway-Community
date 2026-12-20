@@ -24,4 +24,7 @@
     <string name="log_blocked_shown">Блокираните заявки са показани</string>
     <string name="log_no_match">Няма заявки за показване с това търсене или филтър.</string>
     <string name="log_more_options">Още опции</string>
+    <string name="log_copy">Копиране</string>
+    <string name="log_save">Запазване</string>
+    <string name="log_copied">Списъкът е копиран в клипборда.</string>
 </resources>

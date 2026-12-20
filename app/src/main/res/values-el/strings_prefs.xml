@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">Εγγραφή αρχείου καταγραφής διάγνωσης</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">Ενεργοποιήστε το πριν αναπαραγάγετε ένα πρόβλημα και έπειτα εξαγάγετε το αρχείο παρακάτω. Μπορεί να επιβραδύνει ελαφρώς τις παλαιότερες συσκευές. Καταγράφει μόνο τεχνικά συμβάντα του VPN, ποτέ το ιστορικό περιήγησης ή προσωπικά δεδομένα.</string>
     <string name="pref_vpn_diagnostic_log">Αρχείο καταγραφής διάγνωσης</string>
-    <string name="pref_vpn_diagnostic_log_description">Δείτε, αντιγράψτε ή κοινοποιήστε τα πρόσφατα σφάλματα και συμβάντα του VPN. Χρήσιμο όταν αναφέρετε ένα πρόβλημα.</string>
+    <string name="pref_vpn_diagnostic_log_description">Δείτε, αντιγράψτε, κοινοποιήστε ή αποθηκεύστε τα πρόσφατα σφάλματα και συμβάντα του VPN. Χρήσιμο όταν αναφέρετε ένα πρόβλημα.</string>
     <string name="pref_vpn_diagnostic_log_empty">Δεν έχουν καταγραφεί ακόμη συμβάντα. Ενεργοποιήστε παραπάνω την επιλογή «Εγγραφή αρχείου καταγραφής διάγνωσης» και δοκιμάστε να αναπαραγάγετε το πρόβλημα.</string>
     <string name="pref_vpn_diagnostic_log_share">Κοινοποίηση</string>
     <string name="pref_vpn_diagnostic_log_share_title">Κοινοποίηση αρχείου καταγραφής διάγνωσης</string>
     <string name="pref_vpn_diagnostic_log_copy">Αντιγραφή</string>
     <string name="pref_vpn_diagnostic_log_copied">Το αρχείο καταγραφής διάγνωσης αντιγράφηκε στο πρόχειρο.</string>
+    <string name="pref_vpn_diagnostic_log_save">Αποθήκευση</string>
+    <string name="file_saved">Το αρχείο αποθηκεύτηκε στο «%s».</string>
+    <string name="file_save_failed">Δεν ήταν δυνατή η αποθήκευση του αρχείου «%s».</string>
     <string name="pref_vpn_diagnostic_log_clear">Εκκαθάριση αρχείου καταγραφής διάγνωσης</string>
     <string name="pref_vpn_diagnostic_log_clear_description">Διαγραφή των καταγεγραμμένων συμβάντων. Κάντε το πριν αναπαραγάγετε ένα πρόβλημα, ώστε να καταγραφεί ένα καθαρό ίχνος.</string>
     <string name="pref_vpn_diagnostic_log_cleared">Το αρχείο καταγραφής διάγνωσης εκκαθαρίστηκε.</string>

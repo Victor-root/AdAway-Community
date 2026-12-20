@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">Diagnostisch logboek bijhouden</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">Schakel dit in voordat je een probleem nabootst en exporteer het logboek daarna hieronder. Op oudere apparaten kan dit de prestaties licht beïnvloeden. Er worden alleen technische VPN-gebeurtenissen vastgelegd, nooit je browsegeschiedenis of persoonlijke gegevens.</string>
     <string name="pref_vpn_diagnostic_log">Diagnostisch logboek</string>
-    <string name="pref_vpn_diagnostic_log_description">Bekijk, kopieer of deel de recente fouten en VPN-gebeurtenissen. Handig bij het melden van een probleem.</string>
+    <string name="pref_vpn_diagnostic_log_description">Bekijk, kopieer, deel of sla de recente fouten en VPN-gebeurtenissen op. Handig bij het melden van een probleem.</string>
     <string name="pref_vpn_diagnostic_log_empty">Er zijn nog geen gebeurtenissen vastgelegd. Schakel hierboven “Diagnostisch logboek bijhouden” in en probeer het probleem daarna na te bootsen.</string>
     <string name="pref_vpn_diagnostic_log_share">Delen</string>
     <string name="pref_vpn_diagnostic_log_share_title">Diagnostisch logboek delen</string>
     <string name="pref_vpn_diagnostic_log_copy">Kopiëren</string>
     <string name="pref_vpn_diagnostic_log_copied">Diagnostisch logboek gekopieerd naar het klembord.</string>
+    <string name="pref_vpn_diagnostic_log_save">Opslaan</string>
+    <string name="file_saved">Het bestand is opgeslagen in ‘%s’.</string>
+    <string name="file_save_failed">Het bestand ‘%s’ kan niet worden opgeslagen.</string>
     <string name="pref_vpn_diagnostic_log_clear">Diagnostisch logboek wissen</string>
     <string name="pref_vpn_diagnostic_log_clear_description">Verwijder de vastgelegde gebeurtenissen. Doe dit voordat je een probleem nabootst, zodat het logboek overzichtelijk blijft.</string>
     <string name="pref_vpn_diagnostic_log_cleared">Diagnostisch logboek gewist.</string>

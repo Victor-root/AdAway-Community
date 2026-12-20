@@ -24,4 +24,7 @@
     <string name="log_blocked_shown">Ipinapakita ang mga naka-block na kahilingan</string>
     <string name="log_no_match">Walang kahilingang maipapakita sa paghahanap o filter na ito.</string>
     <string name="log_more_options">Higit pang opsyon</string>
+    <string name="log_copy">Kopyahin</string>
+    <string name="log_save">I-save</string>
+    <string name="log_copied">Nakopya ang listahan sa clipboard.</string>
 </resources>

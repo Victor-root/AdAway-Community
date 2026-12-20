@@ -24,4 +24,7 @@
     <string name="log_blocked_shown">בקשות חסומות מוצגות</string>
     <string name="log_no_match">אין בקשות להצגה עם החיפוש או המסנן הזה.</string>
     <string name="log_more_options">אפשרויות נוספות</string>
+    <string name="log_copy">העתקת הרשימה</string>
+    <string name="log_save">שמירת הרשימה</string>
+    <string name="log_copied">הרשימה הועתקה ללוח.</string>
 </resources>

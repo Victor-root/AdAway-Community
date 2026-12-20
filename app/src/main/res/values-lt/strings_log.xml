@@ -24,4 +24,7 @@
     <string name="log_blocked_shown">Blokuotos užklausos rodomos</string>
     <string name="log_no_match">Pagal šią paiešką ar filtrą nėra rodytinų užklausų.</string>
     <string name="log_more_options">Daugiau parinkčių</string>
+    <string name="log_copy">Kopijuoti sąrašą</string>
+    <string name="log_save">Išsaugoti sąrašą</string>
+    <string name="log_copied">Sąrašas nukopijuotas į iškarpinę.</string>
 </resources>

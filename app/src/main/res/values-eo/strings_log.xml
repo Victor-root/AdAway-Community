@@ -24,4 +24,7 @@
     <string name="log_blocked_shown">Blokitaj petoj montritaj</string>
     <string name="log_no_match">Neniu peto montrenda per ĉi tiu serĉo aŭ filtrilo.</string>
     <string name="log_more_options">Pliaj opcioj</string>
+    <string name="log_copy">Kopii</string>
+    <string name="log_save">Konservi</string>
+    <string name="log_copied">La listo estas kopiita al la tondujo.</string>
 </resources>

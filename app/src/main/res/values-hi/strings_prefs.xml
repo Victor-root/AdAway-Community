@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">डायग्नोस्टिक लॉग रिकॉर्ड करें</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">किसी समस्या को दोहराने से पहले इसे चालू करें, फिर नीचे से लॉग एक्सपोर्ट करें। पुराने डिवाइस थोड़े धीमे हो सकते हैं। इसमें सिर्फ़ VPN की तकनीकी घटनाएं दर्ज होती हैं, ब्राउज़िंग इतिहास या निजी डेटा कभी नहीं।</string>
     <string name="pref_vpn_diagnostic_log">डायग्नोस्टिक लॉग</string>
-    <string name="pref_vpn_diagnostic_log_description">हाल की त्रुटियां और VPN की घटनाएं देखें, कॉपी करें या शेयर करें। समस्या की रिपोर्ट करते समय यह काम आता है।</string>
+    <string name="pref_vpn_diagnostic_log_description">हाल की त्रुटियां और VPN की घटनाएं देखें, कॉपी करें, शेयर करें या सेव करें। समस्या की रिपोर्ट करते समय यह काम आता है।</string>
     <string name="pref_vpn_diagnostic_log_empty">अभी तक कोई घटना दर्ज नहीं हुई है। ऊपर “डायग्नोस्टिक लॉग रिकॉर्ड करें” चालू करें, फिर समस्या को दोहराकर देखें।</string>
     <string name="pref_vpn_diagnostic_log_share">शेयर करें</string>
     <string name="pref_vpn_diagnostic_log_share_title">डायग्नोस्टिक लॉग शेयर करें</string>
     <string name="pref_vpn_diagnostic_log_copy">कॉपी करें</string>
     <string name="pref_vpn_diagnostic_log_copied">डायग्नोस्टिक लॉग क्लिपबोर्ड पर कॉपी हो गया।</string>
+    <string name="pref_vpn_diagnostic_log_save">सेव करें</string>
+    <string name="file_saved">फ़ाइल “%s” में सेव हो गई।</string>
+    <string name="file_save_failed">फ़ाइल “%s” सेव नहीं की जा सकी।</string>
     <string name="pref_vpn_diagnostic_log_clear">डायग्नोस्टिक लॉग साफ़ करें</string>
     <string name="pref_vpn_diagnostic_log_clear_description">दर्ज की गई घटनाएं मिटाएं। साफ़ ट्रेस पाने के लिए समस्या को दोहराने से पहले ऐसा करें।</string>
     <string name="pref_vpn_diagnostic_log_cleared">डायग्नोस्टिक लॉग साफ़ हो गया।</string>

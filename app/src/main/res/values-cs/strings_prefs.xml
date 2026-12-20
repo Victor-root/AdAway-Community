@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">Zaznamenávat diagnostický protokol</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">Zapněte před zopakováním problému a protokol pak exportujte níže. Starší zařízení může mírně zpomalit. Zaznamenává jen technické události VPN, nikdy historii prohlížení ani osobní údaje.</string>
     <string name="pref_vpn_diagnostic_log">Diagnostický protokol</string>
-    <string name="pref_vpn_diagnostic_log_description">Zobrazte, zkopírujte nebo sdílejte poslední chyby a události VPN. Hodí se při hlášení problému.</string>
+    <string name="pref_vpn_diagnostic_log_description">Zobrazte, zkopírujte, sdílejte nebo uložte poslední chyby a události VPN. Hodí se při hlášení problému.</string>
     <string name="pref_vpn_diagnostic_log_empty">Zatím nebyly zaznamenány žádné události. Výše zapněte volbu „Zaznamenávat diagnostický protokol“ a zkuste problém zopakovat.</string>
     <string name="pref_vpn_diagnostic_log_share">Sdílet</string>
     <string name="pref_vpn_diagnostic_log_share_title">Sdílet diagnostický protokol</string>
     <string name="pref_vpn_diagnostic_log_copy">Kopírovat</string>
     <string name="pref_vpn_diagnostic_log_copied">Diagnostický protokol byl zkopírován do schránky.</string>
+    <string name="pref_vpn_diagnostic_log_save">Uložit</string>
+    <string name="file_saved">Soubor byl uložen do „%s“.</string>
+    <string name="file_save_failed">Soubor „%s“ se nepodařilo uložit.</string>
     <string name="pref_vpn_diagnostic_log_clear">Vymazat diagnostický protokol</string>
     <string name="pref_vpn_diagnostic_log_clear_description">Smaže zaznamenané události. Udělejte to před zopakováním problému, aby byl záznam přehledný.</string>
     <string name="pref_vpn_diagnostic_log_cleared">Diagnostický protokol byl vymazán.</string>

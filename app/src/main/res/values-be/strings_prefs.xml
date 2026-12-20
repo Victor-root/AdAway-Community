@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">Запісваць дыягнастычны журнал</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">Уключыце перад тым, як узнавіць праблему, а потым экспартуйце журнал ніжэй. На старых прыладах можа крыху запавольваць працу. Запісвае толькі тэхнічныя падзеі VPN, ніколі не гісторыю прагляду і не асабістыя даныя.</string>
     <string name="pref_vpn_diagnostic_log">Дыягнастычны журнал</string>
-    <string name="pref_vpn_diagnostic_log_description">Праглядзіце, скапіюйце або перадайце апошнія памылкі і падзеі VPN. Карысна, калі вы паведамляеце пра праблему.</string>
+    <string name="pref_vpn_diagnostic_log_description">Праглядзіце, скапіюйце, перадайце або захавайце апошнія памылкі і падзеі VPN. Карысна, калі вы паведамляеце пра праблему.</string>
     <string name="pref_vpn_diagnostic_log_empty">Падзей пакуль не запісана. Уключыце вышэй параметр «Запісваць дыягнастычны журнал», а потым паспрабуйце ўзнавіць праблему.</string>
     <string name="pref_vpn_diagnostic_log_share">Падзяліцца</string>
     <string name="pref_vpn_diagnostic_log_share_title">Падзяліцца дыягнастычным журналам</string>
     <string name="pref_vpn_diagnostic_log_copy">Скапіяваць</string>
     <string name="pref_vpn_diagnostic_log_copied">Дыягнастычны журнал скапіяваны ў буфер абмену.</string>
+    <string name="pref_vpn_diagnostic_log_save">Захаваць</string>
+    <string name="file_saved">Файл захаваны ў «%s».</string>
+    <string name="file_save_failed">Не ўдалося захаваць файл «%s».</string>
     <string name="pref_vpn_diagnostic_log_clear">Ачысціць дыягнастычны журнал</string>
     <string name="pref_vpn_diagnostic_log_clear_description">Выдаліць запісаныя падзеі. Зрабіце гэта перад узнаўленнем праблемы, каб атрымаць чысты журнал.</string>
     <string name="pref_vpn_diagnostic_log_cleared">Дыягнастычны журнал ачышчаны.</string>

@@ -24,4 +24,7 @@
     <string name="log_blocked_shown">Blockerade förfrågningar visas</string>
     <string name="log_no_match">Inga förfrågningar att visa med den här sökningen eller det här filtret.</string>
     <string name="log_more_options">Fler alternativ</string>
+    <string name="log_copy">Kopiera</string>
+    <string name="log_save">Spara</string>
+    <string name="log_copied">Listan har kopierats till urklipp.</string>
 </resources>

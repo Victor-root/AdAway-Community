@@ -24,4 +24,7 @@
     <string name="log_blocked_shown">Blokerede forespørgsler vist</string>
     <string name="log_no_match">Ingen forespørgsler at vise med denne søgning eller dette filter.</string>
     <string name="log_more_options">Flere valgmuligheder</string>
+    <string name="log_copy">Kopiér</string>
+    <string name="log_save">Gem</string>
+    <string name="log_copied">Listen er kopieret til udklipsholderen.</string>
 </resources>

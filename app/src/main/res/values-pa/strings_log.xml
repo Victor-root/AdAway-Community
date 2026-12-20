@@ -24,4 +24,7 @@
     <string name="log_blocked_shown">ਬਲਾਕ ਕੀਤੀਆਂ ਬੇਨਤੀਆਂ ਦਿਖਾਈਆਂ ਗਈਆਂ</string>
     <string name="log_no_match">ਇਸ ਖੋਜ ਜਾਂ ਫ਼ਿਲਟਰ ਨਾਲ ਦਿਖਾਉਣ ਲਈ ਕੋਈ ਬੇਨਤੀ ਨਹੀਂ।</string>
     <string name="log_more_options">ਹੋਰ ਵਿਕਲਪ</string>
+    <string name="log_copy">ਸੂਚੀ ਕਾਪੀ ਕਰੋ</string>
+    <string name="log_save">ਸੂਚੀ ਸੇਵ ਕਰੋ</string>
+    <string name="log_copied">ਸੂਚੀ ਕਲਿੱਪਬੋਰਡ ਉੱਤੇ ਕਾਪੀ ਕਰ ਲਈ ਗਈ।</string>
 </resources>

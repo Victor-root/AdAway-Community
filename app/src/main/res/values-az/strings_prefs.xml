@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">Diaqnostika jurnalını qeyd edin</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">Problemi təkrarlamazdan əvvəl aktiv edin, sonra aşağıdan ixrac edin. Köhnə cihazları bir qədər yavaşlada bilər. Yalnız VPN-in texniki hadisələri qeyd olunur, gəzinti tarixçəsi və ya şəxsi məlumatlar heç vaxt qeyd olunmur.</string>
     <string name="pref_vpn_diagnostic_log">Diaqnostika jurnalı</string>
-    <string name="pref_vpn_diagnostic_log_description">Son xətalara və VPN hadisələrinə baxın, onları kopyalayın və ya paylaşın. Problem bildirərkən faydalıdır.</string>
+    <string name="pref_vpn_diagnostic_log_description">Son xətalara və VPN hadisələrinə baxın, onları kopyalayın, paylaşın və ya saxlayın. Problem bildirərkən faydalıdır.</string>
     <string name="pref_vpn_diagnostic_log_empty">Hələ heç bir hadisə qeyd olunmayıb. Yuxarıdakı «Diaqnostika jurnalını qeyd edin» seçimini aktiv edin, sonra problemi təkrarlamağa çalışın.</string>
     <string name="pref_vpn_diagnostic_log_share">Paylaşın</string>
     <string name="pref_vpn_diagnostic_log_share_title">Diaqnostika jurnalını paylaşın</string>
     <string name="pref_vpn_diagnostic_log_copy">Kopyalayın</string>
     <string name="pref_vpn_diagnostic_log_copied">Diaqnostika jurnalı mübadilə buferinə kopyalandı.</string>
+    <string name="pref_vpn_diagnostic_log_save">Saxlayın</string>
+    <string name="file_saved">Fayl «%s» yerində saxlanıldı.</string>
+    <string name="file_save_failed">«%s» faylı saxlanıla bilmədi.</string>
     <string name="pref_vpn_diagnostic_log_clear">Diaqnostika jurnalını təmizləyin</string>
     <string name="pref_vpn_diagnostic_log_clear_description">Qeyd olunmuş hadisələri silin. Təmiz iz əldə etmək üçün problemi təkrarlamazdan əvvəl bunu edin.</string>
     <string name="pref_vpn_diagnostic_log_cleared">Diaqnostika jurnalı təmizləndi.</string>

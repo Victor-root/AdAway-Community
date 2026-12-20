@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">تسجيل التشخيص</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">فعّل هذا الخيار قبل إعادة إنتاج المشكلة، ثم صدّر السجل من الخيار أدناه. قد يبطئ الأجهزة القديمة قليلًا. يسجّل أحداث VPN التقنية فقط، ولا يسجّل سجل التصفح أو البيانات الشخصية أبدًا.</string>
     <string name="pref_vpn_diagnostic_log">سجل التشخيص</string>
-    <string name="pref_vpn_diagnostic_log_description">اعرض أحدث الأخطاء وأحداث VPN أو انسخها أو شاركها. مفيد عند الإبلاغ عن مشكلة.</string>
+    <string name="pref_vpn_diagnostic_log_description">اعرض أحدث الأخطاء وأحداث VPN أو انسخها أو شاركها أو احفظها. مفيد عند الإبلاغ عن مشكلة.</string>
     <string name="pref_vpn_diagnostic_log_empty">لم يتم تسجيل أي حدث بعد. فعّل «تسجيل التشخيص» أعلاه، ثم حاول إعادة إنتاج المشكلة.</string>
     <string name="pref_vpn_diagnostic_log_share">مشاركة</string>
     <string name="pref_vpn_diagnostic_log_share_title">مشاركة سجل التشخيص</string>
     <string name="pref_vpn_diagnostic_log_copy">نسخ</string>
     <string name="pref_vpn_diagnostic_log_copied">تم نسخ سجل التشخيص إلى الحافظة.</string>
+    <string name="pref_vpn_diagnostic_log_save">حفظ</string>
+    <string name="file_saved">تم حفظ الملف في «%s».</string>
+    <string name="file_save_failed">تعذّر حفظ الملف «%s».</string>
     <string name="pref_vpn_diagnostic_log_clear">مسح سجل التشخيص</string>
     <string name="pref_vpn_diagnostic_log_clear_description">حذف الأحداث المسجّلة. افعل ذلك قبل إعادة إنتاج المشكلة للحصول على سجل نظيف.</string>
     <string name="pref_vpn_diagnostic_log_cleared">تم مسح سجل التشخيص.</string>

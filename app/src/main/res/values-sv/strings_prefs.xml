@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">Registrera diagnostiklogg</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">Aktivera innan du återskapar ett problem och exportera sedan loggen nedan. Kan göra äldre enheter något långsammare. Bara tekniska VPN-händelser registreras, aldrig surfhistorik eller personuppgifter.</string>
     <string name="pref_vpn_diagnostic_log">Diagnostiklogg</string>
-    <string name="pref_vpn_diagnostic_log_description">Visa, kopiera eller dela de senaste felen och VPN-händelserna. Praktiskt när du rapporterar ett problem.</string>
+    <string name="pref_vpn_diagnostic_log_description">Visa, kopiera, dela eller spara de senaste felen och VPN-händelserna. Praktiskt vid rapportering av ett problem.</string>
     <string name="pref_vpn_diagnostic_log_empty">Inga händelser har registrerats ännu. Aktivera ”Registrera diagnostiklogg” ovan och försök sedan återskapa problemet.</string>
     <string name="pref_vpn_diagnostic_log_share">Dela</string>
     <string name="pref_vpn_diagnostic_log_share_title">Dela diagnostikloggen</string>
     <string name="pref_vpn_diagnostic_log_copy">Kopiera</string>
     <string name="pref_vpn_diagnostic_log_copied">Diagnostikloggen har kopierats till urklipp.</string>
+    <string name="pref_vpn_diagnostic_log_save">Spara</string>
+    <string name="file_saved">Filen har sparats i ”%s”.</string>
+    <string name="file_save_failed">Filen ”%s” kunde inte sparas.</string>
     <string name="pref_vpn_diagnostic_log_clear">Rensa diagnostikloggen</string>
     <string name="pref_vpn_diagnostic_log_clear_description">Radera de registrerade händelserna. Gör det innan du återskapar ett problem, så får du en ren logg.</string>
     <string name="pref_vpn_diagnostic_log_cleared">Diagnostikloggen har rensats.</string>

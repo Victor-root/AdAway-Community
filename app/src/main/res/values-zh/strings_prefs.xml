@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">记录诊断日志</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">请在重现问题前开启，然后在下方导出。在较旧的设备上可能会略微拖慢运行速度。仅记录 VPN 的技术事件，绝不记录浏览记录或个人数据。</string>
     <string name="pref_vpn_diagnostic_log">诊断日志</string>
-    <string name="pref_vpn_diagnostic_log_description">查看、复制或分享最近的错误和 VPN 事件。报告问题时很有用。</string>
+    <string name="pref_vpn_diagnostic_log_description">查看、复制、分享或保存最近的错误和 VPN 事件。报告问题时很有用。</string>
     <string name="pref_vpn_diagnostic_log_empty">尚未记录任何事件。请先开启上方的“记录诊断日志”，然后尝试重现问题。</string>
     <string name="pref_vpn_diagnostic_log_share">分享</string>
     <string name="pref_vpn_diagnostic_log_share_title">分享诊断日志</string>
     <string name="pref_vpn_diagnostic_log_copy">复制</string>
     <string name="pref_vpn_diagnostic_log_copied">诊断日志已复制到剪贴板。</string>
+    <string name="pref_vpn_diagnostic_log_save">保存</string>
+    <string name="file_saved">文件已保存到“%s”。</string>
+    <string name="file_save_failed">无法保存文件“%s”。</string>
     <string name="pref_vpn_diagnostic_log_clear">清除诊断日志</string>
     <string name="pref_vpn_diagnostic_log_clear_description">删除已记录的事件。建议在重现问题前先执行此操作，以获得干净的记录。</string>
     <string name="pref_vpn_diagnostic_log_cleared">诊断日志已清除。</string>

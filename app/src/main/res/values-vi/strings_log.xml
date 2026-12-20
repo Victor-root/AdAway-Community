@@ -24,4 +24,7 @@
     <string name="log_blocked_shown">Đã hiện các yêu cầu bị chặn</string>
     <string name="log_no_match">Không có yêu cầu nào để hiển thị với tìm kiếm hoặc bộ lọc này.</string>
     <string name="log_more_options">Tùy chọn khác</string>
+    <string name="log_copy">Sao chép</string>
+    <string name="log_save">Lưu</string>
+    <string name="log_copied">Đã sao chép danh sách vào bộ nhớ tạm.</string>
 </resources>

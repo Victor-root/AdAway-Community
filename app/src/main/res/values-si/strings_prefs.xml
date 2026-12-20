@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">රෝග විනිශ්චය ලොගය සටහන් කරන්න</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">ගැටලුවක් නැවත ඇති කිරීමට පෙර මෙය සක්‍රීය කර, පහතින් එය නිර්යාත කරන්න. පැරණි උපාංගවල සුළු මන්දගාමී බවක් ඇති විය හැක. සටහන් වන්නේ තාක්ෂණික VPN සිදුවීම් පමණි, බ්‍රවුස් කළ ඉතිහාසය හෝ පුද්ගලික දත්ත කිසිවිටෙක සටහන් නොවේ.</string>
     <string name="pref_vpn_diagnostic_log">රෝග විනිශ්චය ලොගය</string>
-    <string name="pref_vpn_diagnostic_log_description">මෑත දෝෂ සහ VPN සිදුවීම් බලන්න, පිටපත් කරන්න හෝ බෙදා ගන්න. ගැටලුවක් වාර්තා කිරීමේදී ප්‍රයෝජනවත් වේ.</string>
+    <string name="pref_vpn_diagnostic_log_description">මෑත දෝෂ සහ VPN සිදුවීම් බලන්න, පිටපත් කරන්න, බෙදා ගන්න හෝ සුරකින්න. ගැටලුවක් වාර්තා කිරීමේදී ප්‍රයෝජනවත් වේ.</string>
     <string name="pref_vpn_diagnostic_log_empty">තවමත් කිසිදු සිදුවීමක් සටහන් වී නැත. ඉහත “රෝග විනිශ්චය ලොගය සටහන් කරන්න” සක්‍රීය කර, ගැටලුව නැවත ඇති කර බලන්න.</string>
     <string name="pref_vpn_diagnostic_log_share">බෙදා ගන්න</string>
     <string name="pref_vpn_diagnostic_log_share_title">රෝග විනිශ්චය ලොගය බෙදා ගන්න</string>
     <string name="pref_vpn_diagnostic_log_copy">පිටපත් කරන්න</string>
     <string name="pref_vpn_diagnostic_log_copied">රෝග විනිශ්චය ලොගය පසුරු පුවරුවට පිටපත් කරන ලදී.</string>
+    <string name="pref_vpn_diagnostic_log_save">සුරකින්න</string>
+    <string name="file_saved">ගොනුව “%s” වෙත සුරකින ලදී.</string>
+    <string name="file_save_failed">“%s” ගොනුව සුරැකීමට නොහැකි විය.</string>
     <string name="pref_vpn_diagnostic_log_clear">රෝග විනිශ්චය ලොගය හිස් කරන්න</string>
     <string name="pref_vpn_diagnostic_log_clear_description">සටහන් වූ සිදුවීම් මකන්න. පිරිසිදු සටහනක් ලබා ගැනීමට ගැටලුව නැවත ඇති කිරීමට පෙර මෙය කරන්න.</string>
     <string name="pref_vpn_diagnostic_log_cleared">රෝග විනිශ්චය ලොගය හිස් කරන ලදී.</string>

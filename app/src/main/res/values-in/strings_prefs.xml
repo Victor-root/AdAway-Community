@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">Rekam log diagnostik</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">Aktifkan sebelum mereproduksi masalah, lalu ekspor log di bawah. Dapat sedikit memperlambat perangkat lama. Hanya merekam kejadian teknis VPN, tidak pernah riwayat penelusuran atau data pribadi.</string>
     <string name="pref_vpn_diagnostic_log">Log diagnostik</string>
-    <string name="pref_vpn_diagnostic_log_description">Lihat, salin, atau bagikan error dan kejadian VPN terbaru. Berguna saat melaporkan masalah.</string>
+    <string name="pref_vpn_diagnostic_log_description">Lihat, salin, bagikan, atau simpan error dan kejadian VPN terbaru. Berguna saat melaporkan masalah.</string>
     <string name="pref_vpn_diagnostic_log_empty">Belum ada kejadian yang direkam. Aktifkan “Rekam log diagnostik” di atas, lalu coba reproduksi masalahnya.</string>
     <string name="pref_vpn_diagnostic_log_share">Bagikan</string>
     <string name="pref_vpn_diagnostic_log_share_title">Bagikan log diagnostik</string>
     <string name="pref_vpn_diagnostic_log_copy">Salin</string>
     <string name="pref_vpn_diagnostic_log_copied">Log diagnostik disalin ke papan klip.</string>
+    <string name="pref_vpn_diagnostic_log_save">Simpan</string>
+    <string name="file_saved">File telah disimpan ke “%s”.</string>
+    <string name="file_save_failed">File “%s” tidak dapat disimpan.</string>
     <string name="pref_vpn_diagnostic_log_clear">Hapus log diagnostik</string>
     <string name="pref_vpn_diagnostic_log_clear_description">Hapus kejadian yang telah direkam. Lakukan ini sebelum mereproduksi masalah agar log yang diperoleh bersih.</string>
     <string name="pref_vpn_diagnostic_log_cleared">Log diagnostik dihapus.</string>

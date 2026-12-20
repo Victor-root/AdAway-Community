@@ -24,4 +24,7 @@
     <string name="log_blocked_shown">අවහිර කළ ඉල්ලීම් පෙන්වා ඇත</string>
     <string name="log_no_match">මෙම සෙවුම හෝ පෙරහන සමඟ පෙන්වීමට ඉල්ලීම් නැත.</string>
     <string name="log_more_options">තවත් විකල්ප</string>
+    <string name="log_copy">පිටපත් කරන්න</string>
+    <string name="log_save">සුරකින්න</string>
+    <string name="log_copied">ලැයිස්තුව පසුරු පුවරුවට පිටපත් කරන ලදී.</string>
 </resources>

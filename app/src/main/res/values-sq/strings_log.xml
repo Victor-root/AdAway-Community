@@ -24,4 +24,7 @@
     <string name="log_blocked_shown">Kërkesat e bllokuara u shfaqën</string>
     <string name="log_no_match">Asnjë kërkesë për t’u shfaqur me këtë kërkim ose filtër.</string>
     <string name="log_more_options">Më shumë opsione</string>
+    <string name="log_copy">Kopjo</string>
+    <string name="log_save">Ruaj</string>
+    <string name="log_copied">Lista u kopjua në kujtesën e fragmenteve.</string>
 </resources>

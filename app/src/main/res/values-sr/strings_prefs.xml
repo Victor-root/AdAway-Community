@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">Бележи дијагностички дневник</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">Укључите пре него што поновите проблем, а затим га извезите испод. Може благо успорити старије уређаје. Бележе се само технички VPN догађаји, никада историја прегледања ни лични подаци.</string>
     <string name="pref_vpn_diagnostic_log">Дијагностички дневник</string>
-    <string name="pref_vpn_diagnostic_log_description">Прегледајте, копирајте или поделите недавне грешке и VPN догађаје. Корисно при пријави проблема.</string>
+    <string name="pref_vpn_diagnostic_log_description">Прегледајте, копирајте, поделите или сачувајте недавне грешке и VPN догађаје. Корисно при пријави проблема.</string>
     <string name="pref_vpn_diagnostic_log_empty">Још ниједан догађај није забележен. Укључите „Бележи дијагностички дневник“ изнад, а затим покушајте да поновите проблем.</string>
     <string name="pref_vpn_diagnostic_log_share">Подели</string>
     <string name="pref_vpn_diagnostic_log_share_title">Подели дијагностички дневник</string>
     <string name="pref_vpn_diagnostic_log_copy">Копирај</string>
     <string name="pref_vpn_diagnostic_log_copied">Дијагностички дневник је копиран у привремену меморију.</string>
+    <string name="pref_vpn_diagnostic_log_save">Сачувај</string>
+    <string name="file_saved">Датотека је сачувана у „%s“.</string>
+    <string name="file_save_failed">Датотеку „%s“ није могуће сачувати.</string>
     <string name="pref_vpn_diagnostic_log_clear">Обриши дијагностички дневник</string>
     <string name="pref_vpn_diagnostic_log_clear_description">Брише забележене догађаје. Урадите то пре понављања проблема да бисте добили чист запис.</string>
     <string name="pref_vpn_diagnostic_log_cleared">Дијагностички дневник је обрисан.</string>

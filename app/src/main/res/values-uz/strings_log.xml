@@ -24,4 +24,7 @@
     <string name="log_blocked_shown">Bloklangan soʻrovlar koʻrsatildi</string>
     <string name="log_no_match">Ushbu qidiruv yoki filtr boʻyicha koʻrsatish uchun soʻrov yoʻq.</string>
     <string name="log_more_options">Boshqa parametrlar</string>
+    <string name="log_copy">Nusxalash</string>
+    <string name="log_save">Saqlash</string>
+    <string name="log_copied">Roʻyxat almashish buferiga nusxalandi.</string>
 </resources>

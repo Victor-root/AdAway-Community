@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">ថតកំណត់ហេតុវិនិច្ឆ័យ</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">សូមបើកមុនពេលធ្វើឱ្យបញ្ហាកើតឡើងម្តងទៀត រួចនាំចេញវានៅខាងក្រោម។ អាចធ្វើឱ្យឧបករណ៍ចាស់ៗយឺតបន្តិច។ ថតតែព្រឹត្តិការណ៍បច្ចេកទេសរបស់ VPN ប៉ុណ្ណោះ គ្មានប្រវត្តិរុករក ឬទិន្នន័យផ្ទាល់ខ្លួនឡើយ។</string>
     <string name="pref_vpn_diagnostic_log">កំណត់ហេតុវិនិច្ឆ័យ</string>
-    <string name="pref_vpn_diagnostic_log_description">មើល ចម្លង ឬចែករំលែកកំហុស និងព្រឹត្តិការណ៍ VPN ថ្មីៗ។ មានប្រយោជន៍នៅពេលរាយការណ៍បញ្ហា។</string>
+    <string name="pref_vpn_diagnostic_log_description">មើល ចម្លង ចែករំលែក ឬរក្សាទុកកំហុស និងព្រឹត្តិការណ៍ VPN ថ្មីៗ។ មានប្រយោជន៍នៅពេលរាយការណ៍បញ្ហា។</string>
     <string name="pref_vpn_diagnostic_log_empty">មិនទាន់មានព្រឹត្តិការណ៍ណាត្រូវបានថតទេ។ សូមបើក «ថតកំណត់ហេតុវិនិច្ឆ័យ» នៅខាងលើ រួចព្យាយាមធ្វើឱ្យបញ្ហាកើតឡើងម្តងទៀត។</string>
     <string name="pref_vpn_diagnostic_log_share">ចែករំលែក</string>
     <string name="pref_vpn_diagnostic_log_share_title">ចែករំលែកកំណត់ហេតុវិនិច្ឆ័យ</string>
     <string name="pref_vpn_diagnostic_log_copy">ចម្លង</string>
     <string name="pref_vpn_diagnostic_log_copied">បានចម្លងកំណត់ហេតុវិនិច្ឆ័យទៅក្តារតម្បៀតខ្ទាស់។</string>
+    <string name="pref_vpn_diagnostic_log_save">រក្សាទុក</string>
+    <string name="file_saved">បានរក្សាទុកឯកសារទៅកាន់ «%s» ហើយ។</string>
+    <string name="file_save_failed">មិនអាចរក្សាទុកឯកសារ «%s» បានទេ។</string>
     <string name="pref_vpn_diagnostic_log_clear">សម្អាតកំណត់ហេតុវិនិច្ឆ័យ</string>
     <string name="pref_vpn_diagnostic_log_clear_description">លុបព្រឹត្តិការណ៍ដែលបានថត។ សូមធ្វើបែបនេះមុនពេលធ្វើឱ្យបញ្ហាកើតឡើងម្តងទៀត ដើម្បីទទួលបានកំណត់ហេតុស្អាត។</string>
     <string name="pref_vpn_diagnostic_log_cleared">បានសម្អាតកំណត់ហេតុវិនិច្ឆ័យ។</string>

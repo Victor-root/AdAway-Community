@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">הקלטת יומן אבחון</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">הפעל לפני שחזור הבעיה, ואז ייצא את היומן בהמשך. עלול להאט מעט מכשירים ישנים. נרשמים רק אירועי VPN טכניים, לעולם לא היסטוריית גלישה או נתונים אישיים.</string>
     <string name="pref_vpn_diagnostic_log">יומן אבחון</string>
-    <string name="pref_vpn_diagnostic_log_description">הצגה, העתקה או שיתוף של השגיאות ואירועי ה-VPN האחרונים. שימושי בעת דיווח על בעיה.</string>
+    <string name="pref_vpn_diagnostic_log_description">הצגה, העתקה, שיתוף או שמירה של השגיאות ואירועי ה-VPN האחרונים. שימושי בעת דיווח על בעיה.</string>
     <string name="pref_vpn_diagnostic_log_empty">עדיין לא נרשמו אירועים. הפעל את \"הקלטת יומן אבחון\" למעלה ונסה לשחזר את הבעיה.</string>
     <string name="pref_vpn_diagnostic_log_share">שיתוף</string>
     <string name="pref_vpn_diagnostic_log_share_title">שיתוף יומן אבחון</string>
     <string name="pref_vpn_diagnostic_log_copy">העתקה</string>
     <string name="pref_vpn_diagnostic_log_copied">יומן האבחון הועתק ללוח.</string>
+    <string name="pref_vpn_diagnostic_log_save">שמירה</string>
+    <string name="file_saved">הקובץ נשמר ב-\"%s\".</string>
+    <string name="file_save_failed">לא ניתן היה לשמור את הקובץ \"%s\".</string>
     <string name="pref_vpn_diagnostic_log_clear">ניקוי יומן אבחון</string>
     <string name="pref_vpn_diagnostic_log_clear_description">מחיקת האירועים שנרשמו. מומלץ לעשות זאת לפני שחזור הבעיה, כדי לקבל יומן נקי.</string>
     <string name="pref_vpn_diagnostic_log_cleared">יומן האבחון נוקה.</string>

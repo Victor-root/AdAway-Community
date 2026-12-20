@@ -24,4 +24,7 @@
     <string name="log_blocked_shown">Blokované požiadavky sú zobrazené</string>
     <string name="log_no_match">Pre toto vyhľadávanie alebo filter sa nezobrazuje žiadna požiadavka.</string>
     <string name="log_more_options">Ďalšie možnosti</string>
+    <string name="log_copy">Kopírovať</string>
+    <string name="log_save">Uložiť</string>
+    <string name="log_copied">Zoznam bol skopírovaný do schránky.</string>
 </resources>

@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">Вести журнал диагностики</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">Включите перед тем, как воспроизвести проблему, а затем экспортируйте журнал ниже. На старых устройствах может немного замедлять работу. Записываются только технические события VPN, но не история просмотров и не личные данные.</string>
     <string name="pref_vpn_diagnostic_log">Журнал диагностики</string>
-    <string name="pref_vpn_diagnostic_log_description">Просмотр, копирование и отправка последних ошибок и событий VPN. Пригодится, если вы сообщаете о проблеме.</string>
+    <string name="pref_vpn_diagnostic_log_description">Просмотр, копирование, отправка и сохранение последних ошибок и событий VPN. Пригодится, если вы сообщаете о проблеме.</string>
     <string name="pref_vpn_diagnostic_log_empty">Пока не записано ни одного события. Включите выше параметр «Вести журнал диагностики», а затем попробуйте воспроизвести проблему.</string>
     <string name="pref_vpn_diagnostic_log_share">Поделиться</string>
     <string name="pref_vpn_diagnostic_log_share_title">Поделиться журналом диагностики</string>
     <string name="pref_vpn_diagnostic_log_copy">Копировать</string>
     <string name="pref_vpn_diagnostic_log_copied">Журнал диагностики скопирован в буфер обмена.</string>
+    <string name="pref_vpn_diagnostic_log_save">Сохранить</string>
+    <string name="file_saved">Файл сохранён в «%s».</string>
+    <string name="file_save_failed">Не удалось сохранить файл «%s».</string>
     <string name="pref_vpn_diagnostic_log_clear">Очистить журнал диагностики</string>
     <string name="pref_vpn_diagnostic_log_clear_description">Удалить записанные события. Сделайте это перед тем, как воспроизвести проблему, чтобы получить чистую запись.</string>
     <string name="pref_vpn_diagnostic_log_cleared">Журнал диагностики очищен.</string>

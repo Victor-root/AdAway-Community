@@ -24,4 +24,7 @@
     <string name="log_blocked_shown">ব্লক করা অনুরোধ দেখানো হয়েছে</string>
     <string name="log_no_match">এই অনুসন্ধান বা ফিল্টারে দেখানোর মতো কোনো অনুরোধ নেই।</string>
     <string name="log_more_options">আরও বিকল্প</string>
+    <string name="log_copy">কপি করুন</string>
+    <string name="log_save">সেভ করুন</string>
+    <string name="log_copied">তালিকা ক্লিপবোর্ডে কপি করা হয়েছে।</string>
 </resources>

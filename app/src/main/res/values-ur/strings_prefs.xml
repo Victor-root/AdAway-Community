@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">تشخیصی لاگ ریکارڈ کریں</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">مسئلہ دوبارہ پیدا کرنے سے پہلے اسے آن کریں، پھر نیچے سے برآمد کریں۔ پرانے آلات کو قدرے سست کر سکتا ہے۔ صرف VPN کے تکنیکی واقعات ریکارڈ ہوتے ہیں، براؤزنگ کی تاریخ یا ذاتی ڈیٹا کبھی نہیں۔</string>
     <string name="pref_vpn_diagnostic_log">تشخیصی لاگ</string>
-    <string name="pref_vpn_diagnostic_log_description">حالیہ خرابیاں اور VPN کے واقعات دیکھیں، کاپی کریں یا شیئر کریں۔ مسئلے کی اطلاع دیتے وقت مفید ہے۔</string>
+    <string name="pref_vpn_diagnostic_log_description">حالیہ خرابیاں اور VPN کے واقعات دیکھیں، کاپی کریں، شیئر کریں یا محفوظ کریں۔ مسئلے کی اطلاع دیتے وقت مفید ہے۔</string>
     <string name="pref_vpn_diagnostic_log_empty">ابھی تک کوئی واقعہ ریکارڈ نہیں ہوا۔ اوپر “تشخیصی لاگ ریکارڈ کریں” آن کریں، پھر مسئلہ دوبارہ پیدا کرنے کی کوشش کریں۔</string>
     <string name="pref_vpn_diagnostic_log_share">شیئر کریں</string>
     <string name="pref_vpn_diagnostic_log_share_title">تشخیصی لاگ شیئر کریں</string>
     <string name="pref_vpn_diagnostic_log_copy">کاپی کریں</string>
     <string name="pref_vpn_diagnostic_log_copied">تشخیصی لاگ کلپ بورڈ پر کاپی ہو گیا۔</string>
+    <string name="pref_vpn_diagnostic_log_save">محفوظ کریں</string>
+    <string name="file_saved">فائل “%s” میں محفوظ ہو گئی۔</string>
+    <string name="file_save_failed">فائل “%s” محفوظ نہیں کی جا سکی۔</string>
     <string name="pref_vpn_diagnostic_log_clear">تشخیصی لاگ صاف کریں</string>
     <string name="pref_vpn_diagnostic_log_clear_description">ریکارڈ شدہ واقعات حذف کریں۔ صاف ٹریس حاصل کرنے کے لیے مسئلہ دوبارہ پیدا کرنے سے پہلے یہ کریں۔</string>
     <string name="pref_vpn_diagnostic_log_cleared">تشخیصی لاگ صاف ہو گیا۔</string>

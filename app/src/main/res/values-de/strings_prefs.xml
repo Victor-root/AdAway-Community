@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">Diagnoseprotokoll aufzeichnen</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">Schalte dies ein, bevor du ein Problem nachstellst, und exportiere das Protokoll dann weiter unten. Auf älteren Geräten kann es etwas langsamer werden. Es werden nur technische VPN-Ereignisse aufgezeichnet, niemals dein Browserverlauf oder persönliche Daten.</string>
     <string name="pref_vpn_diagnostic_log">Diagnoseprotokoll</string>
-    <string name="pref_vpn_diagnostic_log_description">Zeigt die letzten Fehler und VPN-Ereignisse an, die du kopieren oder teilen kannst. Hilfreich, wenn du ein Problem meldest.</string>
+    <string name="pref_vpn_diagnostic_log_description">Zeigt die letzten Fehler und VPN-Ereignisse an, die kopiert, geteilt oder gespeichert werden können. Hilfreich beim Melden eines Problems.</string>
     <string name="pref_vpn_diagnostic_log_empty">Es wurden noch keine Ereignisse aufgezeichnet. Aktiviere oben „Diagnoseprotokoll aufzeichnen“ und versuche dann, das Problem nachzustellen.</string>
     <string name="pref_vpn_diagnostic_log_share">Teilen</string>
     <string name="pref_vpn_diagnostic_log_share_title">Diagnoseprotokoll teilen</string>
     <string name="pref_vpn_diagnostic_log_copy">Kopieren</string>
     <string name="pref_vpn_diagnostic_log_copied">Diagnoseprotokoll in die Zwischenablage kopiert.</string>
+    <string name="pref_vpn_diagnostic_log_save">Speichern</string>
+    <string name="file_saved">Die Datei wurde in „%s“ gespeichert.</string>
+    <string name="file_save_failed">Die Datei „%s“ konnte nicht gespeichert werden.</string>
     <string name="pref_vpn_diagnostic_log_clear">Diagnoseprotokoll leeren</string>
     <string name="pref_vpn_diagnostic_log_clear_description">Löscht die aufgezeichneten Ereignisse. Tu das, bevor du ein Problem nachstellst, damit das Protokoll nur das Wesentliche enthält.</string>
     <string name="pref_vpn_diagnostic_log_cleared">Diagnoseprotokoll geleert.</string>

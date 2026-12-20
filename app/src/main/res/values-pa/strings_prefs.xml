@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">ਡਾਇਗਨੌਸਟਿਕ ਲੌਗ ਰਿਕਾਰਡ ਕਰੋ</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">ਸਮੱਸਿਆ ਨੂੰ ਦੁਹਰਾਉਣ ਤੋਂ ਪਹਿਲਾਂ ਇਸ ਨੂੰ ਚਾਲੂ ਕਰੋ, ਫਿਰ ਹੇਠਾਂ ਤੋਂ ਐਕਸਪੋਰਟ ਕਰੋ। ਪੁਰਾਣੇ ਡੀਵਾਈਸਾਂ ਨੂੰ ਥੋੜ੍ਹਾ ਹੌਲੀ ਕਰ ਸਕਦਾ ਹੈ। ਇਹ ਸਿਰਫ਼ VPN ਦੀਆਂ ਤਕਨੀਕੀ ਘਟਨਾਵਾਂ ਰਿਕਾਰਡ ਕਰਦਾ ਹੈ, ਕਦੇ ਵੀ ਬ੍ਰਾਊਜ਼ਿੰਗ ਇਤਿਹਾਸ ਜਾਂ ਨਿੱਜੀ ਡਾਟਾ ਨਹੀਂ।</string>
     <string name="pref_vpn_diagnostic_log">ਡਾਇਗਨੌਸਟਿਕ ਲੌਗ</string>
-    <string name="pref_vpn_diagnostic_log_description">ਹਾਲੀਆ ਗਲਤੀਆਂ ਅਤੇ VPN ਘਟਨਾਵਾਂ ਵੇਖੋ, ਕਾਪੀ ਕਰੋ ਜਾਂ ਸਾਂਝੀਆਂ ਕਰੋ। ਸਮੱਸਿਆ ਦੀ ਰਿਪੋਰਟ ਕਰਨ ਸਮੇਂ ਲਾਭਦਾਇਕ।</string>
+    <string name="pref_vpn_diagnostic_log_description">ਹਾਲੀਆ ਗਲਤੀਆਂ ਅਤੇ VPN ਘਟਨਾਵਾਂ ਵੇਖੋ, ਕਾਪੀ ਕਰੋ, ਸਾਂਝੀਆਂ ਕਰੋ ਜਾਂ ਸੇਵ ਕਰੋ। ਸਮੱਸਿਆ ਦੀ ਰਿਪੋਰਟ ਕਰਨ ਸਮੇਂ ਲਾਭਦਾਇਕ।</string>
     <string name="pref_vpn_diagnostic_log_empty">ਹਾਲੇ ਤੱਕ ਕੋਈ ਘਟਨਾ ਰਿਕਾਰਡ ਨਹੀਂ ਕੀਤੀ ਗਈ। ਉੱਪਰ “ਡਾਇਗਨੌਸਟਿਕ ਲੌਗ ਰਿਕਾਰਡ ਕਰੋ” ਨੂੰ ਚਾਲੂ ਕਰੋ, ਫਿਰ ਸਮੱਸਿਆ ਨੂੰ ਦੁਹਰਾਉਣ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰੋ।</string>
     <string name="pref_vpn_diagnostic_log_share">ਸਾਂਝਾ ਕਰੋ</string>
     <string name="pref_vpn_diagnostic_log_share_title">ਡਾਇਗਨੌਸਟਿਕ ਲੌਗ ਸਾਂਝਾ ਕਰੋ</string>
     <string name="pref_vpn_diagnostic_log_copy">ਕਾਪੀ ਕਰੋ</string>
     <string name="pref_vpn_diagnostic_log_copied">ਡਾਇਗਨੌਸਟਿਕ ਲੌਗ ਕਲਿੱਪਬੋਰਡ ਉੱਤੇ ਕਾਪੀ ਕਰ ਲਿਆ ਗਿਆ।</string>
+    <string name="pref_vpn_diagnostic_log_save">ਸੇਵ ਕਰੋ</string>
+    <string name="file_saved">ਫ਼ਾਈਲ “%s” ਵਿੱਚ ਸੇਵ ਹੋ ਗਈ।</string>
+    <string name="file_save_failed">ਫ਼ਾਈਲ “%s” ਸੇਵ ਨਹੀਂ ਕੀਤੀ ਜਾ ਸਕੀ।</string>
     <string name="pref_vpn_diagnostic_log_clear">ਡਾਇਗਨੌਸਟਿਕ ਲੌਗ ਸਾਫ਼ ਕਰੋ</string>
     <string name="pref_vpn_diagnostic_log_clear_description">ਰਿਕਾਰਡ ਕੀਤੀਆਂ ਘਟਨਾਵਾਂ ਮਿਟਾਓ। ਸਾਫ਼ ਟ੍ਰੇਸ ਲੈਣ ਲਈ ਸਮੱਸਿਆ ਨੂੰ ਦੁਹਰਾਉਣ ਤੋਂ ਪਹਿਲਾਂ ਇਹ ਕਰੋ।</string>
     <string name="pref_vpn_diagnostic_log_cleared">ਡਾਇਗਨੌਸਟਿਕ ਲੌਗ ਸਾਫ਼ ਕਰ ਦਿੱਤਾ ਗਿਆ।</string>

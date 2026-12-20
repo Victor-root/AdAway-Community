@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">Diagnostika jurnalini yozib borish</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">Muammoni takrorlashdan oldin yoqing, soʻng quyida eksport qiling. Eski qurilmalarni biroz sekinlashtirishi mumkin. Faqat VPNning texnik hodisalari yoziladi, koʻrish tarixi yoki shaxsiy maʼlumotlar hech qachon yozilmaydi.</string>
     <string name="pref_vpn_diagnostic_log">Diagnostika jurnali</string>
-    <string name="pref_vpn_diagnostic_log_description">Soʻnggi xatolar va VPN hodisalarini koʻring, nusxalang yoki ulashing. Muammo haqida xabar berganda foydali.</string>
+    <string name="pref_vpn_diagnostic_log_description">Soʻnggi xatolar va VPN hodisalarini koʻring, nusxalang, ulashing yoki saqlang. Muammo haqida xabar berganda foydali.</string>
     <string name="pref_vpn_diagnostic_log_empty">Hali birorta hodisa yozib olinmagan. Yuqoridagi «Diagnostika jurnalini yozib borish» funksiyasini yoqing, soʻng muammoni takrorlab koʻring.</string>
     <string name="pref_vpn_diagnostic_log_share">Ulashish</string>
     <string name="pref_vpn_diagnostic_log_share_title">Diagnostika jurnalini ulashish</string>
     <string name="pref_vpn_diagnostic_log_copy">Nusxalash</string>
     <string name="pref_vpn_diagnostic_log_copied">Diagnostika jurnali almashish buferiga nusxalandi.</string>
+    <string name="pref_vpn_diagnostic_log_save">Saqlash</string>
+    <string name="file_saved">Fayl «%s» manziliga saqlandi.</string>
+    <string name="file_save_failed">«%s» faylini saqlab boʻlmadi.</string>
     <string name="pref_vpn_diagnostic_log_clear">Diagnostika jurnalini tozalash</string>
     <string name="pref_vpn_diagnostic_log_clear_description">Yozib olingan hodisalarni oʻchiradi. Toza yozuv olish uchun muammoni takrorlashdan oldin buni bajaring.</string>
     <string name="pref_vpn_diagnostic_log_cleared">Diagnostika jurnali tozalandi.</string>

@@ -24,4 +24,7 @@
     <string name="log_blocked_shown">Zablokowane zapytania widoczne</string>
     <string name="log_no_match">Brak zapytań do wyświetlenia dla tego wyszukiwania lub filtra.</string>
     <string name="log_more_options">Więcej opcji</string>
+    <string name="log_copy">Kopiuj listę</string>
+    <string name="log_save">Zapisz listę</string>
+    <string name="log_copied">Skopiowano listę do schowka.</string>
 </resources>

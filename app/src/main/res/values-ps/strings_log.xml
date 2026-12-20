@@ -24,4 +24,7 @@
     <string name="log_blocked_shown">بندې شوې غوښتنې ښکاره شوې</string>
     <string name="log_no_match">د دې لټون یا فلټر سره د ښودلو لپاره هیڅ غوښتنه نشته.</string>
     <string name="log_more_options">نور اختیارونه</string>
+    <string name="log_copy">کاپي</string>
+    <string name="log_save">خوندي کول</string>
+    <string name="log_copied">د ډومینونو لیست کلیپبورډ ته کاپي شو.</string>
 </resources>

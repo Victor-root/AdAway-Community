@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">Tomara teşhîsê çêbike</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">Berî ku pirsgirêkê dubare bikî vê çalak bike, paşê li jêr hinarde bike. Dibe ku amûrên kevn hinekî hêdî bike. Tenê bûyerên teknîkî yên VPN tomar dike, qet dîroka gerê an daneyên kesane tomar nake.</string>
     <string name="pref_vpn_diagnostic_log">Tomara teşhîsê</string>
-    <string name="pref_vpn_diagnostic_log_description">Çewtî û bûyerên VPN yên dawî bibîne, kopî bike an parve bike. Dema pirsgirêkekê radigihînî bikêr e.</string>
+    <string name="pref_vpn_diagnostic_log_description">Çewtî û bûyerên VPN yên dawî dîtin, kopîkirin, parvekirin an tomarkirin. Ji bo ragihandina pirsgirêkekê bikêr e.</string>
     <string name="pref_vpn_diagnostic_log_empty">Hê tu bûyer nehatine tomarkirin. «Tomara teşhîsê çêbike» ya li jor çalak bike, paşê hewl bide pirsgirêkê dubare bikî.</string>
     <string name="pref_vpn_diagnostic_log_share">Parve bike</string>
     <string name="pref_vpn_diagnostic_log_share_title">Tomara teşhîsê parve bike</string>
     <string name="pref_vpn_diagnostic_log_copy">Kopî bike</string>
     <string name="pref_vpn_diagnostic_log_copied">Tomara teşhîsê li panoyê hate kopîkirin.</string>
+    <string name="pref_vpn_diagnostic_log_save">Tomar bike</string>
+    <string name="file_saved">Pel li «%s» hate tomarkirin.</string>
+    <string name="file_save_failed">Pela «%s» nehat tomarkirin.</string>
     <string name="pref_vpn_diagnostic_log_clear">Tomara teşhîsê paqij bike</string>
     <string name="pref_vpn_diagnostic_log_clear_description">Bûyerên tomarkirî jê bibe. Berî ku pirsgirêkê dubare bikî vê bike da ku şopeke paqij bistînî.</string>
     <string name="pref_vpn_diagnostic_log_cleared">Tomara teşhîsê hate paqijkirin.</string>

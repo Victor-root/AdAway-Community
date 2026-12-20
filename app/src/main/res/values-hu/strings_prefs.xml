@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">Diagnosztikai napló rögzítése</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">Kapcsolja be a hiba előidézése előtt, majd exportálja lent. Régebbi eszközökön kissé lassíthat. Csak technikai VPN-eseményeket rögzít, soha nem a böngészési előzményeket vagy személyes adatokat.</string>
     <string name="pref_vpn_diagnostic_log">Diagnosztikai napló</string>
-    <string name="pref_vpn_diagnostic_log_description">A legutóbbi hibák és VPN-események megtekintése, másolása vagy megosztása. Hasznos hibajelentéshez.</string>
+    <string name="pref_vpn_diagnostic_log_description">A legutóbbi hibák és VPN-események megtekintése, másolása, megosztása vagy mentése. Hasznos hibajelentéshez.</string>
     <string name="pref_vpn_diagnostic_log_empty">Még egy esemény sem került rögzítésre. Kapcsolja be fent a „Diagnosztikai napló rögzítése” beállítást, majd próbálja meg előidézni a hibát.</string>
     <string name="pref_vpn_diagnostic_log_share">Megosztás</string>
     <string name="pref_vpn_diagnostic_log_share_title">Diagnosztikai napló megosztása</string>
     <string name="pref_vpn_diagnostic_log_copy">Másolás</string>
     <string name="pref_vpn_diagnostic_log_copied">A diagnosztikai napló a vágólapra másolva.</string>
+    <string name="pref_vpn_diagnostic_log_save">Mentés</string>
+    <string name="file_saved">A fájl elmentve ide: „%s”.</string>
+    <string name="file_save_failed">A(z) „%s” fájl mentése nem sikerült.</string>
     <string name="pref_vpn_diagnostic_log_clear">Diagnosztikai napló törlése</string>
     <string name="pref_vpn_diagnostic_log_clear_description">A rögzített események törlése. Tegye meg a hiba előidézése előtt, hogy tiszta naplót kapjon.</string>
     <string name="pref_vpn_diagnostic_log_cleared">A diagnosztikai napló törölve.</string>

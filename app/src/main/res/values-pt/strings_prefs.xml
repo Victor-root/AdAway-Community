@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">Gravar registo de diagnóstico</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">Ative esta opção antes de reproduzir um problema e exporte depois o registo mais abaixo. Pode abrandar ligeiramente os dispositivos mais antigos. Regista apenas eventos técnicos da VPN, nunca o histórico de navegação nem dados pessoais.</string>
     <string name="pref_vpn_diagnostic_log">Registo de diagnóstico</string>
-    <string name="pref_vpn_diagnostic_log_description">Ver, copiar ou partilhar os erros e os eventos recentes da VPN. Útil para comunicar um problema.</string>
+    <string name="pref_vpn_diagnostic_log_description">Ver, copiar, partilhar ou guardar os erros e os eventos recentes da VPN. Útil para comunicar um problema.</string>
     <string name="pref_vpn_diagnostic_log_empty">Ainda não foi registado nenhum evento. Ative a opção «Gravar registo de diagnóstico» acima e tente reproduzir o problema.</string>
     <string name="pref_vpn_diagnostic_log_share">Partilhar</string>
     <string name="pref_vpn_diagnostic_log_share_title">Partilhar registo de diagnóstico</string>
     <string name="pref_vpn_diagnostic_log_copy">Copiar</string>
     <string name="pref_vpn_diagnostic_log_copied">Registo de diagnóstico copiado para a área de transferência.</string>
+    <string name="pref_vpn_diagnostic_log_save">Guardar</string>
+    <string name="file_saved">O ficheiro foi guardado em «%s».</string>
+    <string name="file_save_failed">Não foi possível guardar o ficheiro «%s».</string>
     <string name="pref_vpn_diagnostic_log_clear">Limpar registo de diagnóstico</string>
     <string name="pref_vpn_diagnostic_log_clear_description">Eliminar os eventos registados. Faça-o antes de reproduzir um problema para obter um registo limpo.</string>
     <string name="pref_vpn_diagnostic_log_cleared">Registo de diagnóstico limpo.</string>

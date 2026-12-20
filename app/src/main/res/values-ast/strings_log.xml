@@ -24,4 +24,7 @@
     <string name="log_blocked_shown">Solicitúes bloquiaes amosaes</string>
     <string name="log_no_match">Nun hai nenguna solicitú que amosar con esta gueta o esti filtru.</string>
     <string name="log_more_options">Más opciones</string>
+    <string name="log_copy">Copiar</string>
+    <string name="log_save">Guardar</string>
+    <string name="log_copied">Copióse la llista nel cartafueyu.</string>
 </resources>

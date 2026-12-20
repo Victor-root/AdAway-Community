@@ -24,4 +24,7 @@
     <string name="log_blocked_shown">درخواست‌های مسدودشده نمایش داده شد</string>
     <string name="log_no_match">با این جستجو یا فیلتر، درخواستی برای نمایش وجود ندارد.</string>
     <string name="log_more_options">گزینه‌های بیشتر</string>
+    <string name="log_copy">کپی</string>
+    <string name="log_save">ذخیره</string>
+    <string name="log_copied">فهرست در کلیپ‌بورد کپی شد.</string>
 </resources>

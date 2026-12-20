@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">Tanılama günlüğünü kaydet</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">Bir sorunu yeniden oluşturmadan önce açın, ardından aşağıdan dışa aktarın. Eski cihazları biraz yavaşlatabilir. Yalnızca teknik VPN olaylarını kaydeder; gezinti geçmişini veya kişisel verileri asla kaydetmez.</string>
     <string name="pref_vpn_diagnostic_log">Tanılama günlüğü</string>
-    <string name="pref_vpn_diagnostic_log_description">Son hataları ve VPN olaylarını görüntüleyin, kopyalayın veya paylaşın. Bir sorun bildirirken işe yarar.</string>
+    <string name="pref_vpn_diagnostic_log_description">Son hataları ve VPN olaylarını görüntüleyin, kopyalayın, paylaşın veya kaydedin. Bir sorun bildirirken işe yarar.</string>
     <string name="pref_vpn_diagnostic_log_empty">Henüz hiçbir olay kaydedilmedi. Yukarıdaki “Tanılama günlüğünü kaydet” seçeneğini açın, ardından sorunu yeniden oluşturmayı deneyin.</string>
     <string name="pref_vpn_diagnostic_log_share">Paylaş</string>
     <string name="pref_vpn_diagnostic_log_share_title">Tanılama günlüğünü paylaş</string>
     <string name="pref_vpn_diagnostic_log_copy">Kopyala</string>
     <string name="pref_vpn_diagnostic_log_copied">Tanılama günlüğü panoya kopyalandı.</string>
+    <string name="pref_vpn_diagnostic_log_save">Kaydet</string>
+    <string name="file_saved">Dosya “%s” konumuna kaydedildi.</string>
+    <string name="file_save_failed">“%s” dosyası kaydedilemedi.</string>
     <string name="pref_vpn_diagnostic_log_clear">Tanılama günlüğünü temizle</string>
     <string name="pref_vpn_diagnostic_log_clear_description">Kaydedilen olayları siler. Temiz bir kayıt almak için sorunu yeniden oluşturmadan önce bunu yapın.</string>
     <string name="pref_vpn_diagnostic_log_cleared">Tanılama günlüğü temizlendi.</string>

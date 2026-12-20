@@ -24,4 +24,7 @@
     <string name="log_blocked_shown">Blokkolt kérések megjelenítve</string>
     <string name="log_no_match">Ezzel a kereséssel vagy szűrővel nincs megjeleníthető kérés.</string>
     <string name="log_more_options">További lehetőségek</string>
+    <string name="log_copy">Lista másolása</string>
+    <string name="log_save">Lista mentése</string>
+    <string name="log_copied">A lista a vágólapra másolva.</string>
 </resources>

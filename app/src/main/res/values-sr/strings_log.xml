@@ -24,4 +24,7 @@
     <string name="log_blocked_shown">Блокирани захтеви су приказани</string>
     <string name="log_no_match">Нема захтева за приказ уз ову претрагу или филтер.</string>
     <string name="log_more_options">Више опција</string>
+    <string name="log_copy">Копирај</string>
+    <string name="log_save">Сачувај</string>
+    <string name="log_copied">Листа је копирана у привремену меморију.</string>
 </resources>

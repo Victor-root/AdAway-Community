@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">Registrer diagnoselogg</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">Slå på dette før du gjenskaper et problem, og eksporter loggen nedenfor. Kan gjøre eldre enheter litt tregere. Registrerer bare tekniske VPN-hendelser, aldri nettleserhistorikk eller personopplysninger.</string>
     <string name="pref_vpn_diagnostic_log">Diagnoselogg</string>
-    <string name="pref_vpn_diagnostic_log_description">Se, kopier eller del de siste feilene og VPN-hendelsene. Nyttig når du melder fra om et problem.</string>
+    <string name="pref_vpn_diagnostic_log_description">Se, kopiere, dele eller lagre de siste feilene og VPN-hendelsene. Nyttig ved rapportering av et problem.</string>
     <string name="pref_vpn_diagnostic_log_empty">Ingen hendelser er registrert ennå. Slå på «Registrer diagnoselogg» ovenfor, og prøv deretter å gjenskape problemet.</string>
     <string name="pref_vpn_diagnostic_log_share">Del</string>
     <string name="pref_vpn_diagnostic_log_share_title">Del diagnoselogg</string>
     <string name="pref_vpn_diagnostic_log_copy">Kopier</string>
     <string name="pref_vpn_diagnostic_log_copied">Diagnoseloggen er kopiert til utklippstavlen.</string>
+    <string name="pref_vpn_diagnostic_log_save">Lagre</string>
+    <string name="file_saved">Filen ble lagret i «%s».</string>
+    <string name="file_save_failed">Filen «%s» kunne ikke lagres.</string>
     <string name="pref_vpn_diagnostic_log_clear">Tøm diagnoselogg</string>
     <string name="pref_vpn_diagnostic_log_clear_description">Slett de registrerte hendelsene. Gjør dette før du gjenskaper et problem, så får du en ren logg.</string>
     <string name="pref_vpn_diagnostic_log_cleared">Diagnoseloggen er tømt.</string>

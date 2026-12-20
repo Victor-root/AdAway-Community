@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">Grabar registro de diagnóstico</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">Actívalo antes de reproducir un problema y luego expórtalo más abajo. Puede ralentizar un poco los dispositivos más antiguos. Solo registra eventos técnicos de la VPN, nunca tu historial de navegación ni datos personales.</string>
     <string name="pref_vpn_diagnostic_log">Registro de diagnóstico</string>
-    <string name="pref_vpn_diagnostic_log_description">Consulta, copia o comparte los errores y eventos recientes de la VPN. Es útil al reportar un problema.</string>
+    <string name="pref_vpn_diagnostic_log_description">Consulte, copie, comparta o guarde los errores y eventos recientes de la VPN. Es útil al reportar un problema.</string>
     <string name="pref_vpn_diagnostic_log_empty">Aún no se ha registrado ningún evento. Activa “Grabar registro de diagnóstico” arriba y luego intenta reproducir el problema.</string>
     <string name="pref_vpn_diagnostic_log_share">Compartir</string>
     <string name="pref_vpn_diagnostic_log_share_title">Compartir registro de diagnóstico</string>
     <string name="pref_vpn_diagnostic_log_copy">Copiar</string>
     <string name="pref_vpn_diagnostic_log_copied">Registro de diagnóstico copiado al portapapeles.</string>
+    <string name="pref_vpn_diagnostic_log_save">Guardar</string>
+    <string name="file_saved">Se guardó el archivo en “%s”.</string>
+    <string name="file_save_failed">No se pudo guardar el archivo “%s”.</string>
     <string name="pref_vpn_diagnostic_log_clear">Borrar registro de diagnóstico</string>
     <string name="pref_vpn_diagnostic_log_clear_description">Elimina los eventos registrados. Hazlo antes de reproducir un problema para obtener un registro limpio.</string>
     <string name="pref_vpn_diagnostic_log_cleared">Registro de diagnóstico borrado.</string>

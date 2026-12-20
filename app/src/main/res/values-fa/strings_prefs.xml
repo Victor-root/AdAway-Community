@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">ثبت گزارش عیب‌یابی</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">پیش از تکرار یک مشکل آن را روشن کنید، سپس گزارش را در بخش زیر ارسال کنید. ممکن است دستگاه‌های قدیمی را کمی کند کند. فقط رویدادهای فنی VPN ثبت می‌شود، نه تاریخچه گشت‌وگذار و نه داده‌های شخصی.</string>
     <string name="pref_vpn_diagnostic_log">گزارش عیب‌یابی</string>
-    <string name="pref_vpn_diagnostic_log_description">خطاها و رویدادهای اخیر VPN را مشاهده، کپی یا ارسال کنید. هنگام گزارش یک مشکل مفید است.</string>
+    <string name="pref_vpn_diagnostic_log_description">خطاها و رویدادهای اخیر VPN را مشاهده، کپی، ارسال یا ذخیره کنید. هنگام گزارش یک مشکل مفید است.</string>
     <string name="pref_vpn_diagnostic_log_empty">هنوز رویدادی ثبت نشده است. گزینه «ثبت گزارش عیب‌یابی» را در بالا روشن کنید، سپس مشکل را دوباره ایجاد کنید.</string>
     <string name="pref_vpn_diagnostic_log_share">اشتراک‌گذاری</string>
     <string name="pref_vpn_diagnostic_log_share_title">اشتراک‌گذاری گزارش عیب‌یابی</string>
     <string name="pref_vpn_diagnostic_log_copy">کپی</string>
     <string name="pref_vpn_diagnostic_log_copied">گزارش عیب‌یابی در کلیپ‌بورد کپی شد.</string>
+    <string name="pref_vpn_diagnostic_log_save">ذخیره</string>
+    <string name="file_saved">فایل در «%s» ذخیره شد.</string>
+    <string name="file_save_failed">ذخیره فایل «%s» ممکن نبود.</string>
     <string name="pref_vpn_diagnostic_log_clear">پاک کردن گزارش عیب‌یابی</string>
     <string name="pref_vpn_diagnostic_log_clear_description">رویدادهای ثبت‌شده را حذف می‌کند. پیش از تکرار یک مشکل این کار را انجام دهید تا گزارشی تمیز داشته باشید.</string>
     <string name="pref_vpn_diagnostic_log_cleared">گزارش عیب‌یابی پاک شد.</string>

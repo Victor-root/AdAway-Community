@@ -24,4 +24,7 @@
     <string name="log_blocked_shown">Engellenen istekler gösteriliyor</string>
     <string name="log_no_match">Bu arama veya filtreyle gösterilecek istek yok.</string>
     <string name="log_more_options">Diğer seçenekler</string>
+    <string name="log_copy">Kopyala</string>
+    <string name="log_save">Kaydet</string>
+    <string name="log_copied">Liste panoya kopyalandı.</string>
 </resources>

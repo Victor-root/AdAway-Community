@@ -24,4 +24,7 @@
     <string name="log_blocked_shown">Permintaan yang disekat ditunjukkan</string>
     <string name="log_no_match">Tiada permintaan untuk dipaparkan dengan carian atau penapis ini.</string>
     <string name="log_more_options">Lagi pilihan</string>
+    <string name="log_copy">Salin senarai</string>
+    <string name="log_save">Simpan senarai</string>
+    <string name="log_copied">Senarai disalin ke papan keratan.</string>
 </resources>

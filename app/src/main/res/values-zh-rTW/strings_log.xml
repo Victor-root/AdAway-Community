@@ -24,4 +24,7 @@
     <string name="log_blocked_shown">已顯示遭封鎖的要求</string>
     <string name="log_no_match">此搜尋或篩選條件下沒有可顯示的要求。</string>
     <string name="log_more_options">更多選項</string>
+    <string name="log_copy">複製</string>
+    <string name="log_save">儲存</string>
+    <string name="log_copied">清單已複製到剪貼簿。</string>
 </resources>

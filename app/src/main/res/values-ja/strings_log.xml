@@ -24,4 +24,7 @@
     <string name="log_blocked_shown">ブロックされたリクエストを表示しました</string>
     <string name="log_no_match">この検索またはフィルターで表示できるリクエストはありません。</string>
     <string name="log_more_options">その他のオプション</string>
+    <string name="log_copy">リストをコピー</string>
+    <string name="log_save">リストを保存</string>
+    <string name="log_copied">リストをクリップボードにコピーしました。</string>
 </resources>

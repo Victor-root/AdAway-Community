@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">د تشخیصي یادښت ثبتول</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">د ستونزې له بیا رامنځته کولو مخکې یې چالان کړئ، بیا یې لاندې صادر کړئ. په زړو وسایلو کې ښایي لږ ورو کار وکړي. یوازې تخنیکي VPN پېښې ثبتوي، هېڅکله د کتنې تاریخچه یا شخصي معلومات نه.</string>
     <string name="pref_vpn_diagnostic_log">تشخیصي یادښت</string>
-    <string name="pref_vpn_diagnostic_log_description">وروستۍ تېروتنې او VPN پېښې وګورئ، کاپي یا شریکې کړئ. د ستونزې د راپور ورکولو پر مهال ګټور دی.</string>
+    <string name="pref_vpn_diagnostic_log_description">وروستۍ تېروتنې او VPN پېښې وګورئ، کاپي، شریکې یا خوندي کړئ. د ستونزې د راپور ورکولو پر مهال ګټور دی.</string>
     <string name="pref_vpn_diagnostic_log_empty">تر اوسه هېڅ پېښه نه ده ثبت شوې. پورته «د تشخیصي یادښت ثبتول» چالان کړئ، بیا هڅه وکړئ ستونزه بیا رامنځته کړئ.</string>
     <string name="pref_vpn_diagnostic_log_share">شریکول</string>
     <string name="pref_vpn_diagnostic_log_share_title">تشخیصي یادښت شریکول</string>
     <string name="pref_vpn_diagnostic_log_copy">کاپي کول</string>
     <string name="pref_vpn_diagnostic_log_copied">تشخیصي یادښت کلیپبورډ ته کاپي شو.</string>
+    <string name="pref_vpn_diagnostic_log_save">خوندي کول</string>
+    <string name="file_saved">فایل په «%s» کې خوندي شو.</string>
+    <string name="file_save_failed">فایل «%s» خوندي نشو.</string>
     <string name="pref_vpn_diagnostic_log_clear">د تشخیصي یادښت پاکول</string>
     <string name="pref_vpn_diagnostic_log_clear_description">ثبت شوې پېښې ړنګې کړئ. دا د ستونزې له بیا رامنځته کولو مخکې وکړئ ترڅو پاک اثر ترلاسه شي.</string>
     <string name="pref_vpn_diagnostic_log_cleared">تشخیصي یادښت پاک شو.</string>

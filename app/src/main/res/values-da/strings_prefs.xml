@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">Optag diagnoselog</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">Slå til, før du genskaber et problem, og eksportér derefter loggen herunder. Kan gøre ældre enheder en smule langsommere. Der optages kun tekniske VPN-hændelser, aldrig browserhistorik eller personlige data.</string>
     <string name="pref_vpn_diagnostic_log">Diagnoselog</string>
-    <string name="pref_vpn_diagnostic_log_description">Se, kopiér eller del de seneste fejl og VPN-hændelser. Nyttigt, når du melder et problem.</string>
+    <string name="pref_vpn_diagnostic_log_description">Se, kopiér, del eller gem de seneste fejl og VPN-hændelser. Nyttigt ved indberetning af et problem.</string>
     <string name="pref_vpn_diagnostic_log_empty">Der er endnu ikke optaget nogen hændelser. Slå »Optag diagnoselog« til ovenfor, og prøv derefter at genskabe problemet.</string>
     <string name="pref_vpn_diagnostic_log_share">Del</string>
     <string name="pref_vpn_diagnostic_log_share_title">Del diagnoselog</string>
     <string name="pref_vpn_diagnostic_log_copy">Kopiér</string>
     <string name="pref_vpn_diagnostic_log_copied">Diagnoseloggen er kopieret til udklipsholderen.</string>
+    <string name="pref_vpn_diagnostic_log_save">Gem</string>
+    <string name="file_saved">Filen blev gemt i »%s«.</string>
+    <string name="file_save_failed">Filen »%s« kunne ikke gemmes.</string>
     <string name="pref_vpn_diagnostic_log_clear">Ryd diagnoselog</string>
     <string name="pref_vpn_diagnostic_log_clear_description">Slet de optagne hændelser. Gør det, før du genskaber et problem, så du får en ren log.</string>
     <string name="pref_vpn_diagnostic_log_cleared">Diagnoseloggen er ryddet.</string>

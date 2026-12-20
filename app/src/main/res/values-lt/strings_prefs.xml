@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">Įrašyti diagnostikos žurnalą</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">Įjunkite prieš atkartodami problemą, tada eksportuokite žurnalą žemiau. Gali šiek tiek sulėtinti senesnius įrenginius. Įrašomi tik techniniai VPN įvykiai, niekada naršymo istorija ar asmens duomenys.</string>
     <string name="pref_vpn_diagnostic_log">Diagnostikos žurnalas</string>
-    <string name="pref_vpn_diagnostic_log_description">Peržiūrėkite, nukopijuokite arba bendrinkite naujausias klaidas ir VPN įvykius. Naudinga pranešant apie problemą.</string>
+    <string name="pref_vpn_diagnostic_log_description">Peržiūrėkite, nukopijuokite, bendrinkite arba išsaugokite naujausias klaidas ir VPN įvykius. Naudinga pranešant apie problemą.</string>
     <string name="pref_vpn_diagnostic_log_empty">Dar neįrašytas nė vienas įvykis. Aukščiau įjunkite „Įrašyti diagnostikos žurnalą“, tada pabandykite atkartoti problemą.</string>
     <string name="pref_vpn_diagnostic_log_share">Bendrinti</string>
     <string name="pref_vpn_diagnostic_log_share_title">Bendrinti diagnostikos žurnalą</string>
     <string name="pref_vpn_diagnostic_log_copy">Kopijuoti</string>
     <string name="pref_vpn_diagnostic_log_copied">Diagnostikos žurnalas nukopijuotas į iškarpinę.</string>
+    <string name="pref_vpn_diagnostic_log_save">Išsaugoti</string>
+    <string name="file_saved">Failas išsaugotas: „%s“.</string>
+    <string name="file_save_failed">Nepavyko išsaugoti failo „%s“.</string>
     <string name="pref_vpn_diagnostic_log_clear">Išvalyti diagnostikos žurnalą</string>
     <string name="pref_vpn_diagnostic_log_clear_description">Ištrinti įrašytus įvykius. Tai padarykite prieš atkartodami problemą, kad žurnalas būtų švarus.</string>
     <string name="pref_vpn_diagnostic_log_cleared">Diagnostikos žurnalas išvalytas.</string>

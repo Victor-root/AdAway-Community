@@ -89,12 +89,15 @@
     <string name="pref_vpn_diagnostic_log_enabled">Запис на диагностичен дневник</string>
     <string name="pref_vpn_diagnostic_log_enabled_description">Включете го, преди да възпроизведете проблема, и след това експортирайте дневника по-долу. Може леко да забави по-старите устройства. Записва само технически събития на VPN, никога история на сърфирането или лични данни.</string>
     <string name="pref_vpn_diagnostic_log">Диагностичен дневник</string>
-    <string name="pref_vpn_diagnostic_log_description">Преглед, копиране или споделяне на последните грешки и събития на VPN. Полезно е, когато съобщавате за проблем.</string>
+    <string name="pref_vpn_diagnostic_log_description">Преглед, копиране, споделяне или запазване на последните грешки и събития на VPN. Полезно е, когато съобщавате за проблем.</string>
     <string name="pref_vpn_diagnostic_log_empty">Все още няма записани събития. Включете „Запис на диагностичен дневник“ по-горе и опитайте да възпроизведете проблема.</string>
     <string name="pref_vpn_diagnostic_log_share">Споделяне</string>
     <string name="pref_vpn_diagnostic_log_share_title">Споделяне на диагностичния дневник</string>
     <string name="pref_vpn_diagnostic_log_copy">Копиране</string>
     <string name="pref_vpn_diagnostic_log_copied">Диагностичният дневник е копиран в клипборда.</string>
+    <string name="pref_vpn_diagnostic_log_save">Запазване</string>
+    <string name="file_saved">Файлът беше запазен в „%s“.</string>
+    <string name="file_save_failed">Файлът „%s“ не можа да бъде запазен.</string>
     <string name="pref_vpn_diagnostic_log_clear">Изчистване на диагностичния дневник</string>
     <string name="pref_vpn_diagnostic_log_clear_description">Изтрива записаните събития. Направете го, преди да възпроизведете проблема, за да получите чист запис.</string>
     <string name="pref_vpn_diagnostic_log_cleared">Диагностичният дневник е изчистен.</string>

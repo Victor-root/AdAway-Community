@@ -24,4 +24,7 @@
     <string name="log_blocked_shown">തടഞ്ഞ അഭ്യർത്ഥനകൾ കാണിക്കുന്നു</string>
     <string name="log_no_match">ഈ തിരച്ചിലിനോ ഫിൽട്ടറിനോ കാണിക്കാൻ അഭ്യർത്ഥനകളൊന്നുമില്ല.</string>
     <string name="log_more_options">കൂടുതൽ ഓപ്ഷനുകൾ</string>
+    <string name="log_copy">പട്ടിക പകർത്തുക</string>
+    <string name="log_save">പട്ടിക സംരക്ഷിക്കുക</string>
+    <string name="log_copied">പട്ടിക ക്ലിപ്പ്ബോർഡിലേക്ക് പകർത്തി.</string>
 </resources>

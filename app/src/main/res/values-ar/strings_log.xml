@@ -24,4 +24,7 @@
     <string name="log_blocked_shown">تم إظهار الطلبات المحظورة</string>
     <string name="log_no_match">لا يوجد طلب لعرضه مع هذا البحث أو عامل التصفية.</string>
     <string name="log_more_options">مزيد من الخيارات</string>
+    <string name="log_copy">نسخ</string>
+    <string name="log_save">حفظ</string>
+    <string name="log_copied">تم نسخ القائمة إلى الحافظة.</string>
 </resources>

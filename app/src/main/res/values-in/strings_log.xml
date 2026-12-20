@@ -24,4 +24,7 @@
     <string name="log_blocked_shown">Permintaan yang diblokir ditampilkan</string>
     <string name="log_no_match">Tidak ada permintaan untuk ditampilkan dengan pencarian atau filter ini.</string>
     <string name="log_more_options">Opsi lainnya</string>
+    <string name="log_copy">Salin daftar</string>
+    <string name="log_save">Simpan daftar</string>
+    <string name="log_copied">Daftar disalin ke papan klip.</string>
 </resources>

@@ -24,4 +24,7 @@
     <string name="log_blocked_shown">Blokeatutako eskaerak erakusten dira</string>
     <string name="log_no_match">Ez dago erakusteko eskaerarik bilaketa edo iragazki honekin.</string>
     <string name="log_more_options">Aukera gehiago</string>
+    <string name="log_copy">Kopiatu</string>
+    <string name="log_save">Gorde</string>
+    <string name="log_copied">Zerrenda arbelera kopiatu da.</string>
 </resources>
