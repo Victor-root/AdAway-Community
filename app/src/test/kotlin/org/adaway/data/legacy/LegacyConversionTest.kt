@@ -2,9 +2,9 @@ package org.adaway.data.legacy
 
 import org.adaway.data.db.RuleType
 import org.adaway.data.db.SourceFormat
+import org.adaway.data.settings.AppExclusion
 import org.adaway.data.settings.BlockingMethod
 import org.adaway.data.settings.Settings
-import org.adaway.data.settings.SystemAppExclusion
 import org.adaway.data.settings.ThemeMode
 import org.adaway.engine.RuleValidator
 import org.junit.Assert.assertEquals
@@ -155,7 +155,7 @@ class LegacyConversionTest {
                 vpnWanted = true,
                 vpnStartOnBoot = false,
                 vpnConnectionMonitor = true,
-                vpnSystemAppExclusion = SystemAppExclusion.ALL_EXCEPT_BROWSERS,
+                vpnSystemAppExclusion = AppExclusion.ALL_EXCEPT_BROWSERS,
                 vpnExcludedApps = setOf("com.bank.app"),
                 ipv6Enabled = true,
                 rootRedirectionIpv4 = "0.0.0.0",
